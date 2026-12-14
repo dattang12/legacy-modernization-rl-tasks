@@ -4,7 +4,7 @@
 
 ## Highlights
 
-- **Beat a frontier coding agent on long-horizon work.** On the 16-stage settlement task, Sonnet failed **3 of 3** trials, each running **274 to 306 steps** and up to **134 minutes**, while claiming "byte for byte" parity after ~1,500 matching random tests.
+- **Beat a frontier coding agent on long-horizon work.** On the 16-stage settlement task, Sonnet failed **3 of 3** trials, each running **274 to 306 steps** and up to **134 minutes**, and the completed trials each claimed parity first (one said "byte for byte" after ~1,500 matching random tests).
 - **Found a precise, repeatable failure mode.** Sonnet tests a lot, but only on inputs it already expects. All four completed failures trace to documented input forms its own generators never produced (SWE-Marathon's *poor self-verification*).
 - **Reached headroom through evidence-driven design.** Four design rounds: readable legacy code → the model passed 4 of 4; more stages → still passed; no runtime → shallow failures; **black box** → long-horizon failures. Each move was justified by the previous result.
 - **Built tamper-resistant, byte-level verifiers.** Every task is gated (oracle = 1, no-op = 0, cheat = 0) and graded byte for byte on 44 to 65 hidden cases, with an audit hook that blocks subprocesses, native code, SQLite and the network.
