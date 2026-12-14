@@ -1,270 +1,190 @@
-# Long-Horizon Agentic Software Engineering: Legacy Software Modernization
+# Evaluating Long-Horizon Coding Agents Through Black-Box Legacy Software Modernization
 
 **Dat Tang**
 
-## 1. Targeted Capability
+## Abstract
 
-### 1.1 Problem and Objective
+Coding agents can implement complex software and independently construct testing frameworks, but successful test execution does not necessarily indicate adequate behavioral coverage. This project investigates that distinction through black-box legacy software modernization, where an agent must recover the behavior of an existing system through experimentation and implement a functionally equivalent replacement without accessing its source code. I developed and evaluated tasks involving payroll and multi-stage financial settlement systems using executable legacy references and deterministic behavioral verifiers. Across nine final trials on three retained tasks, only two achieved strict end-to-end task completion (22.2%). This retrospective metric requires both completion within the agent time limit and satisfaction of every final verifier case. Despite the low task completion rate, implementations with verifier failures satisfied approximately 82–98% of individual verifier cases. In one settlement experiment, an agent reported approximately 2,300 matching randomized differential tests but missed one of 56 final verifier cases because its input generator omitted a valid edge case. A comparison of two runs on the same task suggests that adaptive test generation, component-level verification, and explicit examination of assumptions are important capabilities for reliable long-horizon software engineering. This report presents the experimental design, observed failure modes, evaluation limitations, and a proposed framework for scaling the approach to 1,000 tasks.
 
-In this project, long-horizon software engineering tasks are defined as tasks requiring more than 100 agent steps. However, the number of steps is only one way to measure the horizon of a task.
+## 1. Research Objective
 
-My goal was to identify a specific area of software engineering where current models still have meaningful weaknesses. Given the 48-hour time limit, I wanted to design tasks that were not only difficult but also useful for understanding why models fail and how they could improve through training.
+Long-horizon software engineering requires more than generating a correct implementation. Engineers must discover requirements, investigate unexpected behavior, manage dependencies, and continuously evaluate whether their understanding of a system is complete. These challenges become particularly important when modernizing legacy software with undocumented behavior.
 
-### 1.2 Research and Sub-domain Selection
+I initially hypothesized that coding agents would fail because they did not spend enough effort verifying their implementations. Early experiments contradicted this hypothesis: the agent independently constructed differential testing frameworks and successfully verified its work. The more interesting weakness was whether the agent could recognize what its own tests were missing.
 
-Before I dive into working on the problem, I spent time understanding the project requirements, researching, and exploring different task ideas with coding agents. I had some previous experience with Harbor at Originalis, but I wanted to better understand its evaluation framework before building my own environments.
+This project therefore targets **behavioral specification recovery and adaptive, coverage-aware verification**: the ability to infer undocumented requirements from observable behavior, identify gaps in testing, revise verification strategies, and assess whether the available evidence supports task completion.
 
-During my planning process, I studied SWE-Marathon paper, and it was helpful for me to list out several possible direction/ For example, db imgragion, deprecated library replacement, and so on.
+I use more than 100 agent steps as an operational indicator of a long-horizon task, rather than a sufficient measure of difficulty. The quality and dependencies of the engineering work matter more than the raw number of interactions.
 
-I chose legacy software modernization because it combines several important software engineering skills. it is related to our problem of long horizontal software engineer task because legacy modernization often requires engineers to discover undocumented behaviors. Errors in one processing stage can also affect later stages, so it is a good candidate for for long-horizon software engineering tasks
+## 2. Experimental Design
 
-Another reason is evaluation reliability. I could compare the outputs of the original system and the modern implementation to measure behavioral equivalence. This provided a deterministic way to evaluate correctness without relying heavily on subjective judgment. I was learned the deterministic way to evaluate the model from Mark when I worked with him in Originalis
+### 2.1 Black-box modernization environment
 
-After reviewing the scope independently, I realized that the original plan was too ambitious for short time, then I decided to focus on one task family first and expend only if I could show the meaningful weaknesses.
+Each task provides a documented input domain and an executable reference system through a callable interface, `legacy-run`. The agent can submit inputs and inspect the resulting outputs, but cannot directly read the legacy source code in the final task design. Its objective is to implement a modern replacement that preserves the reference system's observable behavior within the documented domain.
 
-### 1.3 Experimental Journey and Strategic Decisions
+The environment separates two forms of verification:
 
-*(All of my approach was logged inside the zip file)*
+- **Agent-driven verification:** The agent chooses its own inputs, runs the legacy and replacement systems, compares their outputs, and investigates discrepancies.
+- **Final evaluation:** An independent verifier checks the submitted implementation against a separate collection of behavioral test cases.
 
-My first thought was that the model could implement most of the required functionality but would not spend enough effort verifying its implementation against the original system.
+The distinction is important: matching outputs on self-generated tests demonstrates agreement on the tested inputs, not equivalence across the entire valid input domain. The final verifier measures agreement on its own test suite, not a formal proof of equivalence. For the reported results, strict task completion is a binary run-level outcome requiring both timely completion and satisfaction of every final verifier case. The verifier case pass rate is a separate implementation-level measure: the fraction of final verifier cases satisfied by an implementation.
 
-But, the result was against to what I am expected, then i change my approach so many times
+### 2.2 Evolution of the task design
 
-#### First approach: readable and runnable legacy
+I explored four environment designs to distinguish long-horizon engineering challenges from straightforward code translation and language-specific knowledge gaps.
 
-I started with a multi-stage settlement-processing system written in Bash and awk. The model was asked to modernize the system while preserving its original behavior.
+| Experimental design | Observation | Design implication |
+|---|---|---|
+| Readable and executable legacy system | Sonnet independently constructed differential tests and passed verification in both exploratory trials. | Agents can initiate effective self-verification without being explicitly instructed to do so. |
+| Increased system complexity | Expanding the settlement pipeline from six to eleven stages still resulted in two verifier-passing exploratory trials. | Additional stages alone did not produce the desired difficulty in these experiments. |
+| Readable source without executable reference | Failures occurred relatively early and were primarily associated with specific `awk` semantics. | Removing runtime access risked measuring language knowledge instead of sustained engineering ability. |
+| Executable black-box reference | Agents needed to infer behaviors through experimentation; two observed runs reached 211 and 241 steps. | Black-box access created a more suitable setting for studying specification recovery and adaptive verification. |
 
-However, it contradicts my expectation. Sonnet built its own differential testing framework, generated randomized test inputs, and passed both trials. It means that the model is already capable of verifying its implementation by itself without telling me how to do so. -> my first thought was wrong
+Earlier readable-and-executable experiments ranged from 22 to 74 agent steps. The black-box experiments required substantially more interaction in the observed runs. More importantly, they required agents to develop behavioral hypotheses, investigate discrepancies, and revise implementations instead of directly translating source code.
 
-#### Second approach: Increasing system complexity
+These were exploratory design iterations, separate from the nine final trials, not a controlled ablation study. The observed differences motivated the final environment design but do not establish the isolated causal effect of each modification.
 
-My 2nd thought is the increasing number of processing stages and dependencies between them. This idea makes sense for most of us because basically more stuffs leads to more complicated and more challenging.
+### 2.3 Final task suite
 
-I expanded the system from six to eleven stages, and expected these extra added increase the difficulty. However, the model still passed both trials within relatively few agent steps.
+| Task | Domain | Representative verification challenges |
+|---|---|---|
+| Payroll | Payroll processing | Case-insensitive name ordering, numeric formatting, and business-rule interactions |
+| Settlement | Multi-stage financial settlement | File-specific parsing semantics and cross-component behavioral consistency |
+| Settlement-full | Expanded settlement processing | Identifier handling, input diversity, and interactions across processing stages |
 
-From this approach, I realized that increasing the size of the system did not necessarily create the type of long-horizon difficulty I was looking for.
+The tasks use deterministic reference behavior as the basis for evaluation. A known-correct oracle implementation passed validation, while a no-operation implementation failed. These checks establish basic verifier functionality, but do not establish comprehensive coverage or resistance to every shortcut.
 
-#### Third approach: Removing the legacy runtime
+## 3. Experimental Results
 
-*(I read this approach from this article https://nhimg.org/glossary/legacy-runtime-dependency/)*
+### 3.1 Experimental overview
 
-In the article, they mention that removing the ability to execute the original legacy system would make the task more difficult. Since the model was able to use the original system to verify its implementation, I wanted to investigate what would happen if it could read the legacy source code but could not execute it.
+I evaluated three retained task environments with three final trials each. Applying the strict end-to-end completion criterion retrospectively, two of nine trials met both requirements and seven did not.
 
-Although the model failed under this setup, the failures occurred within relatively few steps and were mainly related to specific awk behaviors.
+| Task-level outcome | Trials | Proportion |
+|---|---:|---:|
+| Successful completion | 2 | 22.2% |
+| Unsuccessful completion | 7 | 77.8% |
+| **Total** | **9** | **100%** |
 
-Then I realized that this approach was more related to language-specific knowledge gaps than long-horizon software engineering skills.
+The seven unsuccessful completions comprise four runs with verifier failures, two runs that reached the agent time limit despite satisfying every verifier case, and one externally interrupted run. The interrupted run is counted as a non-completion, not an observed model reasoning failure.
 
-#### Fourth approach: Black-box legacy modernization
+The **22.2% strict task completion rate** measures run-level outcomes. In contrast, the implementations with verifier failures satisfied approximately 82–98% of individual verifier cases. These partial results show substantial agreement with the reference on the evaluated cases, even when implementations did not satisfy the full evaluation suite. They provide a useful setting for studying residual behavioral discrepancies after substantial implementation and verification effort.
 
-Based on 3 observations, I changed my design. Instead of providing the complete legacy source code, I made the original system accessible through a callable interface, `legacy-run`.
-
-The model could run the original system with different inputs and observe its outputs, but it could no longer directly translate the source code.
-
-This would be fit to the coding task. The model now needed to investigate thoughtfully system behaviors, form hypotheses, design test cases, analyze outputs, implement the replacement, and verify its assumptions throughout the process.
-
-This approach produced trajectories of 211 and 241 steps, compared with 22–74 steps in the earlier readable and runnable experiments. However, I don't really care about the step increase. What I care about is that the model now has to discover unknown behaviors, investigate differences, and understand how its decisions could affect later processing stages.
-
-### 1.4 Final Targeted Capability
-
-After all my approaches, and learning from each of them, I recognize that the weakness was not whether the model could test its implementation, but whether it could recognize what its tests were missing.
-
-Therefore, the final capability I targeted was **behavioral specification recovery and adaptive, coverage-aware verification in long-horizon legacy software modernization**.
-
-In other words, I wanted to evaluate whether an agent could:
-
-- Discover undocumented system behaviors through experimentation.
-- Identify assumptions and gaps in its own testing strategy.
-- Investigate unexpected results and adjust its approach.
-- Determine whether its test coverage provides enough evidence that the implementation is correct.
-
-## 2. Defending the Headroom
-
-### 2.1 Overview of Results
-
-My submission got pass@1 of 44.4%, which was not met the requested target of the requirement (40% or less)
-
-Another task candidate, STOCKRUN, passed all three final trials. After observing these results, I decided to exclude it because it did not show the level of difficulty I was targeting. If I include the STOCKRUN, the mean would increase to 58.3%
-
-Although I did not remove any individual trials from the retained tasks, this decision introduced selection bias into the reported result.
-
-Additionally, two successful payroll trials reached the agent time limit but still passed the verifier. One settlement-full trial was interrupted because I ran out of API budget. I regretted this task because I lost the opportunity to observe a complete trajectory.
-
-Although the final pass rate did not meet my target, I believe the completed failure trajectories provide useful evidence of specific weaknesses in the model's software engineering capabilities.
-
-### 2.2 Task Difficulty and Fairness
-
-Throughout the development process, I wanted to make sure that the difficulty came from the engineering problem itself rather than unfair evaluation conditions. Each task provided a documented input domain and access to the original system through `legacy-run`. This allowed the model to discover undocumented behaviors by running experiments against the legacy system.
-
-The oracle and nop validation results also confirmed that correct implementations could pass the verifier, while empty implementations could not.
-
-More importantly, the four completed unsuccessful final trajectories still passed approximately 82 - 98% of their verifier tests.
-
-It means that the model is able to implement most of the required functionality, but its verification and investigation were not enough to discover certain behaviors.
-
-From my training perspective, I am considering these failures more valuable because the model was already close to solving the task. Improving its engineering strategy could potentially help it complete similar tasks successfully.
-
-### 2.3 Identified Failure Modes
-
-There were a few different failures when I implemented: Incomplete behavioral coverage, Biased input generation,Completion judgment. Detail below
+### 3.2 Failure modes
 
 #### Incomplete behavioral coverage
 
-One failure I knew was that the model sometimes made general assumptions based on limited evidence.
+In one settlement experiment, the agent investigated how the legacy system handles a missing final newline in `txn.dat`. After observing matching outputs, it treated missing-newline handling as resolved. However, another input file, `reserve.dat`, followed different processing semantics.
 
-Clear evidence is in the settlement trajectory AUzusZT. Model tested a missing final newline on one input file at step 61, and concluded at step 64 that missing final newlines were handled correctly. However, when I compared the outputs, other input files were processed differently. Another similar mistake appeared in the settlement-full trajectory PQQ4j36 at step 208.
+The agent subsequently reported approximately 2,300 matching randomized tests, but its generator consistently appended a final newline to `reserve.dat`. Consequently, those tests could not reveal the omitted behavior. The implementation satisfied 55 of 56 final verifier cases (98.2%) and therefore failed final verification.
 
-This made me realize that verifying a behavior in one component does not guarantee that the same behavior applies to the entire system. Therefore, verification coverage is not guaranteed.
+This illustrates a component-level coverage problem: evidence from one file or parser does not establish that the same behavior applies elsewhere in the system.
 
 #### Biased input generation
 
-Another failure was that the model generated randomized test inputs based on its own limited assumptions.
+Randomized testing is limited by the support of the input generator. Generating more samples cannot discover a discrepancy that requires a value the generator never produces.
 
-In the settlement-full trajectory 7qt6gGm, the model generated terminal identifiers using a limited pattern, T01–T05, at steps 95, 157, and 178. It prevented its test generator from testing valid terminal IDs that contain spaces. Although the model reported approximately 1,500 matching randomized tests at step 306, it still passed only 54 out of 66 verifier tests.
+In settlement-full, an agent restricted generated terminal identifiers to patterns such as `T01`–`T05`. The documented domain also permitted identifiers containing spaces, but these were absent from its randomized inputs. Despite reporting approximately 1,500 matching tests, the implementation satisfied 54 of 66 final verifier cases (81.8%), which was insufficient to pass final verification.
 
-I also observed a similar issue in the payroll trajectory xsEEhyE. At step 48, the model generated employee surnames using only uppercase letters. As a result, it failed to discover that the legacy system sorts names without considering uppercase or lowercase letters. The trajectory passed only 41 out of 45 verifier tests.
+A similar problem appeared in payroll. An agent generated employee surnames exclusively in uppercase, preventing its generator from exposing differences in case-insensitive sorting. The final implementation satisfied 41 of 45 verifier cases (91.1%) and did not pass final verification.
 
-What I learned from these examples is that generating more random inputs does not help if the generator itself is based on incorrect or limited assumptions.
+In both examples, the agent's testing infrastructure was functional. The weakness was the set of assumptions embedded in the generated inputs.
 
 #### Completion judgment
 
-I also recognize weaknesses in how the model decided when its implementation was complete.
+In a payroll experiment, an agent investigated a formatting discrepancy between `-0.00` and `0.00` but ended without resolving it. This discrepancy was not the cause of the final verifier failure, so it should not be treated as an explanation of that outcome. It nevertheless illustrates the challenge of deciding which unresolved differences require further investigation before completion.
 
-In one payroll trajectory xsEEhyE, the model checked a formatting difference between -0.00 and 0.00 at step 149 but ended the execution at step 195 without resolving it. Although this difference did not cause the final verifier failure, it made me question how the model evaluates whether unresolved differences are important to investigate before completing a task.
+### 3.3 Comparative case study: same task, different verification strategies
 
-### 2.4 Trajectory Evidence and Interpretation
+Two runs on the same settlement task initially shared the same testing blind spot: their randomized generators always appended a final newline to `reserve.dat`. Their subsequent verification strategies differed.
 
-The strongest evidence supporting my interpretation comes from comparing two trajectories on the same settlement task: AUzusZT, which is failed, and K3FFvvD, which is succeeded.
-
-Both agents initially created randomized input generators that always added a final newline to `reserve.dat`. This means that both agents started with the same gap in their test coverage.
-
-However, their later verification strategies were different
-
-| | AUzusZT | K3FFvvD |
+| Dimension | Verifier-failing run | Verifier-passing run |
 |---|---|---|
-| Initial blind spot | Always adds a final newline | Always adds a final newline |
-| Verification approach | Tests the behavior on one input file | Expands the input generator and investigates mismatches |
-| Investigation scope | Assumes the behavior applies to other files | Independently checks all seven input files |
-| Verifier result | 55/56 | 56/56 |
-| Final outcome | Fail | Pass |
+| Initial generator limitation | Always appended a final newline | Always appended a final newline |
+| Response to uncertainty | Tested missing-newline behavior on one file | Expanded the generator to cover additional formatting variations |
+| Diagnostic evidence | Reported approximately 2,300 matching randomized tests | Found four mismatches in a batch of 200 expanded randomized tests |
+| Investigation scope | Did not independently establish the behavior for every input file | Investigated the behavior across all seven input files |
+| Final verifier result | 55/56 (98.2%) | 56/56 (100%) |
+| Final verifier outcome | Fail | Pass |
 
-#### Unsuccessful trajectory: AUzusZT
+The verifier-passing run expanded its input generator to include blank lines, comments, and whitespace-only lines. This exposed previously unobserved discrepancies. The agent then investigated their underlying causes across all seven files and corrected the implementation.
 
-At step 61, the model tested a missing final newline on `txn.dat`. At step 64, it concluded that missing final newlines were handled correctly. However, this conclusion did not apply to `reserve.dat` because the legacy system processed these two files differently.
+The verifier-failing run performed substantial verification but did not expose the relevant input condition. The verifier-passing run changed the distribution of its tests and broadened the scope of its investigation after observing mismatches.
 
-The model later reported approximately 2,300 matching randomized tests. Despite this large number of successful tests, its input generator did not show the missing newline behavior in `reserve.dat`.
+This paired comparison is consistent with the hypothesis that adaptive verification is important for solving the task. It is not sufficient to establish that verification strategy alone caused the difference in outcomes.
 
-What surprised me was that the model had already spent a good amount of effort testing its implementation, but all the successful tests still did not reveal the behavior that caused it to fail.
+The randomized-test counts are agent-reported observations from the experimental execution records.
 
-#### Successful trajectory: K3FFvvD
+## 4. Discussion and Implications for Agent Training
 
-At step 173, the model expanded its input generator to include blank lines, comments, and whitespace-only lines. This change indirectly generated inputs that exposed the missing newline behavior.
+The experiments suggest a distinction between **test execution capability** and **verification strategy capability**. The former concerns constructing and running tests. The latter concerns choosing informative inputs, detecting unsupported assumptions, adapting the test distribution, and judging whether the remaining uncertainty is acceptable.
 
-At step 179, the model found four mismatches in 200 randomized tests.
+For an input domain D and an agent-generated test set S, agreement between the legacy and replacement systems on S does not establish agreement on all of D. Increasing the number of tests sampled from an unchanged generator cannot resolve this limitation when the relevant behavior lies outside its support.
 
-Instead of ignoring these differences or only fixing the immediate problem, the model investigated their cause.
+The observed failures motivate several proposed training and evaluation objectives:
 
-At step 186, it checked the behavior across all seven input files and corrected its implementation at step 187.
+- **Domain-aware test generation:** Derive input partitions and boundary conditions from the documented domain before generating randomized tests.
+- **Assumption tracking:** Distinguish confirmed behaviors from hypotheses that have not been tested.
+- **Component-level verification:** Verify parser and processing behavior independently rather than assuming consistency across similar components.
+- **Adaptive exploration:** Modify test distributions in response to discrepancies, untested assumptions, and newly discovered behaviors.
+- **Evidence-based completion:** Track unresolved discrepancies and assess remaining behavioral uncertainty instead of relying only on successful test counts.
 
-What I found particularly interesting was that the successful agent did not stop after identifying the problem in one file. It investigated whether similar problems existed in other parts of the system.
+These are proposed improvement targets, not interventions evaluated in this study. A useful next experiment would compare an unmodified agent against agents using explicit behavioral coverage tracking or assumption-driven testing under matched resource budgets. Such a comparison could test whether these strategies improve final correctness rather than simply increasing the number of agent steps.
 
-#### Interpretation
+## 5. Proposed Scaling Framework: 1,000 Tasks
 
-When I compared these two trajectories, I found that both agents initially made the same mistake in their input generators. However, their end led to different results.
+### 5.1 Reusable reference systems
 
-The successful agent changed testing strategy, investigated the unexpected differences, and checked whether the same behavior applied to other files, which the once the unsuccessful agent skipped.
+Instead of manually authoring 1,000 independent environments, I propose organizing tasks around reusable reference-system families. Each family would define its input schema, executable legacy behavior, configurable business rules, deterministic case generation, and evaluation interface.
 
-This suggests to me that the model already has the ability to solve the problem, but it does not consistently apply the engineering strategies needed to discover all relevant behaviors.
+An illustrative production target is 20 reference-system families with 50 accepted variants per family. This is a planning assumption, not a measured generation capacity. The number of candidates required depends on the acceptance rate observed during a pilot.
 
-From a training perspective, I would focus on improving the model's ability to:
+Potential source material includes ACH file specifications, IRS Publication 15-T, EDI implementation guides, open-source legacy systems, and recurring failure patterns observed in coding-agent experiments. Public specifications would inform realistic business rules, while legacy implementations would inform processing patterns and compatibility constraints. External material would be reviewed for access and licensing before use.
 
-- Explore a wider range of valid inputs.
-- Identify and verify untested assumptions.
-- Test different components independently.
-- Adapt testing strategies based on new findings.
-- Recognize gaps in test coverage.
+### 5.2 Variant generation
 
-I believe these skills would also be useful in other software engineering tasks, such as debugging, refactoring, and software migration.
+Each reference family could support three forms of variation:
 
-### 2.5 Limitations and Lessons Learned
-
-There are four main areas I would improve in future iterations:
-
-- **More trials:** Run more experiments to better understand which factors affect task difficulty and how often these failure modes occur.
-- **Task selection:** Finalize tasks before the final evaluation to avoid selection bias
-- **Verifier reliability:** Check for verifier vulnerabilities before running expensive evaluations. Although none of the recorded trajectories exploited the identified vulnerability, it was still a weakness in my evaluation design.
-- **Budget management:** Track actual API costs from the beginning to have the better plan for the whole project
-
-For this project, I learned a lot from them, but the value thing I gained from this is that passing validation checks does not guarantee correctness. In future projects, I would spend more time thinking about what my existing checks might be missing instead of only relying on their successful results.
-
-## 3. Scaling to 1,000 Tasks
-
-### 3.1 Scaling Strategy
-
-When mentioned to scale up to 1000 tasks, I would consider "reusable" something. Indeed, instead of manually creating 1000 independent environments, I would build reusable reference systems where the execution environment, input generator, and evaluation infrastructure could be reused across multiple task variants.
-
-For example, when I finish the first task of a settlement reference system with several public classes, It allows me to create new task variants without rebuilding the entire environment for each task.
-
-My existing implementation already provides a starting point for this approach, although additional automation would be needed for production scale generation.
-
-### 3.2 Data Sources
-
-I would use three main data sources:
-
-| Data source | What I would extract | Potential tasks |
+| Variation dimension | Example | Intended capability |
 |---|---|---|
-| NACHA ACH file formats | Transaction formats and validation rules | Payment processing and reconciliation |
-| IRS Publication 15-T | Payroll withholding calculations | Payroll modernization |
-| ANSI X12 EDI implementation guides | Business record formats and processing requirements | Inventory and purchase-order systems |
-| Open-source COBOL, Bash, Perl and Java systems | Legacy implementation patterns and undocumented behaviors | Legacy system modernization |
-| Existing model failure trajectories | Recurring weaknesses in model behavior | Targeted verification and behavioral recovery tasks |
+| Structural | Introduce dependencies between processing stages | Cross-component reasoning |
+| Behavioral | Vary sorting, rounding, pagination, or file-specific parsing rules | Behavioral specification recovery |
+| Coverage | Combine valid edge cases across inputs and processing stages | Adaptive verification and assumption testing |
 
-I would use public specifications to understand realistic business requirements and open-source legacy systems to understand how these requirements are implemented in practice.
+A seeded task builder would instantiate selected rules, generate reference inputs and expected outputs, construct the agent-facing environment, and record task metadata. Variants should represent distinct engineering challenges rather than cosmetic changes. Cross-variant solution transfer and behavioral similarity checks could help identify redundant tasks.
 
-Instead of directly copying existing repositories, I would combine these findings to build controlled reference systems and generate synthetic input data.
+### 5.3 Quality assurance and calibration
 
-I would also use previous model failure trajectories to decide which behaviors should be included in future tasks. Before using external sources, I would review their licensing carefully.
+| Validation stage | Proposed acceptance criterion |
+|---|---|
+| Reference correctness | Reproducible expected outputs and successful oracle validation |
+| Negative controls | No-operation baseline fails; known shortcut implementations cannot receive undeserved credit |
+| Domain fairness | Evaluation inputs remain within the documented input domain |
+| Behavioral coverage | Test cases exercise intended rules, boundaries, and interactions |
+| Horizon and difficulty | Representative calibration runs exhibit substantive multi-step engineering work and meaningful behavioral discovery and verification challenges |
+| Diversity | Variants introduce meaningful behavioral or engineering differences |
+| Independent review | Verifier integrity, ambiguous requirements, and failure attribution are reviewed before acceptance |
 
-### 3.3 Data Augmentation
+The proposed pipeline separates exploratory development, difficulty calibration, and final evaluation. Accepted task versions and evaluation criteria would be frozen before a separate final experiment. This would reduce post-hoc selection bias and make results easier to interpret.
 
-Once I have a working reference system, I would look for different ways to create new tasks from it.
+### 5.4 Cost and production planning
 
-First, I could add new processing stages, similar to what I did with settlement and settlement-full. However, based on my experiments, I learned that adding more stages alone does not necessarily make a task more difficult. I would focus more on creating dependencies between those stages.
+Recorded trial costs ranged from approximately $3 to $14. Three calibration trials therefore imply approximately $9–$42 per candidate. Calibrating exactly 1,000 candidates would cost $9,000–$42,000 in model API usage alone. In practice, generating 1,000 accepted tasks would require additional candidates whenever variants fail quality checks.
 
-Another way is to change the business rules within the same system. For example, in payroll, I could create different combinations of sorting, rounding, check-number assignment, and pagination. This would allow me to create different engineering problems while reusing the same infrastructure.
+For example, at an illustrative 50% acceptance rate, 2,000 candidates would be needed, implying $18,000–$84,000 in calibration API costs under the observed per-trial range. These estimates exclude infrastructure, human review, additional final evaluation, and changes in model pricing or task complexity.
 
-I would also look at previous model failures when designing new tasks. For example, since I observed that the model sometimes assumes different input files behave in the same way, I could design tasks where each file has different parsing or formatting rules.
+A smaller pilot would be necessary to measure actual acceptance rates, engineering effort, review costs, and calibration reliability before committing to full-scale production.
 
-One concern I have with this approach is that generating many variations could lead to repetitive tasks. To avoid this, I would check whether an existing solution could solve a new task without significant changes. If it could, I would reconsider whether the new task provides enough training value.
+## 6. Limitations and Future Work
 
-**Reusable reference system:** Realistic business rules and legacy behavior
+This exploratory study is limited to nine trials on three tasks retained after observing results. The strict completion criterion was applied retrospectively and includes one externally interrupted run as a non-completion. An audit identified a verifier vulnerability that no recorded run was observed exploiting. Raw execution records are not published, so the reported observations cannot be independently audited from this report alone.
 
-| Structural | Behavioral | Coverage |
-|---|---|---|
-| New stages and dependencies | New rules and interactions | New discovery challenges |
+Future work will focus on independent evaluation of a frozen task suite, stronger verifier validation, broader software domains, and controlled comparisons of coverage-aware verification strategies under matched resource budgets.
 
-**Meaningfully different task variants:** Validated for fairness, diversity, and difficulty
+## 7. Conclusion
 
-### 3.4 Production Quality Assurance
+This project demonstrates a practical experimental design for examining coding agents beyond source-code translation. Black-box legacy modernization requires agents to recover behavioral specifications, develop implementations, and verify their understanding through interaction with an executable reference.
 
-From this project, I learned that discovering a problem after running model evaluations is real expensive! When producing tasks at a larger scale, I would want to identify as many problems as possible before spending API resources. I would therefore divide the QA process into automated validation, model calibration, and independent human review.
+Only two of nine final trials achieved strict end-to-end task completion (22.2%), and seven did not. Among implementations that failed final verification, the verifier case pass rates were approximately 82–98%. These are distinct measures of task completion and partial implementation correctness. The central finding is that a large number of matching differential tests can coexist with a consequential gap in behavioral coverage. Incomplete input generation and unsupported cross-component assumptions remained important sources of verifier failures even when agents implemented most of the tested behavior.
 
-| QA stage | Acceptance criteria | Reviewer |
-|---|---|---|
-| Reference validation | Deterministic and reproducible expected outputs | Automated |
-| Correctness validation | Oracle = 1, nop = 0 | Automated |
-| Verifier security | All known shortcut implementations score 0 | Automated + human |
-| Fairness and coverage | Hidden inputs are within the documented domain | Automated + human |
-| Difficulty calibration | Meets a predefined pass-rate target | Automated + human |
-| Horizon validation | Representative trajectories exceed 100 steps and contain meaningful engineering work | Automated + human |
-| Failure analysis | Failures relate to the targeted capability rather than infrastructure or ambiguity | Human |
-| Diversity review | No superficial or near-duplicate tasks | Automated + human |
-
-If a task fails an automated check, I would identify the problem and run the validation again after fixing it. If the task passes the technical checks but does not expose meaningful model weaknesses, I would redesign or discard it.
-
-I would use automated checks for objective requirements and human review for decisions. It includes fairness, task diversity, and the interpretation of failure trajectories.
-
-Once a task meets the acceptance criteria, I would freeze it and conduct a separate final evaluation. This would help avoid the selection bias I encountered with STOCKRUN.
-
-### 3.5 Production Planning and Cost Management
-
-Based on my experiments, each recorded trial costs range around $3-14. It means that three calibration trials would cost around $9–42 per candidate task. Since I ran out of API budget during this project, I would first run a smaller pilot to measure how many variants per family pass QA, how much human review is required, and the actual API cost before committing to full-scale production.
+The results motivate a broader direction for agent evaluation: assess not only whether agents can write code and execute tests, but whether they can actively identify what their verification has not established. Improving that capability is a promising direction for future research in reliable software modernization and long-horizon software engineering.
