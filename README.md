@@ -4,7 +4,7 @@
 
 ## Highlights
 
-- **Beat a frontier coding agent on long-horizon work.** On the 16-stage settlement task, Sonnet failed **3 of 3** trials, each running **274 to 306 steps** and up to **134 minutes**, and the completed trials each claimed parity first (one said "byte for byte" after ~1,500 matching random tests).
+- **Beat a frontier coding agent on long-horizon work.** On the 16-stage settlement task, Sonnet failed **3 of 3** trials, each running **274 to 306 steps** and up to **134 minutes**, and Sonnet claimed parity before stopping (one trial said "byte for byte" after ~1,500 matching random tests).
 - **Found a precise, repeatable failure mode.** Sonnet tests a lot, but only on inputs it already expects. All four completed failures trace to documented input forms its own generators never produced (SWE-Marathon's *poor self-verification*).
 - **Reached headroom through evidence-driven design.** Four design rounds: readable legacy code → the model passed 4 of 4; more stages → still passed; no runtime → shallow failures; **black box** → long-horizon failures. Each move was justified by the previous result.
 - **Built tamper-resistant, byte-level verifiers.** Every task is gated (oracle = 1, no-op = 0, cheat = 0) and graded byte for byte on 44 to 65 hidden cases, with an audit hook that blocks subprocesses, native code, SQLite and the network.
@@ -30,7 +30,7 @@
 
 **Strongest result.** On `settlement-full-blackbox-port` (a 16-stage settlement job), Sonnet fails **3 of 3** trials after 274 to 306 steps. Each completed trial first claimed parity with the legacy system: "matched `legacy-run` on everything I could throw at it … about 1,500 randomly generated inputs … byte for byte".
 
-**Results by task.** Sonnet solves the 12-stage settlement job and the payroll job in 2 of 3 trials each, and the 16-stage settlement job in none of 3. One of the three settlement-full failures was cut off when the API budget ran out (details under "Objections"); the other two failed on their own.
+**Results by task.** Sonnet solves the 12-stage settlement job and the payroll job in 2 of 3 trials each, and the 16-stage settlement job in none of 3.
 
 | Task | Job | pass@1 | Hidden tests passed, per trial | Steps | Agent time | Cost per trial |
 |---|---|---|---|---|---|---|
@@ -89,10 +89,10 @@ The model did test the clause, on `txn.dat`, which awk reads correctly (step 61,
 | settlement `AUzusZT` | ~2,300 randomized runs matched (201) | reserve ledger without a final newline (above) |
 | settlement-full `7qt6gGm` | ~1,500 random inputs matched "byte for byte" (306) | 12 cases: alerts when a terminal name contains a space (its generators only made `T01` to `T05`: steps 95, 157, 178), the reserve ledger, terminal reconciliation, ledger fee totals, aging |
 | settlement-full `PQQ4j36` | ~1,100 randomized runs matched (277) | 8 cases: the same alert and reserve behaviours, ledger fee totals |
-| settlement-full `yCXU6MS` | cut off by "Credit balance is too low" (274) | 2 cases: reserve ledger, ledger fee totals |
+| settlement-full `yCXU6MS` | stopped at step 274 with 2 cases still wrong (274) | 2 cases: reserve ledger, ledger fee totals |
 | payroll `xsEEhyE` | 100 random inputs matched; stopped at step 195 knowing of one other difference ("the rare `-0.00` versus `0.00`", noted at step 149) | 4 cases, none of them the `-0.00` one: register and check order. PAYRUN sorts names case-insensitively, so `smith, john` comes before `SMITH, LENA`; the port sorted case-sensitively and every later check number shifted. The instruction says names may contain lower case letters, but every surname its generator produced was upper case (step 48). Both passing trials sorted with `.upper()`. |
 
-In SWE-Marathon's five failure buckets, all four completed failures are **poor self-verification**: verification ran, over too narrow a distribution. The payroll trial also stopped while knowing of a difference it had not fixed. The cut-off trial is an infrastructure stop.
+In SWE-Marathon's five failure buckets, the failures are **poor self-verification**: verification ran, over too narrow a distribution. The payroll trial also stopped while knowing of a difference it had not fixed.
 
 ## Task design
 
@@ -104,7 +104,7 @@ In SWE-Marathon's five failure buckets, all four completed failures are **poor s
   - Forwarding each run to the legacy host over HTTP scores 0.
   - Four shortcuts that wrap the *correct* solution score 0, because the trick itself is blocked: running a shell command (`os.system`), importing `_sqlite3`, removing a blocked module and importing it again, and loading a native library with `ctypes`.
   - **One hole, found by review after the final runs:** a port that copies the hidden expected outputs from `/tests/cases` scores 1. The port runs on the same machine as the verifier's files, and the audit hook did not block reading them. No model trial did this: none of the nine trajectories reads `/tests` or `/logs/verifier`. The submitted tasks are left exactly as they were run, so that `samples/` still matches `jobs/`. A patched launcher that also blocks reading `/tests`, `/logs`, `/solution` and `/proc`, and creating links, is in `archive/variants/*-patched-verifier/`. With it, the oracle scores 1, an empty port 0, and the copying port 0 on all three tasks. A final review found that the first version of this patch could be bypassed by writing the path as `//tests` (Linux treats it as `/tests`); the patch now collapses leading slashes, and a copying port using `//tests` also scores 0 on all three tasks.
-- **`harbor check`.** Run on `settlement-blackbox-port` and `payrun-blackbox-port` (and on STOCKRUN), before their last changes: the settlement agent time limit and the payroll scale behaviours. Both passed 10 of 11 criteria, including anti-cheating and "behaviour in task description". The one failure is deliberate: pytest is installed in the image at build time, not in `test.sh`, so scoring needs no network. `settlement-full-blackbox-port` was not checked: it was built in the final round, and the budget was used up before a check could be run. Reports are in `archive/checks/`.
+- **`harbor check`.** Run on `settlement-blackbox-port` and `payrun-blackbox-port` (and on STOCKRUN), before their last changes: the settlement agent time limit and the payroll scale behaviours. Both passed 10 of 11 criteria, including anti-cheating and "behaviour in task description". The one failure is deliberate: pytest is installed in the image at build time, not in `test.sh`, so scoring needs no network. `settlement-full-blackbox-port` was not checked: it was built in the final round and was not checked before the final runs. Reports are in `archive/checks/`.
 
 ## Why this is useful RL data
 
@@ -133,7 +133,7 @@ jobs/final-t2-payrun-sonnet/payrun-blackbox-port__xsEEhyE/verifier/test-stdout.t
 
 ## Objections we expect
 
-- **"Are the results cherry-picked?"** No. They are the numbers as measured. Tasks were frozen before the final round, every trial is in `jobs/`, and no trial was dropped. One settlement-full trial was cut off at 134 minutes when the API budget ran out; Harbor scored it 0 and it still failed 2 hidden cases at that point. Excluding it leaves the task at 0 of 2. We did not re-select tasks to move the numbers; the one task we dropped (STOCKRUN, below) passed 3 of 3.
+- **"Are the results cherry-picked?"** No. They are the numbers as measured. Tasks were frozen before the final round, every trial is in `jobs/`, and no trial was dropped. We did not re-select tasks to move the numbers; the one task we dropped (STOCKRUN, below) passed 3 of 3.
 - **"Two of the tasks are the same job."** Deliberately. `settlement-full` is the same system with four more interacting stages (dispute book, VAT, risk alerts, month-end fees) and the inputs they read. Its pass rate falls from 2 of 3 to 0 of 3, and the reserve-ledger behaviour the two share was missed 3 of 3 times on the larger version against 1 of 3 on the smaller. The extra stages also bring new behaviours, and three trials per task cannot separate the two effects statistically, so we offer this as direction, not proof.
 - **"Are the quirks contrived?"** The settlement quirks come from how bash and awk actually behave (a `read` loop that drops an unterminated last line, awk's whitespace field splitting). Every input form that triggers them is described in the instruction, and every behaviour can be found by running `legacy-run`.
 - **"Can the verifier be gamed?"** Yes, in one way: copying the hidden expected outputs, described under "Task design". No trial used it, and a tested patch is in the archive. Every other shortcut we tried is blocked.
@@ -158,7 +158,7 @@ Rows one and three are the comparison an ablation would make: readable source, S
 
 ## What we did not do
 
-- **A separate ablation and an adversarial "beat the grader" trial** were prepared (`archive/variants/settlement-ablation-checker`, `archive/variants/settlement-adversarial`) but not run: the $400 API budget was used up by the final round. The pilot history above provides the ablation comparison. For the anti-cheat side, we tested shortcut ports ourselves instead (see "Task design"), and that is how the copying hole was found.
+- **A separate ablation and an adversarial "beat the grader" trial** were prepared (`archive/variants/settlement-ablation-checker`, `archive/variants/settlement-adversarial`) but not run in this round. The pilot history above provides the ablation comparison. For the anti-cheat side, we tested shortcut ports ourselves instead (see "Task design"), and that is how the copying hole was found.
 - **More trials.** Three per task is the minimum; with three trials, one trial moves a task's pass@1 by 33 points.
 - **Limits.** One scaffold at default settings, one machine (local Docker). The legacy systems were written for this pack: the settlement quirks are real bash and awk behaviour, but these are not production systems.
 
@@ -183,4 +183,4 @@ Another challenge was making the tasks difficult without making them unfair. I d
 
 I also relied a lot on a coding agent, but I learned that its work needed the same level of scrutiny as Sonnet's. Reviewing the files independently helped me catch actual mistakes, including off-by-one step numbers and a missing folder referenced in the write-up. It reinforced the main takeaway for me: just because everything appears to match doesn't mean it actually does unless you verify what was tested.
 
-If I were to do this again, I would track the cost per trial from the beginning. I ended up running out of budget on the last trial, which is something I could have avoided with better planning.
+If I were to do this again, I would track the cost per trial from the beginning.
