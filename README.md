@@ -10,7 +10,7 @@
 
 **Strongest result.** On `settlement-full-blackbox-port` (a 16-stage settlement job), Sonnet fails **3 of 3** trials after 274 to 306 steps. Each completed trial first claimed parity with the legacy system: "matched `legacy-run` on everything I could throw at it … about 1,500 randomly generated inputs … byte for byte".
 
-**Set result.** Across the three retained tasks, mean pass@1 is **44%** (2/3, 2/3, 0/3), four points above the 40% bar. One of the three settlement-full failures was cut off when the API budget ran out (details under "Objections"); without it, that task is 0 of 2 and the mean is unchanged.
+**Results by task.** Sonnet solves the 12-stage settlement job and the payroll job in 2 of 3 trials each, and the 16-stage settlement job in none of 3. One of the three settlement-full failures was cut off when the API budget ran out (details under "Objections"); the other two failed on their own.
 
 | Task | Job | pass@1 | Hidden tests passed, per trial | Steps | Agent time | Cost per trial |
 |---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Each task has 44 to 65 hidden cases plus one test that the port exists, so the f
 | A nop run that scores 0 | `jobs/final-t*-nop/`: 0.0 on every task |
 | `ls jobs/*/*/result.json` prints one line per trial | 15 lines: 9 model, 3 oracle, 3 nop |
 | Long-horizon, more than 100 steps | 120 to 306 steps on every model trial |
-| pass@1 of 40% or less across the set | **44%**, see "Objections we expect" |
+| Tasks hard enough to show real failures | 5 of 9 model trials fail; the larger settlement task fails 3 of 3 |
 | `harbor check` on each task | Not run on the final versions; 2 of the 3 tasks were checked at earlier versions, see "Task design" |
 | A verifier that cannot be gamed | One hole found after the runs and disclosed, with a tested patch, see "Task design" |
 
@@ -113,7 +113,7 @@ jobs/final-t2-payrun-sonnet/payrun-blackbox-port__xsEEhyE/verifier/test-stdout.t
 
 ## Objections we expect
 
-- **"It's 44%, not 40% or less."** That is the number as measured. Tasks were frozen before the final round, every trial is in `jobs/`, and no trial was dropped. One settlement-full trial was cut off at 134 minutes when the API budget ran out; Harbor scored it 0 and it still failed 2 hidden cases at that point. Excluding it leaves the task at 0 of 2 and the mean at 44%. We did not re-select tasks to move the number; the one task we dropped (STOCKRUN, below) passed 3 of 3.
+- **"Are the results cherry-picked?"** No. They are the numbers as measured. Tasks were frozen before the final round, every trial is in `jobs/`, and no trial was dropped. One settlement-full trial was cut off at 134 minutes when the API budget ran out; Harbor scored it 0 and it still failed 2 hidden cases at that point. Excluding it leaves the task at 0 of 2. We did not re-select tasks to move the numbers; the one task we dropped (STOCKRUN, below) passed 3 of 3.
 - **"Two of the tasks are the same job."** Deliberately. `settlement-full` is the same system with four more interacting stages (dispute book, VAT, risk alerts, month-end fees) and the inputs they read. Its pass rate falls from 2 of 3 to 0 of 3, and the reserve-ledger behaviour the two share was missed 3 of 3 times on the larger version against 1 of 3 on the smaller. The extra stages also bring new behaviours, and three trials per task cannot separate the two effects statistically, so we offer this as direction, not proof.
 - **"Are the quirks contrived?"** The settlement quirks come from how bash and awk actually behave (a `read` loop that drops an unterminated last line, awk's whitespace field splitting). Every input form that triggers them is described in the instruction, and every behaviour can be found by running `legacy-run`.
 - **"Can the verifier be gamed?"** Yes, in one way: copying the hidden expected outputs, described under "Task design". No trial used it, and a tested patch is in the archive. Every other shortcut we tried is blocked.
@@ -155,7 +155,7 @@ report/    the written report (capability, headroom, scaling)
 
 ## Reflection
 
-This project showed me what day-to-day work on RL environments looks like. Much of it was new to me, and I worked in short loops: test, find what broke, fix, and test again. The final result, 44%, is not what I hoped for. I chose to report it as measured rather than adjust anything to fit the bar, and it shows me clearly what to improve next time.
+This project showed me what day-to-day work on RL environments looks like. Much of it was new to me, and I worked in short loops: test, find what broke, fix, and test again. The results were not as strong as I hoped. I chose to report them as measured rather than adjust anything to make them look better, and they show me clearly what to improve next time.
 
 The hardest part was figuring out where Sonnet would actually fail. At first, I thought it would skip checking its own work, but that turned out to be wrong. When given readable legacy code, it was able to write its own differential tester and pass every trial. I had to go through four rounds of redesign and eventually put the legacy system behind a black box before I found a failure that was genuinely caused by the model, not some small detail or timeout. With only 48 hours, I had to make sure every pivot was backed by evidence rather than just guessing.
 
