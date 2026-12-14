@@ -2,6 +2,26 @@
 
 **Model under test:** `claude-sonnet-5-5` with Claude Code, default settings. **Format:** Harbor 0.15.0.
 
+## Highlights
+
+- **Beat a frontier coding agent on long-horizon work.** On the 16-stage settlement task, Sonnet failed **3 of 3** trials, each running **274 to 306 steps** and up to **134 minutes**, while claiming "byte for byte" parity after ~1,500 matching random tests.
+- **Found a precise, repeatable failure mode.** Sonnet tests a lot, but only on inputs it already expects. All four completed failures trace to documented input forms its own generators never produced (SWE-Marathon's *poor self-verification*).
+- **Reached headroom through evidence-driven design.** Four design rounds: readable legacy code → the model passed 4 of 4; more stages → still passed; no runtime → shallow failures; **black box** → long-horizon failures. Each move was justified by the previous result.
+- **Built tamper-resistant, byte-level verifiers.** Every task is gated (oracle = 1, no-op = 0, cheat = 0) and graded byte for byte on 44 to 65 hidden cases, with an audit hook that blocks subprocesses, native code, SQLite and the network.
+- **Red-teamed my own verifier.** I wrote shortcut solutions against it, found a hole that let a solution copy hidden answers, patched it, then found and closed a `//tests` bypass in my own patch. No model trial used the hole.
+- **Designed for scale.** Reference jobs with feature-flagged generators and named behaviour switches, a QA gate before any paid run, and a costed plan for 1,000 tasks (see `report/report.md`).
+
+## What this project shows I can do
+
+| Skill | Where |
+|---|---|
+| RL environment / task design in Harbor | `samples/` (3 tasks: instruction, environment, verifier, oracle) |
+| Verifiable rewards (RLVR) and verifier hardening | `samples/*/tests/`, `archive/variants/*-patched-verifier/`, `archive/checks/anticheat-results.txt` |
+| Black-box environment engineering (multi-container) | `samples/*/environment/docker-compose.yaml`, `environment/legacy-service/` |
+| Synthetic data and hidden test generation | `tooling/` (generators with feature flags, case builders) |
+| Trajectory analysis and failure-mode diagnosis | "One failure, concretely" and "The same pattern in every failure" below |
+| Scaling, QA and cost planning | `report/report.md` section 3 |
+
 > **Note on this public copy.** The trial logs (`jobs/`, `archive/pilot-history/` and the STOCKRUN runs) are not included, so paths below that point there are not in this repo. The tasks, verifiers, oracles, case builders, anti-cheat results and patched verifiers are all here. To use the tasks with your own API setup, add your own model endpoint settings to each `task.toml`.
 
 ## Summary
