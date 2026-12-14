@@ -1,0 +1,5 @@
+# vendor|min_order_value|order_multiple
+ACME|1000|1
+NORDIC|0|2
+PACIFIC|0|1
+BOLT|250.00|5

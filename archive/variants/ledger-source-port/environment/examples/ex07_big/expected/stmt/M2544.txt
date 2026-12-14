@@ -1,0 +1,6 @@
+STATEMENT M2544 Harbor Lights Marina 75
+DATE 09/10/2024
+
+07:26:08 SALE   T89748            56.05 USD        56.05       1.03        55.02
+21:12:23 SALE   T71141         87511.65 GBP    111227.31      50.00    111232.33
+TOTAL 2 ITEMS                                   111283.36      51.03    111232.33

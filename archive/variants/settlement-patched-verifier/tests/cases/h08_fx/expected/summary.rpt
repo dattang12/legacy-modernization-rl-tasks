@@ -1,0 +1,17 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20251109   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M3845    Quill Stationers 74     6       200.60         3.80         0.00        37.09       233.89         0.00 PAID     0
+M3971    Red Oak Tavern 74       4       139.55         2.67         0.00         0.00       136.88         0.00 PAID     0
+M7768    Pine Street Deli 33     7       400.96         7.40         9.83         0.00         0.00       383.73 HELD     0
+M8952    Pine Street Deli 18     6       567.13        14.96        41.41        23.23       533.99         0.00 PAID     1
+         TOTAL CAD              23      1308.24        28.83        51.24        60.32       904.76       383.73
+  AVG TICKET CAD: 56.88
+  PAYOUT RATIO CAD: 69.1586%
+
+M4061    Orbit Games 22          7       909.19        16.29        89.29        76.79       880.40         0.00 PAID     0
+         TOTAL EUR               7       909.19        16.29        89.29        76.79       880.40         0.00
+  AVG TICKET EUR: 129.884
+  PAYOUT RATIO EUR: 96.8334%
+
+MERCHANTS 5  PAID 4  PAGES 1

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.pdf binary
+*.xlsx binary
+*.png binary
+*.zip binary
+samples/**/tests/cases/** -text
+samples/**/environment/examples/** -text
+archive/** -text

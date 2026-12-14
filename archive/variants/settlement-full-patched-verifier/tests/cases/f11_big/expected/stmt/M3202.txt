@@ -1,0 +1,6 @@
+STATEMENT M3202 Red Oak Tavern 73
+DATE 08/31/2025
+
+08:14:28 REFUND T80661           -76.99 USD       -76.99       0.00       -76.99
+09:56:37 SALE   T24816            35.21 USD        35.21       0.67       -42.45
+TOTAL 2 ITEMS                                      -41.78       0.67       -42.45

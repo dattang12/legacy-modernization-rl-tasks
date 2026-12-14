@@ -1,0 +1,6 @@
+STATEMENT M4192 Søren & Døtre Bageri ApS Kbh
+DATE 11/13/2025
+
+07:15:30 SALE   T36024         91765.44 USD     91765.44    2294.24     89471.20
+08:04:11 REFUND T08902           -58.53 USD       -58.53       0.00     89412.67
+TOTAL 2 ITEMS                                    91706.91    2294.24     89412.67

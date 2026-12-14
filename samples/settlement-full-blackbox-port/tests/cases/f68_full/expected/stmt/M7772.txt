@@ -1,0 +1,6 @@
+STATEMENT M7772 Lakeview Books 5
+DATE 04/29/2025
+
+06:48:05 CHBR   D18796           191.10 USD       191.10       0.00       191.10
+07:11:46 SALE   T93976           334.40 KRW         0.26       0.25       191.11
+TOTAL 2 ITEMS                                      191.36       0.25       191.11

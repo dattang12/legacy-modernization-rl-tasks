@@ -1,0 +1,8 @@
+STATEMENT M5291 Northside Hardware Supply Company Ltd
+DATE 11/13/2025
+
+06:12:47 SALE   T86155           791.07 USD       791.07      13.89       777.18
+11:00:42 SALE   T40217            15.00 USD        15.00       0.31       791.87
+09:26:42 SALE   T63498            12.67 USD        12.67       0.27       804.27
+09:40:44 ADJ    T67941            38.81 USD        38.81       0.00       843.08
+TOTAL 4 ITEMS                                      857.55      14.47       843.08

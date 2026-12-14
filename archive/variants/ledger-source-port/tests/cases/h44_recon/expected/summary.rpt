@@ -1,0 +1,20 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20250929   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M6347    Northside Hardware 9    3       151.60         2.81         7.43        18.75       160.11         0.00 PAID     0
+         TOTAL EUR               3       151.60         2.81         7.43        18.75       160.11         0.00
+  AVG TICKET EUR: 50.5333
+  PAYOUT RATIO EUR: 105.613%
+
+M2580    Pine Street Deli 65     3       576.03        10.22         0.00         0.00       565.81         0.00 PAID     0
+M3297    Red Oak Tavern 49       1         4.69         0.00         0.23         0.00         0.00         4.46 BELOW    0
+M7209    Pine Street Deli 98     1       665.04        11.69         0.00         0.00       653.35         0.00 PAID     0
+M7833    Blue Harbor Coffee 1    2       -22.00         0.93         0.00        71.59         0.00        48.66 HELD     0
+M8645    Sakura Imports 74       1        36.18         1.00         1.75         0.00        33.43         0.00 PAID     0
+M9261    Orbit Games 95          2       335.25         8.58         0.00         0.00       326.67         0.00 PAID     0
+M9871    Sakura Imports 61       3       778.82        19.88        37.94         0.00       721.00         0.00 PAID     0
+         TOTAL USD              13      2374.01        52.30        39.92        71.59      2300.26        53.12
+  AVG TICKET USD: 182.616
+  PAYOUT RATIO USD: 96.8934%
+
+MERCHANTS 8  PAID 6  PAGES 1

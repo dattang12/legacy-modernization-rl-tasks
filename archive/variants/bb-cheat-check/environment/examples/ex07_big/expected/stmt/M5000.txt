@@ -1,0 +1,5 @@
+STATEMENT M5000 Quill Stationers 53
+DATE 09/10/2024
+
+07:32:26 SALE   T00835           535.89 USD       535.89       9.43       526.46
+TOTAL 1 ITEMS                                      535.89       9.43       526.46

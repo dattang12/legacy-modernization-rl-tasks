@@ -1,0 +1,5 @@
+STATEMENT M1905 Harbor Lights Marina 96
+DATE 12/31/2024
+
+13:36:42 SALE   T47519            11.24 EUR        11.24       0.25        10.99
+TOTAL 1 ITEMS                                       11.24       0.25        10.99

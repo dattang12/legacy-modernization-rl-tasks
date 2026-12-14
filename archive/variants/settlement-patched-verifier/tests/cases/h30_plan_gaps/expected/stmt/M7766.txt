@@ -1,0 +1,6 @@
+STATEMENT M7766 Quill Stationers 90
+DATE 05/25/2025
+
+20:06:35 SALE   T89865            58.89 USD        58.89       2.16        56.73
+21:23:32 REFUND T11234            -1.26 USD        -1.26       0.00        55.47
+TOTAL 2 ITEMS                                       57.63       2.16        55.47

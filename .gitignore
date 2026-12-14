@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Harbor run outputs
+jobs/
+**/jobs/
+
+# OS / editor noise
+.DS_Store
+__pycache__/
+*.pyc

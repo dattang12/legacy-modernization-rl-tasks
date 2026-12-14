@@ -1,0 +1,5 @@
+STATEMENT M4983 Sakura Imports 23
+DATE 09/10/2024
+
+14:37:41 SALE   T66429         78127.43 USD     78127.43      50.00     78077.43
+TOTAL 1 ITEMS                                    78127.43      50.00     78077.43

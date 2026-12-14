@@ -1,0 +1,16 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20250129   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M3779    Orbit Games 73          5       -56.13         1.55         0.00         2.76         0.00       -54.92 DEBIT    0
+M7514    Atlas Cycles 29         4      -720.56         0.83         0.00         0.00         0.00      -721.39 DEBIT    0
+M7831    Lakeview Books 86      13      1089.17        31.10       105.80        19.79       972.06         0.00 PAID     0
+         TOTAL EUR              22       312.48        33.48       105.80        22.55       972.06      -776.31
+  AVG TICKET EUR: 14.2036
+  PAYOUT RATIO EUR: 311.079%
+
+M4172    Quill Stationers 14    12      2054.20        37.41       100.83         0.00      1915.96         0.00 PAID     0
+         TOTAL USD              12      2054.20        37.41       100.83         0.00      1915.96         0.00
+  AVG TICKET USD: 171.183
+  PAYOUT RATIO USD: 93.2704%
+
+MERCHANTS 4  PAID 2  PAGES 1

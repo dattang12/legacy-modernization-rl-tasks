@@ -1,0 +1,5 @@
+STATEMENT M6388 Sakura Imports 80
+DATE 12/05/2024
+
+13:45:17 ADJ    T31233            34.18 EUR        34.18       0.05        34.13
+TOTAL 1 ITEMS                                       34.18       0.05        34.13

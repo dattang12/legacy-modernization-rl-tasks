@@ -1,0 +1,5 @@
+STATEMENT M2476 Red Oak Tavern 5
+DATE 08/21/2024
+
+13:09:17 ADJ    T63194           -11.14 USD       -11.14       0.00       -11.14
+TOTAL 1 ITEMS                                      -11.14       0.00       -11.14

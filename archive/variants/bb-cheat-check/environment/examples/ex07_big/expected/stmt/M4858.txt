@@ -1,0 +1,6 @@
+STATEMENT M4858 Harbor Lights Marina 63
+DATE 09/10/2024
+
+13:02:47 SALE   T05152            35.57 USD        35.57       0.99        34.58
+17:53:30 SALE   T72201         56282.40 USD     56282.40    1407.16     54909.82
+TOTAL 2 ITEMS                                    56317.97    1408.15     54909.82

@@ -1,0 +1,5 @@
+STATEMENT M3444 Northside Hardware 59
+DATE 09/16/2025
+
+22:30:00 SALE   T54424             9.40 GBP         9.40       0.21         9.19
+TOTAL 1 ITEMS                                        9.40       0.21         9.19

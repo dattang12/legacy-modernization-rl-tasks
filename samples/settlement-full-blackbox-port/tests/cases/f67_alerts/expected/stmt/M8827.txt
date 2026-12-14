@@ -1,0 +1,6 @@
+STATEMENT M8827 Quill Stationers 22
+DATE 06/24/2024
+
+06:21:50 ADJ    T57091            31.29 EUR        31.29       0.00        31.29
+19:45:17 SALE   T76116             1.65 EUR         1.65       0.10        32.84
+TOTAL 2 ITEMS                                       32.94       0.10        32.84

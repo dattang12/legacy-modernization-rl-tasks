@@ -1,0 +1,5 @@
+STATEMENT M8504 Sakura Imports 89
+DATE 09/10/2024
+
+07:20:23 SALE   T64545             0.29 USD         0.29       0.10         0.19
+TOTAL 1 ITEMS                                        0.29       0.10         0.19

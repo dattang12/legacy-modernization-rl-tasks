@@ -1,0 +1,6 @@
+STATEMENT M4731 Sakura Imports 25
+DATE 08/29/2024
+
+11:26:30 SALE   T92293             3.10 JPY         0.02       0.10        -0.08
+20:51:08 SALE   T79342            40.44 USD        36.46       0.60        35.78
+TOTAL 2 ITEMS                                       36.48       0.70        35.78

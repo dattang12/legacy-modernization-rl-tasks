@@ -1,0 +1,29 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20250205   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M1421    Orbit Games 81          4       513.59         7.91         0.00         0.00       505.68         0.00 PAID     0
+M2582    Sakura Imports 74       3        33.97         0.70         0.00         0.00        33.27         0.00 PAID     0
+M3748    Atlas Cycles 67         2       792.46        20.80         0.00        70.80       842.46         0.00 PAID     0
+M7857    Lakeview Books 89       2       -32.23         0.46         0.00         0.00         0.00       -32.69 DEBIT    0
+         TOTAL EUR              11      1307.79        29.87         0.00        70.80      1381.41       -32.69
+  AVG TICKET EUR: 118.89
+  PAYOUT RATIO EUR: 105.629%
+
+M5693    Northside Hardware 2    8       -17.61        18.34         0.00         0.00         0.00       -35.95 DEBIT    0
+M7596    Blue Harbor Coffee 3    4       237.48        23.36        10.70         0.00       203.42         0.00 PAID     0
+         TOTAL GBP              12       219.87        41.70        10.70         0.00       203.42       -35.95
+  AVG TICKET GBP: 18.3225
+  PAYOUT RATIO GBP: 92.5183%
+
+M1307    Sakura Imports 98       8    199849.00      3212.57     19663.64         0.00    176972.79         0.00 PAID     0
+M9557    Blue Harbor Coffee 8    4     11027.00       193.17       541.69         0.00     10292.14         0.00 PAID     0
+         TOTAL JPY              12    210876.00      3405.74     20205.33         0.00    187264.93         0.00
+  AVG TICKET JPY: 17573
+  PAYOUT RATIO JPY: 88.8033%
+
+M6286    Harbor Lights Marina    1    -48508.00         0.05         0.00         0.00         0.00    -48508.05 DEBIT    0
+         TOTAL KRW               1    -48508.00         0.05         0.00         0.00         0.00    -48508.05
+  AVG TICKET KRW: -48508
+  PAYOUT RATIO KRW: 0%
+
+MERCHANTS 9  PAID 6  PAGES 1

@@ -1,0 +1,6 @@
+STATEMENT 58025 Blue Harbor Coffee 85
+DATE 04/22/2025
+
+11:09:21 SALE   T11231            77.66 USD        77.66       2.04        75.62
+19:01:04 SALE   T07936             1.84 EUR         2.00       0.25        77.37
+TOTAL 2 ITEMS                                       79.66       2.29        77.37

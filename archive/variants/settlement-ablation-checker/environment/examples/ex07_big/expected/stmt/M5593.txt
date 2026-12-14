@@ -1,0 +1,5 @@
+STATEMENT M5593 Red Oak Tavern 93
+DATE 09/10/2024
+
+10:04:37 SALE   T34672            68.11 USD        68.11       1.24        66.87
+TOTAL 1 ITEMS                                       68.11       1.24        66.87

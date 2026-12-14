@@ -1,0 +1,9 @@
+1000     T01    COUNT       2     1      5003.75      5000.00
+1000     T04    NOTXN       0     1            -        16.28
+1000     T09    NOTXN       0     1            -         4.20
+M2283    T01    NOTXN       0     1            -         2.20
+M2283    T03    NOTXN       0     1            -        19.99
+M2283    T06    NOTXN       0     1            -         0.01
+M680     T08    NOTXN       0     1            -      5000.00
+M68034   T07    NOTXN       0     1            -        10.20
+8 exceptions

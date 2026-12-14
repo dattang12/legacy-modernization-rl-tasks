@@ -1,0 +1,5 @@
+STATEMENT M3822 Søren & Døtre Bageri ApS Kbh
+DATE 03/31/2025
+
+07:29:10 SALE   T38847             9.00 USD         8.26       0.31         7.95
+TOTAL 1 ITEMS                                        8.26       0.31         7.95

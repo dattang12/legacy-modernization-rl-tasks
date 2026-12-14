@@ -1,0 +1,23 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240608   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M1002    Harbor Lights Marina    1       123.69         2.21         0.00         0.00       121.48         0.00 PAID     0
+M4575    Orbit Games 80          2         3.72         0.50         0.16         0.00         3.06         0.00 PAID     0
+M7560    Lakeview Books 87       1        12.14         0.40         0.00        11.62         0.00        23.36 HELD     0
+         TOTAL GBP               4       139.55         3.11         0.16        11.62       124.54        23.36
+  AVG TICKET GBP: 34.8875
+  PAYOUT RATIO GBP: 89.244%
+
+M4333    Atlas Cycles 48         2      8711.00       290.68         0.00         0.00      8420.32         0.00 PAID     0
+M6915    Pine Street Deli 95     3     27935.00       698.67      1361.81        36.78     25911.30         0.00 PAID     0
+         TOTAL JPY               5     36646.00       989.35      1361.81        36.78     34331.62         0.00
+  AVG TICKET JPY: 7329.2
+  PAYOUT RATIO JPY: 93.6845%
+
+M2042    Pine Street Deli 19     6      -143.49         3.87         0.00         0.00         0.00      -147.36 DEBIT    0
+M2133    Pine Street Deli 19     3        38.83         1.17         1.88         0.00        35.78         0.00 PAID     0
+         TOTAL USD               9      -104.66         5.04         1.88         0.00        35.78      -147.36
+  AVG TICKET USD: -11.6289
+  PAYOUT RATIO USD: -34.1869%
+
+MERCHANTS 7  PAID 5  PAGES 1

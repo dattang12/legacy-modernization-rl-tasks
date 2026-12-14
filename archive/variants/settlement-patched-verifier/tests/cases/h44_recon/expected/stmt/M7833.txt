@@ -1,0 +1,6 @@
+STATEMENT M7833 Blue Harbor Coffee 12
+DATE 09/29/2025
+
+10:13:50 SALE   T95161            33.03 USD        33.03       0.93        32.10
+20:44:20 REFUND T94037           -55.03 USD       -55.03       0.00       -22.93
+TOTAL 2 ITEMS                                      -22.00       0.93       -22.93

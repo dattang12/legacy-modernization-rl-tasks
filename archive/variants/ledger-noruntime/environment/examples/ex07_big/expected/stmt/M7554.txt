@@ -1,0 +1,6 @@
+STATEMENT M7554 Pine Street Deli 52
+DATE 09/10/2024
+
+08:50:37 SALE   T30856             1.49 USD         1.49       0.25         1.24
+15:51:43 SALE   T39431            36.20 USD        36.20       1.01        36.43
+TOTAL 2 ITEMS                                       37.69       1.26        36.43

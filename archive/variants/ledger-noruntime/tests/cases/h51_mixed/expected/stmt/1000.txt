@@ -1,0 +1,6 @@
+STATEMENT 1000 Søren & Døtre Bageri ApS Kbh
+DATE 03/31/2025
+
+13:56:36 ADJ    T19564            37.54 KRW         0.03       0.00         0.03
+18:14:59 SALE   T64026            36.08 USD        36.08       1.00        35.11
+TOTAL 2 ITEMS                                       36.11       1.00        35.11

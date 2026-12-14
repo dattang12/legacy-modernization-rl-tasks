@@ -1,0 +1,5 @@
+STATEMENT M8978 Pine Street Deli 50
+DATE 06/01/2024
+
+06:07:31 SALE   T22895             1.52 USD         1.39       0.25         1.14
+TOTAL 1 ITEMS                                        1.39       0.25         1.14

@@ -1,0 +1,64 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240226   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M1084    Lakeview Books 94       6        74.35         1.37         5.47        14.06        81.57         0.00 PAID     0
+M2010    Quill Stationers 58     9     45870.31      5233.14      1015.92         0.00     39621.25         0.00 PAID     2
+M3401    Blue Harbor Coffee 6   10    113482.25      2839.40      3319.28        46.59    107370.16         0.00 PAID     1
+M4029    Lakeview Books 33       7    147880.76      3701.17     10813.46        61.48    133427.61         0.00 PAID     1
+M4081    Red Oak Tavern 99       4     91218.74       127.55      2732.73         0.00     88358.46         0.00 PAID     1
+M4679    Pine Street Deli 56     6       141.04         3.77         4.11         0.00       133.16         0.00 PAID     0
+M5436    Lakeview Books 17       1         1.15         0.10         0.10        23.74         0.00        24.69 BELOW    0
+M6046    Quill Stationers 43     1         9.20         0.00         0.92        60.55        68.83         0.00 PAID     0
+M7160    Pine Street Deli 90     9    295974.48       150.20      8874.72         0.00    286949.56         0.00 PAID     2
+M7680    Harbor Lights Marina    7    191060.97        51.91     23876.13        70.20    167203.13         0.00 PAID     1
+M8334    Lakeview Books 18       7      1241.99        31.80         0.00         0.00      1210.19         0.00 PAID     0
+M9207    Red Oak Tavern 99       7    113066.10      2821.73         0.00        22.61    110266.98         0.00 PAID     2
+         TOTAL EUR              74   1000021.34     14962.14     50642.84       299.23    934690.90        24.69
+  AVG TICKET EUR: 13513.8
+  PAYOUT RATIO EUR: 93.4671%
+
+M1530    Quill Stationers 36     3    113626.40        50.21     11357.61         5.43    102224.01         0.00 PAID     1
+M1636    Red Oak Tavern 90       6      6815.60       190.69       198.74         0.00      6426.17         0.00 PAID     0
+M1684    Orbit Games 75          7       726.30        37.58        51.65         0.00       637.07         0.00 PAID     1
+M1829    Red Oak Tavern 93      10    107753.65         3.59      3232.50         0.00    104517.56         0.00 PAID     1
+M2150    Red Oak Tavern 25       4    244736.06      6118.63         0.00         0.00    238617.43         0.00 PAID     1
+M2251    Harbor Lights Marina    5       436.25        11.68        31.84        55.23       447.96         0.00 PAID     0
+M2328    Pine Street Deli 27     3    210990.36      5275.05     25714.41         0.00    180000.90         0.00 PAID     1
+M2378    Harbor Lights Marina    4    204501.76       100.49     15330.09         0.00    189071.18         0.00 PAID     2
+M2710    Atlas Cycles 82         9    158918.33         0.94      4767.52         0.00    154149.87         0.00 PAID     1
+M3040    Pine Street Deli 93    12      1923.02        19.01       190.40         0.00      1713.61         0.00 PAID     0
+M377     Red Oak Tavern 2        3     65087.54        62.52      1950.75         0.00         0.00     63074.27 HELD     2
+M37724   Sakura Imports 43       6       487.88         8.49         0.00         0.00         0.00       479.39 HELD     0
+M3775    Harbor Lights Marina    5    -73451.47       137.22         0.00         0.00         0.00    -73588.69 DEBIT    1
+M3985    Sakura Imports 66       4       138.45         3.60        16.85         0.00       118.00         0.00 PAID     1
+M4050    Blue Harbor Coffee 7    6   -272469.38        16.28         0.00         0.00         0.00   -272485.66 DEBIT    1
+M4256    Harbor Lights Marina    4    -12735.62         0.25         0.00         0.00         0.00    -12735.87 DEBIT    1
+M4566    Harbor Lights Marina    7    180180.98      4504.99     17567.59        48.40    158156.80         0.00 PAID     1
+M4576    Quill Stationers 27     8   -186019.07         0.96         0.00         0.00         0.00   -186020.03 DEBIT    1
+M4633    Harbor Lights Marina    3       196.50         5.33         0.00         0.00       191.17         0.00 PAID     0
+M4840    Quill Stationers 32     4     -5664.28         0.16         0.00         0.00         0.00     -5664.44 DEBIT    0
+M5900    Orbit Games 77          5      5061.94        50.37         0.00        26.84      5038.41         0.00 PAID     0
+M5903    Quill Stationers 45     5        68.89         2.27         0.00        63.64       130.26         0.00 PAID     1
+M6240    Red Oak Tavern 85       8    327570.26      8191.21      9581.37         0.00         0.00    309797.68 HELD     3
+M6920    Red Oak Tavern 58       5       102.03         2.12         2.49         0.00        97.42         0.00 PAID     0
+M7122    Lakeview Books 6        5      5955.49         7.92         0.00         0.00      5947.57         0.00 PAID     0
+M7255    Quill Stationers 63     5       -31.60         0.33         0.00         0.00         0.00       -31.93 DEBIT    0
+M7420    Orbit Games 13          6     77956.89        67.19      5841.72         0.00     72047.98         0.00 PAID     1
+M7496    Atlas Cycles 60         4    100832.73       125.35      2517.68         0.00     98189.70         0.00 PAID     1
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240226   PAGE   2
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M7534    Red Oak Tavern 49       4        13.60         1.10         1.56         0.00        10.94         0.00 PAID     1
+M7931    Red Oak Tavern 35       6    181758.25       111.06     22705.89         0.00    158941.30         0.00 PAID     1
+M8154    Orbit Games 67          6       707.10        12.45        69.46         0.00       625.19         0.00 PAID     0
+M8360    Quill Stationers 46     3      5393.02         0.25         0.00        61.04      5453.81         0.00 PAID     0
+M8454    Orbit Games 49          4       865.05        15.25        63.73         0.00       786.07         0.00 PAID     0
+M8987    Quill Stationers 89     2       946.52         1.11         0.00         0.00       945.41         0.00 PAID     0
+M9122    Red Oak Tavern 81       8     27899.95       674.29         0.00         0.00     27225.66         0.00 PAID     1
+M9326    Lakeview Books 23      11    198961.33      4849.43     24263.98         9.85    169857.77         0.00 PAID     1
+M9430    Blue Harbor Coffee 8    4        49.99         1.06         0.00         0.00        48.93         0.00 PAID     0
+         TOTAL USD             204   1680290.70     30660.43    145457.83       270.43   1681618.15   -177175.28
+  AVG TICKET USD: 8236.72
+  PAYOUT RATIO USD: 100.079%
+
+MERCHANTS 49  PAID 39  PAGES 2

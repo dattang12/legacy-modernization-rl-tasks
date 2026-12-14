@@ -1,0 +1,6 @@
+STATEMENT M1153 Lakeview Books 35
+DATE 10/05/2025
+
+15:59:14 SALE   T85285            44.66 USD        44.66       1.22        43.44
+19:23:16 ADJ    T69213            38.43 USD        38.43       0.00        81.87
+TOTAL 2 ITEMS                                       83.09       1.22        81.87

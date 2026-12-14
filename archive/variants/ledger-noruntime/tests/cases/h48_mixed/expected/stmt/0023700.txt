@@ -1,0 +1,6 @@
+STATEMENT 0023700 Blue Harbor Coffee 93
+DATE 09/16/2025
+
+15:33:18 SALE   T17364            22.21 USD        22.21       0.44        21.77
+21:59:58 SALE   T13067             7.80 USD         7.80       0.19        29.38
+TOTAL 2 ITEMS                                       30.01       0.63        29.38

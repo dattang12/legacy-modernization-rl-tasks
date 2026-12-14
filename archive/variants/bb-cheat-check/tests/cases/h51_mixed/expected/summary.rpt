@@ -1,0 +1,38 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20250131   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+1E3      Sakura Imports 20       2      -190.61         0.10         0.00        64.94         0.00      -125.77 DEBIT    0
+M2853    Exactly Twenty Chars    1         9.00         0.21         0.00        27.13        35.92         0.00 PAID     0
+         TOTAL CAD               3      -181.61         0.31         0.00        92.07        35.92      -125.77
+  AVG TICKET CAD: -60.5367
+  PAYOUT RATIO CAD: -19.7786%
+
+M1157    Café Zürich Gastro    2        86.99         2.45        10.56         0.00        73.98         0.00 PAID     0
+         TOTAL EUR               2        86.99         2.45        10.56         0.00        73.98         0.00
+  AVG TICKET EUR: 43.495
+  PAYOUT RATIO EUR: 85.0443%
+
+1000     Exactly Twenty Chars    0         0.00         0.00         0.00        47.16        47.16         0.00 PAID     0
+35392    Sakura Imports 36       0         0.00         0.00         0.00         4.21         0.00         4.21 CARRY    0
+M9054    Atlas Cycles 23         0         0.00         0.00         0.00        69.65        69.65         0.00 PAID     0
+         TOTAL GBP               0         0.00         0.00         0.00       121.02       116.81         4.21
+  AVG TICKET GBP: 0
+  PAYOUT RATIO GBP: 0%
+
+M8296    Harbor Lights Marina    2     14682.00        12.50         0.00        70.19     14739.69         0.00 PAID     0
+         TOTAL JPY               2     14682.00        12.50         0.00        70.19     14739.69         0.00
+  AVG TICKET JPY: 7341
+  PAYOUT RATIO JPY: 100.393%
+
+M7669    Ångström Optik        0         0.00         0.00         0.00         2.75         0.00         2.75 CARRY    0
+         TOTAL KRW               0         0.00         0.00         0.00         2.75         0.00         2.75
+  AVG TICKET KRW: 0
+  PAYOUT RATIO KRW: 0%
+
+M3822    Søren & Døtre Bage    2       -51.90        15.25         0.00         0.00         0.00       -67.15 DEBIT    0
+M6458    Ångström Optik        2      -118.31        13.18         0.00        76.31         0.00       -55.18 DEBIT    0
+         TOTAL USD               4      -170.21        28.43         0.00        76.31         0.00      -122.33
+  AVG TICKET USD: -42.5525
+  PAYOUT RATIO USD: 0%
+
+MERCHANTS 10  PAID 5  PAGES 1

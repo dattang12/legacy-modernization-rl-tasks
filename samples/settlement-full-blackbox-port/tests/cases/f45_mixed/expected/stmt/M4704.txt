@@ -1,0 +1,6 @@
+STATEMENT M4704 Harbor Lights Marina 77
+DATE 08/21/2024
+
+07:55:36 SALE   T25702             9.00 USD         9.00       0.21         8.79
+21:59:58 SALE   T80108            52.91 USD        52.91       0.98        60.72
+TOTAL 2 ITEMS                                       61.91       1.19        60.72

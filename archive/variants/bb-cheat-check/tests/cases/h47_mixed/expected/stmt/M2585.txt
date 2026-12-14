@@ -1,0 +1,6 @@
+STATEMENT M2585 Northside Hardware 71
+DATE 08/29/2024
+
+13:40:01 SALE   T17689           550.65 GBP       550.65       2.00       548.65
+19:43:59 CHBK   C38524           -26.38 CAD       -14.85      12.50       521.30
+TOTAL 2 ITEMS                                      535.80      14.50       521.30

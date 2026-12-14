@@ -1,0 +1,5 @@
+STATEMENT M5108 Quill Stationers 69
+DATE 08/29/2024
+
+21:08:22 SALE   T12493            38.11 USD     51017.00    1403.07     49613.93
+TOTAL 1 ITEMS                                    51017.00    1403.07     49613.93

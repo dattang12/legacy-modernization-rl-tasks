@@ -1,0 +1,23 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241221  PAY DATE 20241227  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E1159    KOWALSKI, IVY               0.00    1.50    1875.33    143.53      0.00     44.07     80.83    492.50    1114.40 100001
+E3215    NGUYEN, ELENA               0.00    0.00       0.71      0.10      0.00      0.02      0.04      0.55       0.00       
+         TOTAL ENG                                   1876.04    143.63      0.00     44.09     80.87    493.05    1114.40
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241221  PAY DATE 20241227  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E1560    MULLER, ANA                68.25    2.00    5182.52    650.56    321.32    117.29    285.04      0.00    3808.31 100002
+         TOTAL FIN                                   5182.52    650.56    321.32    117.29    285.04      0.00    3808.31
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241221  PAY DATE 20241227  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5782    BROWN, HIRO                 0.00    0.00    3009.61    307.23      6.20     43.64    134.08    300.96    2217.50 100003
+         TOTAL HR                                    3009.61    307.23      6.20     43.64    134.08    300.96    2217.50
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241221  PAY DATE 20241227  PAGE 4
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6743    TANAKA, ANA                 0.00    0.00       0.90      0.00      0.00      0.02      0.03      0.00       0.85 100004
+         TOTAL OPS                                      0.90      0.00      0.00      0.02      0.03      0.00       0.85
+         GRAND TOTAL                                10069.07   1101.42    327.52    205.04    500.02    794.01    7141.06
+EMPLOYEES 5  CHECKS 4

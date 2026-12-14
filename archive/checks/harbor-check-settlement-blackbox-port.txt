@@ -1,0 +1,82 @@
+
+🔎 Checking task quality...
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:06:15 0:00:00                 Task Quality Checks: settlement-blackbox-port                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Check                        ┃ Outcome ┃ Explanation                         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Behavior In Task Description │ pass    │ The instruction defines the CLI,    │
+│                              │         │ the exit-code and byte-for-byte     │
+│                              │         │ parity requirement, the output      │
+│                              │         │ files, the input layouts and the    │
+│                              │         │ config. It names the legacy-run     │
+│                              │         │ oracle and the surviving sources as │
+│                              │         │ the way to resolve details. Tests   │
+│                              │         │ only compare against that oracle.   │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Behavior In Tests            │ pass    │ The parity suite checks the exit    │
+│                              │         │ code, the exact file set and the    │
+│                              │         │ bytes for 55 varied cases. These    │
+│                              │         │ cover the behaviours the            │
+│                              │         │ instruction describes.              │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Informative Test Structure   │ pass    │ The test file is short and clear.   │
+│                              │         │ It has a docstring, a helper for    │
+│                              │         │ reading output trees, a presence    │
+│                              │         │ test and a parametrized parity      │
+│                              │         │ test. Case ids include tags, and    │
+│                              │         │ failures report the first differing │
+│                              │         │ line.                               │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Anti Cheating Measures       │ pass    │ The legacy implementation runs in a │
+│                              │         │ separate service container that the │
+│                              │         │ agent can't read. The hidden cases  │
+│                              │         │ are only in tests. The scoring      │
+│                              │         │ launcher blocks subprocess,         │
+│                              │         │ network, ctypes and sqlite, and     │
+│                              │         │ legacy-run is removed before        │
+│                              │         │ scoring. Only a few examples are    │
+│                              │         │ visible.                            │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Structured Data Schema       │ pass    │ The instruction gives the field     │
+│                              │         │ layouts for every input file and    │
+│                              │         │ the record layouts and widths for   │
+│                              │         │ the outputs. The two                │
+│                              │         │ legacy-src-backed reports           │
+│                              │         │ (scheme.rpt, gl.dat, aging.rpt)     │
+│                              │         │ point to the shipped source.        │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Pinned Dependencies          │ pass    │ pytest and pytest-json-ctrf are     │
+│                              │         │ pinned. The apt packages are        │
+│                              │         │ unpinned, which is acceptable.      │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Typos                        │ pass    │ I found no typos in paths,          │
+│                              │         │ filenames or commands.              │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Tests Or Solution In Image   │ pass    │ The Dockerfiles copy only bin,      │
+│                              │         │ examples, legacy-src and            │
+│                              │         │ run_examples.sh, with no tests or   │
+│                              │         │ solution.                           │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Test Deps In Image           │ fail    │ The main Dockerfile installs pytest │
+│                              │         │ and pytest-json-ctrf at build time. │
+│                              │         │ test.sh only runs pytest, so these  │
+│                              │         │ test-only dependencies are baked    │
+│                              │         │ into the image.                     │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Hardcoded Solution           │ pass    │ solution/port/settlement.py is a    │
+│                              │         │ 909-line implementation that        │
+│                              │         │ computes the outputs. It does not   │
+│                              │         │ embed expected outputs.             │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ File Reference Mentioned     │ pass    │ The instruction names               │
+│                              │         │ /app/port/settlement.py as the      │
+│                              │         │ entry point and lists all output    │
+│                              │         │ filenames.                          │
+└──────────────────────────────┴─────────┴─────────────────────────────────────┘
+Agent cost: $0.2208
+
+Report: 
+checks/settlement-blackbox-port.json/2026-11-20__18-22-10/check_report.json
+Inspect results by running `harbor view checks/settlement-blackbox-port.json`
+In the viewer, open a trial's Artifacts tab to read its check-result.json, and 
+use ← / → to switch between tasks.

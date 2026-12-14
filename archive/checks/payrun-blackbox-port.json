@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "checks": {
+        "behavior_in_task_description": {
+          "explanation": "Instruction defines inputs, outputs, rules, config, and explicitly states legacy output is the spec and legacy-run is the oracle for undocumented details; tests are a byte-parity check against that oracle.",
+          "outcome": "pass"
+        },
+        "behavior_in_tests": {
+          "explanation": "Tests check exit code and every output file byte for byte across 36 cases, covering all described behaviours.",
+          "outcome": "pass"
+        },
+        "informative_test_structure": {
+          "explanation": "Small, clear test file with docstrings, case tags as ids, and line-level diff messages.",
+          "outcome": "pass"
+        },
+        "anti_cheating_measures": {
+          "explanation": "Legacy implementation lives in a separate service container, hidden tests/cases are not in the image, legacy-run is removed at scoring, and the port runs under a restricted launcher blocking network/subprocess.",
+          "outcome": "pass"
+        },
+        "structured_data_schema": {
+          "explanation": "Input layouts and output record layouts/field widths are documented in instruction.md; the remaining details are discoverable via the legacy-run oracle, which the task says is authoritative.",
+          "outcome": "pass"
+        },
+        "pinned_dependencies": {
+          "explanation": "pytest and pytest-json-ctrf are pinned; the port is stdlib only; apt packages need not be pinned.",
+          "outcome": "pass"
+        },
+        "typos": {
+          "explanation": "No typos found in paths, filenames or commands.",
+          "outcome": "pass"
+        },
+        "tests_or_solution_in_image": {
+          "explanation": "Dockerfile copies only bin, examples and run_examples.sh; neither tests nor solution are copied.",
+          "outcome": "pass"
+        },
+        "test_deps_in_image": {
+          "explanation": "The environment Dockerfile installs pytest and pytest-json-ctrf at build time instead of installing them in test.sh.",
+          "outcome": "fail"
+        },
+        "hardcoded_solution": {
+          "explanation": "The solution is a real Python implementation that computes payroll from the inputs; solve.sh just installs it.",
+          "outcome": "pass"
+        },
+        "file_reference_mentioned": {
+          "explanation": "The instruction names /app/port/payrun.py and all output files (register.rpt, checks.dat, ytd.dat, exceptions.rpt, gl.dat, control.ctl).",
+          "outcome": "pass"
+        }
+      },
+      "cost_usd": 0.10495249999999999,
+      "task_name": "payrun-blackbox-port",
+      "error": null
+    }
+  ]
+}

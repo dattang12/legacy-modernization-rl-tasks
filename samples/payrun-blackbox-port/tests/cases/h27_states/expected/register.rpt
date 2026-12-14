@@ -1,0 +1,28 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250118  PAY DATE 20250124  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5062    GARCIA, LENA               77.50    4.25    1899.77    115.77    117.79     27.55     78.36    332.48    1227.82 100001
+         TOTAL ENG                                   1899.77    115.77    117.79     27.55     78.36    332.48    1227.82
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250118  PAY DATE 20250124  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E4738    KOWALSKI, DMITRI            0.00    0.00    3653.84    462.48    226.54     52.98    197.30     60.00    2654.54 100002
+         TOTAL FIN                                   3653.84    462.48    226.54     52.98    197.30     60.00    2654.54
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250118  PAY DATE 20250124  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E1714    SMITH, ANA                  0.00    0.00    2365.38    194.49    146.65     34.30      0.00    141.92    1848.02 100003
+         TOTAL HR                                    2365.38    194.49    146.65     34.30      0.00    141.92    1848.02
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250118  PAY DATE 20250124  PAGE 4
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E4358    BROWN, KEMAL               79.75    3.50    5430.65    931.01    336.70     78.74      0.00      0.00    4084.20 100004
+E2229    SMITH, ANA                 80.00    7.50    1587.75    161.19     98.44     23.02      0.00     95.27    1209.83 100005
+         TOTAL OPS                                   7018.40   1092.20    435.14    101.76      0.00     95.27    5294.03
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250118  PAY DATE 20250124  PAGE 5
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E1476    KOWALSKI, BEN               0.00    0.00    4615.38    543.29    286.15     66.92    226.52     85.00    3407.50 100006
+         TOTAL SALES                                 4615.38    543.29    286.15     66.92    226.52     85.00    3407.50
+         GRAND TOTAL                                19552.77   2408.23   1212.27    283.51    502.18    714.67   14431.91
+EMPLOYEES 6  CHECKS 6

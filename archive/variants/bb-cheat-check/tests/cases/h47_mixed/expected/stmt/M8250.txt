@@ -1,0 +1,6 @@
+STATEMENT M8250 Northside Hardware 10
+DATE 08/29/2024
+
+09:38:16 REFUND T23410           -12.50 USD       -11.27      -0.20       -11.07
+18:55:37 SALE   T50491            36.56 KRW         0.02       0.05       -11.10
+TOTAL 2 ITEMS                                      -11.25      -0.15       -11.10

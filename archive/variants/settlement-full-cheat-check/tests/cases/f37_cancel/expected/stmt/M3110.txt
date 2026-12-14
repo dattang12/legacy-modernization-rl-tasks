@@ -1,0 +1,6 @@
+STATEMENT M3110 Sakura Imports 56
+DATE 05/25/2025
+
+10:32:16 SALE   T87492            23.25 USD        23.25       0.46        22.79
+14:57:18 SALE   T33404           452.29 USD       452.29       7.97       467.11
+TOTAL 2 ITEMS                                      475.54       8.43       467.11

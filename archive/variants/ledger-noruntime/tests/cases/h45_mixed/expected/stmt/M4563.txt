@@ -1,0 +1,5 @@
+STATEMENT M4563 Northside Hardware 43
+DATE 12/05/2024
+
+16:03:34 SALE   T23620           291.89 USD       291.89       2.00       289.89
+TOTAL 1 ITEMS                                      291.89       2.00       289.89

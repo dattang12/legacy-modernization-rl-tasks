@@ -1,0 +1,5 @@
+STATEMENT M1223 Pine Street Deli 99
+DATE 08/31/2025
+
+17:28:52 ADJ    T19706             9.94 USD         9.94       0.00         9.94
+TOTAL 1 ITEMS                                        9.94       0.00         9.94

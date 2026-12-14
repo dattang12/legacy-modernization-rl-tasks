@@ -1,0 +1,5 @@
+STATEMENT M4094 Red Oak Tavern 85
+DATE 08/31/2025
+
+15:24:56 SALE   T27238           420.59 EUR       420.59      10.61       409.98
+TOTAL 1 ITEMS                                      420.59      10.61       409.98

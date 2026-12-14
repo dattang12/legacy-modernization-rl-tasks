@@ -1,0 +1,5 @@
+STATEMENT M5122 Blue Harbor Coffee 31
+DATE 08/29/2024
+
+17:16:12 SALE   T81571            12.35 USD     16533.00     248.05     16284.95
+TOTAL 1 ITEMS                                    16533.00     248.05     16284.95

@@ -1,0 +1,5 @@
+STATEMENT M2817 Atlas Cycles 44
+DATE 08/21/2024
+
+07:32:20 SALE   T52047             8.41 USD         8.41       0.20         8.21
+TOTAL 1 ITEMS                                        8.41       0.20         8.21

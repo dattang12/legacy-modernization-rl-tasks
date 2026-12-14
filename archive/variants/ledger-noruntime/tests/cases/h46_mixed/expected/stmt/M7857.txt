@@ -1,0 +1,6 @@
+STATEMENT M7857 Lakeview Books 89
+DATE 02/05/2025
+
+08:29:31 REFUND T77721           -42.23 EUR       -42.23       0.10       -42.33
+21:43:26 SALE   T86754            10.00 EUR        10.00       0.36       -32.69
+TOTAL 2 ITEMS                                      -32.23       0.46       -32.69

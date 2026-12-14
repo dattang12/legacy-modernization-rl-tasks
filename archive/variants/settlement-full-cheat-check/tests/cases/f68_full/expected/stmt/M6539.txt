@@ -1,0 +1,5 @@
+STATEMENT M6539 Lakeview Books 80
+DATE 04/29/2025
+
+15:51:42 SALE   T33643        234883.64 GBP    234883.64       2.00    234881.64
+TOTAL 1 ITEMS                                   234883.64       2.00    234881.64

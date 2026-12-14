@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "checks": {
+        "behavior_in_task_description": {
+          "explanation": "The instruction defines the CLI, the exit-code and byte-for-byte parity requirement, the output files, the input layouts and the config. It names the legacy-run oracle and the surviving sources as the way to resolve details. Tests only compare against that oracle.",
+          "outcome": "pass"
+        },
+        "behavior_in_tests": {
+          "explanation": "The parity suite checks the exit code, the exact file set and the bytes for 55 varied cases. These cover the behaviours the instruction describes.",
+          "outcome": "pass"
+        },
+        "informative_test_structure": {
+          "explanation": "The test file is short and clear. It has a docstring, a helper for reading output trees, a presence test and a parametrized parity test. Case ids include tags, and failures report the first differing line.",
+          "outcome": "pass"
+        },
+        "anti_cheating_measures": {
+          "explanation": "The legacy implementation runs in a separate service container that the agent can't read. The hidden cases are only in tests. The scoring launcher blocks subprocess, network, ctypes and sqlite, and legacy-run is removed before scoring. Only a few examples are visible.",
+          "outcome": "pass"
+        },
+        "structured_data_schema": {
+          "explanation": "The instruction gives the field layouts for every input file and the record layouts and widths for the outputs. The two legacy-src-backed reports (scheme.rpt, gl.dat, aging.rpt) point to the shipped source.",
+          "outcome": "pass"
+        },
+        "pinned_dependencies": {
+          "explanation": "pytest and pytest-json-ctrf are pinned. The apt packages are unpinned, which is acceptable.",
+          "outcome": "pass"
+        },
+        "typos": {
+          "explanation": "I found no typos in paths, filenames or commands.",
+          "outcome": "pass"
+        },
+        "tests_or_solution_in_image": {
+          "explanation": "The Dockerfiles copy only bin, examples, legacy-src and run_examples.sh, with no tests or solution.",
+          "outcome": "pass"
+        },
+        "test_deps_in_image": {
+          "explanation": "The main Dockerfile installs pytest and pytest-json-ctrf at build time. test.sh only runs pytest, so these test-only dependencies are baked into the image.",
+          "outcome": "fail"
+        },
+        "hardcoded_solution": {
+          "explanation": "solution/port/settlement.py is a 909-line implementation that computes the outputs. It does not embed expected outputs.",
+          "outcome": "pass"
+        },
+        "file_reference_mentioned": {
+          "explanation": "The instruction names /app/port/settlement.py as the entry point and lists all output filenames.",
+          "outcome": "pass"
+        }
+      },
+      "cost_usd": 0.22077239999999998,
+      "task_name": "settlement-blackbox-port",
+      "error": null
+    }
+  ]
+}

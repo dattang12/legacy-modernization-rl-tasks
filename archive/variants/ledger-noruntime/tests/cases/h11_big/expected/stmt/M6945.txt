@@ -1,0 +1,5 @@
+STATEMENT M6945 Red Oak Tavern 29
+DATE 08/31/2025
+
+12:38:07 SALE   T99792           869.84 USD       869.84      21.85       847.99
+TOTAL 1 ITEMS                                      869.84      21.85       847.99

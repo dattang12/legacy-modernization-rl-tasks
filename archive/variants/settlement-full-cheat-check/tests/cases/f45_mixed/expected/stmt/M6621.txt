@@ -1,0 +1,5 @@
+STATEMENT M6621 Lakeview Books 64
+DATE 08/21/2024
+
+15:12:52 CHBK   C07249           -56.29 USD       -56.29      12.50       -68.79
+TOTAL 1 ITEMS                                      -56.29      12.50       -68.79

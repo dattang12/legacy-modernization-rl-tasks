@@ -1,0 +1,14 @@
+M1343    T01    AMOUNT      1     1        15.61        15.60
+M1343    T03    AMOUNT      1     1       722.13       722.12
+M2281    T03    NOTERM      1     0         0.78            -
+M3661    T01    COUNT       1     2        60.37        60.37
+M3661    T02    AMOUNT      1     1         2.68         2.69
+M8086    T03    NOTERM      1     0        25.39            -
+M8086    T04    COUNT       1     2        64.60        64.60
+M8086    T06    COUNT       1     0        73.95        73.95
+M8086    T09    COUNT       1     0       696.90       696.90
+M9723    T04    AMOUNT      1     1       644.46       644.45
+M9723    T08    AMOUNT      2     2       831.47       832.47
+M9723    T7     NOTXN       0     1            -         4.00
+M9723    T78    NOTXN       0     3            -        10.00
+13 exceptions

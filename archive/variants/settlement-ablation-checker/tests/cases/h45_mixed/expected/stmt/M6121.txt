@@ -1,0 +1,6 @@
+STATEMENT M6121 Sakura Imports 15
+DATE 08/21/2024
+
+11:02:45 SALE   T46391             1.70 USD         1.70       0.10         1.60
+19:59:24 REFUND T98533           -41.45 USD       -41.45      -0.73       -39.12
+TOTAL 2 ITEMS                                      -39.75      -0.63       -39.12

@@ -1,0 +1,6 @@
+STATEMENT M1141 Harbor Lights Marina 83
+DATE 08/14/2024
+
+19:09:13 SALE   T95685           719.55 USD       719.55      18.09       701.46
+20:57:57 SALE   T76140           326.10 USD       326.10       8.25      1019.31
+TOTAL 2 ITEMS                                     1045.65      26.34      1019.31

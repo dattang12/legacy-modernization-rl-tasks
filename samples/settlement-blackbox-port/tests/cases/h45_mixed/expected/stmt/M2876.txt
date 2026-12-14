@@ -1,0 +1,7 @@
+STATEMENT M2876 Harbor Lights Marina 68
+DATE 08/21/2024
+
+21:59:59 SALE   T55575           100.00 USD       100.00       1.55        98.45
+10:13:37 SALE   T23473            64.90 USD        64.90       1.19       162.16
+21:28:42 REFUND T94122            -2.32 USD        -2.32      -0.04       159.88
+TOTAL 3 ITEMS                                      162.58       2.70       159.88

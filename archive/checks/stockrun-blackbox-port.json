@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "checks": {
+        "behavior_in_task_description": {
+          "explanation": "Task explicitly makes the legacy host's output the specification and supplies legacy-run as an oracle. It documents the inputs, output files, exit code and byte equality, so the tests check what the instruction describes. Fine-grained quirks are intentionally left to black-box discovery.",
+          "outcome": "pass"
+        },
+        "behavior_in_tests": {
+          "explanation": "Tests compare exit code, file set and bytes for 36 hidden cases covering the described features (shrink, transfers, reorder, vendor minimums, weekends, bad moves). They also check that the port is present.",
+          "outcome": "pass"
+        },
+        "informative_test_structure": {
+          "explanation": "The test file is short and clear, with docstrings, helper functions, and case ids tagged by feature. Failures report the differing line.",
+          "outcome": "pass"
+        },
+        "anti_cheating_measures": {
+          "explanation": "The legacy source lives only in a separate service container and is not copied into the agent image. Tests and solution are not in the image. The verifier removes legacy-run and the examples and runs the port under an audit-hook launcher that blocks subprocess, network, ctypes and sqlite. Hidden cases differ from the examples.",
+          "outcome": "pass"
+        },
+        "structured_data_schema": {
+          "explanation": "Input layouts are documented in a table. Output formats (po.dat widths, gl.dat fields, control.ctl) are specified. The report layouts are described only loosely, but the instruction declares the legacy output normative and provides the oracle.",
+          "outcome": "pass"
+        },
+        "pinned_dependencies": {
+          "explanation": "pytest and pytest-json-ctrf are pinned. The port uses only the standard library, and apt packages are not pinned.",
+          "outcome": "pass"
+        },
+        "typos": {
+          "explanation": "No typos found in paths, filenames or commands.",
+          "outcome": "pass"
+        },
+        "tests_or_solution_in_image": {
+          "explanation": "The Dockerfile copies only bin, examples and run_examples.sh. Tests and solution are not copied.",
+          "outcome": "pass"
+        },
+        "test_deps_in_image": {
+          "explanation": "The environment Dockerfile installs pytest and pytest-json-ctrf at build time. These are test-only dependencies and are not installed in test.sh.",
+          "outcome": "fail"
+        },
+        "hardcoded_solution": {
+          "explanation": "The solution installs a full Python reimplementation (about 400 lines) that computes the outputs from the inputs. It does not embed expected outputs.",
+          "outcome": "pass"
+        },
+        "file_reference_mentioned": {
+          "explanation": "The instruction names /app/port/stockrun.py as the entry point and lists all output filenames: stock.rpt, onhand.dat, po.dat, valuation.rpt, exceptions.rpt, gl.dat and control.ctl.",
+          "outcome": "pass"
+        }
+      },
+      "cost_usd": 0.10840709999999999,
+      "task_name": "stockrun-blackbox-port",
+      "error": null
+    }
+  ]
+}

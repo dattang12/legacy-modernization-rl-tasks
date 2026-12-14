@@ -1,0 +1,6 @@
+STATEMENT M2457 Atlas Cycles 74
+DATE 04/29/2025
+
+09:13:01 SALE   T68477             0.64 JPY         1.00       0.25         0.75
+19:30:04 SALE   T49631             0.10 USD        15.00       0.49        15.26
+TOTAL 2 ITEMS                                       16.00       0.74        15.26

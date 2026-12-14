@@ -1,0 +1,26 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240601  PAY DATE 20240607  PAGE 1
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5273    KOWALSKI, FARID            71.25   10.75    3333.04    324.68      0.00     78.33    172.32    199.98    2557.73 199997
+E4933    ROSSI, HIRO                 0.00    0.00    1923.07    167.94      6.20     45.19     51.29    252.31    1400.14 199998
+E5118    TANAKA, HIRO               72.50    7.00    1956.24    171.54    121.29     28.37     93.53    255.62    1285.89 199999
+         TOTAL FIN                                   7212.35    664.16    127.49    151.89    317.14    707.91    5243.76
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240601  PAY DATE 20240607  PAGE 2
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E1688    KOWALSKI, ELENA             0.00    0.00    2500.03    252.22    155.00     36.25    121.41    292.50    1642.65 200001
+E4547    ROSSI, IVY                 79.75    6.00    4156.16    651.28    257.68     60.26    207.81      0.00    2979.13 200002
+E8939    SILVA, CHLOE               74.50    0.00    4822.39    571.14      6.20    113.32    241.12      0.00    3890.61 200003
+         TOTAL HR                                   11478.58   1474.64    418.88    209.83    570.34    292.50    8512.39
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240601  PAY DATE 20240607  PAGE 3
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E8022    OKAFOR, DMITRI             80.00   12.25    4565.58    623.98    283.07     66.20    228.28      0.00    3364.05 200004
+         TOTAL OPS                                   4565.58    623.98    283.07     66.20    228.28      0.00    3364.05
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240601  PAY DATE 20240607  PAGE 4
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E2739    SMITH, KEMAL                0.00    0.00    1923.07    188.19      0.00     45.19     99.24    115.38    1475.07 200005
+         TOTAL SALES                                 1923.07    188.19      0.00     45.19     99.24    115.38    1475.07
+         GRAND TOTAL                                25179.58   2950.97    829.44    473.11   1215.00   1115.79   18595.27
+EMPLOYEES 8  CHECKS 8

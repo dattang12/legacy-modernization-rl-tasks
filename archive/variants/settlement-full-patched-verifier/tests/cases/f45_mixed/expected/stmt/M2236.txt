@@ -1,0 +1,6 @@
+STATEMENT M2236 Pine Street Deli 22
+DATE 08/21/2024
+
+08:02:20 SALE   T27351           147.84 EUR       147.84       3.80       144.04
+18:08:17 REFUND T77049           -57.78 EUR       -57.78      -1.44        87.70
+TOTAL 2 ITEMS                                       90.06       2.36        87.70

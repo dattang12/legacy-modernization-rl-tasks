@@ -1,0 +1,5 @@
+STATEMENT M4529 Harbor Lights Marina 5
+DATE 06/01/2024
+
+21:21:41 SALE   T76554           323.32 GBP       405.26       7.14       398.12
+TOTAL 1 ITEMS                                      405.26       7.14       398.12

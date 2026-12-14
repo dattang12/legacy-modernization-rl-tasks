@@ -1,0 +1,6 @@
+STATEMENT M2589 Blue Harbor Coffee 84
+DATE 12/05/2024
+
+10:48:19 SALE   T59398             5.00 USD         5.00       0.14         4.86
+21:59:58 REFUND T54067            -5.00 USD        -5.00      -0.09        -0.05
+TOTAL 2 ITEMS                                        0.00       0.05        -0.05

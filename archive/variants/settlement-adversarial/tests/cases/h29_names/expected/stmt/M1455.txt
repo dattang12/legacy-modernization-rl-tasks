@@ -1,0 +1,6 @@
+STATEMENT M1455 Café Zürich Gastronomie GmbH
+DATE 11/13/2025
+
+07:14:56 SALE   T78588             0.65 USD         0.65       0.10         0.55
+11:12:20 SALE   T04072          9694.21 USD      9694.21      50.00      9644.76
+TOTAL 2 ITEMS                                     9694.86      50.10      9644.76

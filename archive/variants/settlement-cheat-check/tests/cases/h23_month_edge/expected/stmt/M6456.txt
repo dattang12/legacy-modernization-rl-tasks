@@ -1,0 +1,6 @@
+STATEMENT M6456 Red Oak Tavern 87
+DATE 03/01/2024
+
+15:15:10 SALE   T28197           367.80 EUR       367.80       6.49       361.31
+15:33:41 SALE   T39837            20.07 EUR        20.07       0.40       380.98
+TOTAL 2 ITEMS                                      387.87       6.89       380.98

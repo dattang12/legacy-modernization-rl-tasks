@@ -1,0 +1,15 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251011  PAY DATE 20251017  PAGE 1
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E8262    MULLER, ELENA              80.00   11.00    2303.46    263.62    142.81     33.40    126.69      0.00    1736.94 101998
+E5487    NGUYEN, ANA                74.00    0.00    1459.28    162.34     90.48     21.16     80.11      0.00    1105.19 101999
+E3826    TANAKA, LENA                0.00    0.00    5512.82   1055.52    341.79     79.94    302.65      0.00    3732.92 102001
+         TOTAL HR                                    9275.56   1481.48    575.08    134.50    509.45      0.00    6575.05
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251011  PAY DATE 20251017  PAGE 2
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E7572    KOWALSKI, ELENA            72.25   12.00    6234.11    990.94    386.51     90.39    311.71      0.00    4454.56 102002
+E9501    MULLER, KEMAL              75.75    0.00    5018.73    723.64    311.16     72.77    250.94      0.00    3660.22 102003
+         TOTAL SALES                                11252.84   1714.58    697.67    163.16    562.65      0.00    8114.78
+         GRAND TOTAL                                20528.40   3196.06   1272.75    297.66   1072.10      0.00   14689.83
+EMPLOYEES 5  CHECKS 5

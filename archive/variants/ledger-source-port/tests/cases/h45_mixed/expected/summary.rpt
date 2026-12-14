@@ -1,0 +1,94 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20241205   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M1424    Orbit Games 92          1         0.69         0.06         0.01         0.00         0.00         0.62 BELOW    0
+M1648    Red Oak Tavern 1        3       -25.17        -0.25         0.00       114.36        89.44         0.00 PAID     0
+M1775    Blue Harbor Coffee 3    1       339.75         5.15        41.82         0.00       292.78         0.00 PAID     0
+M2817    Red Oak Tavern 75       4      6008.29        90.30         0.00         0.00      5917.99         0.00 PAID     1
+M3919    Sakura Imports 98       2        57.61         1.11         5.65         0.00        50.85         0.00 PAID     0
+M4128    Orbit Games 92          1         4.42         0.25         0.10         0.00         0.00         4.07 BELOW    0
+M4185    Red Oak Tavern 76       2       -66.22        15.25         0.00        25.00         0.00       -56.47 DEBIT    0
+M4704    Northside Hardware 5    0         0.00         0.00         0.00       -10.04         0.00       -10.04 CARRY    0
+M4718    Pine Street Deli 22     2       390.18        28.85         0.00         8.35       369.68         0.00 PAID     0
+M5231    Orbit Games 61          4    176604.42      4857.02         0.00         0.00    171747.40         0.00 PAID     2
+M5484    Orbit Games 56          2        14.27         0.78         0.40         7.76        20.85         0.00 PAID     0
+M6218    Blue Harbor Coffee 1    0         0.00         0.00         0.00         0.00         0.00         0.00 CARRY    0
+M6388    Sakura Imports 80       1        34.18         0.05         0.00         4.11        38.24         0.00 PAID     0
+M6517    Sakura Imports 44       3    116557.72         4.07         0.00         0.00    116553.65         0.00 PAID     1
+M6975    Orbit Games 89          1        70.65         1.29         0.00         0.00        69.36         0.00 PAID     0
+M7091    Pine Street Deli 52     1        56.24         1.65         4.09       103.86       154.36         0.00 PAID     0
+M7131    Atlas Cycles 45         1     74154.30      2039.34      7211.49         9.00     64912.47         0.00 PAID     1
+M7398    Sakura Imports 96       3    150006.48         3.97         0.00         0.00    150002.51         0.00 PAID     1
+M7983    Red Oak Tavern 4        1       -27.29        -0.48         0.00         0.00         0.00       -26.81 DEBIT    0
+M8667    Pine Street Deli 95     2        51.22         0.99         0.00         2.19        52.42         0.00 PAID     0
+M9499    Sakura Imports 98       3      6715.48       201.26       651.42         0.00      5862.80         0.00 PAID     1
+         TOTAL EUR              38    530947.22      7250.66      7914.98       264.59    516134.80       -88.63
+  AVG TICKET EUR: 13972.3
+  PAYOUT RATIO EUR: 97.2102%
+
+M1247    Harbor Lights Marina    3        69.20         0.93         2.04         0.00         0.00        66.23 BELOW    0
+M1329    Lakeview Books 84       1        71.54         2.07         0.00         0.00        69.47         0.00 PAID     0
+M1520    Sakura Imports 12       3    222053.25      6106.95         0.00         0.00    215946.30         0.00 PAID     1
+M1706    Lakeview Books 64       2       522.89         1.17         0.00        50.00       571.72         0.00 PAID     0
+M1914    Sakura Imports 15       1        47.85         0.89         1.40         0.00        45.56         0.00 PAID     0
+M1972    Northside Hardware 3    2        87.42         1.03         6.47        25.00       104.92         0.00 PAID     0
+M2006    Atlas Cycles 44         2         0.00      -370.02        37.00         0.00       333.02         0.00 PAID     2
+M2061    Blue Harbor Coffee 9    2    183728.71         4.00     13779.35         0.00    169945.36         0.00 PAID     1
+M2236    Northside Hardware 5    5    495226.67     10761.01     36334.92         0.00    448130.74         0.00 PAID     4
+M2291    Harbor Lights Marina    2       166.76         2.05        20.58         0.00       144.13         0.00 PAID     0
+M2364    Pine Street Deli 24     5     61967.98      1704.84         0.00       -59.10     60204.04         0.00 PAID     1
+M2378    Harbor Lights Marina    0         0.00         0.00         0.00         9.00         9.00         0.00 PAID     0
+M2476    Lakeview Books 15       1         0.61         0.06         0.04        93.20         0.00        93.71 BELOW    1
+M2589    Blue Harbor Coffee 8    2         0.00         0.05         0.00        25.00        24.95         0.00 PAID     0
+M3135    Quill Stationers 79     1         1.23         0.25         0.02         0.00         0.00         0.96 BELOW    0
+M3415    Harbor Lights Marina    0         0.00         0.00         0.00        25.00        25.00         0.00 PAID     0
+M3526    Quill Stationers 13     1    163236.48         2.00      4897.03         9.00    158346.45         0.00 PAID     1
+M3760    Northside Hardware 4    2       435.43         4.00         0.00         0.00       431.43         0.00 PAID     0
+M3837    Pine Street Deli 83     1        38.68         1.16         0.00         0.00        37.52         0.00 PAID     0
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20241205   PAGE   2
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M4019    Blue Harbor Coffee 7    2        39.86         0.83         0.00         0.00         0.00        39.03 BELOW    0
+M4051    Northside Hardware 7    1      -663.12       -11.60         0.00         9.00         0.00      -642.52 DEBIT    0
+M4548    Sakura Imports 84       1       181.50         5.09        13.23         0.00       163.18         0.00 PAID     1
+M4563    Northside Hardware 4    1       291.89         2.00         0.00         0.00       289.89         0.00 PAID     0
+M4727    Pine Street Deli 19     2    208131.71      5724.68     15180.52        10.73    187237.24         0.00 PAID     1
+M4900    Northside Hardware 8    2    -49900.00     -1247.15         0.00         0.00         0.00    -48652.85 DEBIT    1
+M5314    Quill Stationers 71     0         0.00         0.00         0.00         0.00         0.00         0.00 CARRY    0
+M5568    Orbit Games 46          1       -57.78        -1.01         0.00         0.00         0.00       -56.77 DEBIT    1
+M5661    Atlas Cycles 52         2        -9.60         0.13         0.00        50.00        40.27         0.00 PAID     0
+M5732    Blue Harbor Coffee 4    1     77997.61      2145.03      9481.57         0.00     66371.01         0.00 PAID     1
+M5761    Sakura Imports 83       6     27204.32       748.72      3306.95        50.00     23198.65         0.00 PAID     1
+M5846    Quill Stationers 72     3    144795.94      2172.59         0.00         0.00    142623.35         0.00 PAID     1
+M5848    Atlas Cycles 28         1       753.46         2.00         0.00         2.79       754.25         0.00 PAID     0
+M6121    Quill Stationers 17     1       613.95         2.00        45.89         0.00       566.06         0.00 PAID     0
+M6125    Blue Harbor Coffee 4    0         0.00         0.00         0.00        25.00        25.00         0.00 PAID     0
+M6241    Harbor Lights Marina    1    114770.78         2.00     11476.87         0.00    103291.91         0.00 PAID     1
+M6348    Quill Stationers 53     3       834.37        23.25        81.11         0.00       730.01         0.00 PAID     0
+M6491    Lakeview Books 90       1       -54.94        -1.37         0.00         2.98         0.00       -50.59 DEBIT    0
+M6733    Red Oak Tavern 35       4      1082.45        21.31       132.64        50.00       978.50         0.00 PAID     0
+M6736    Orbit Games 12          3     27655.87       415.02      2043.06         0.00     25197.79         0.00 PAID     1
+M6892    Northside Hardware 5    2   -161884.91     -4046.82         0.00         0.00         0.00   -157838.09 DEBIT    1
+M7015    Lakeview Books 53       2    217842.62      5990.87     21185.17        25.00    190691.58         0.00 PAID     1
+M7077    Harbor Lights Marina    1        19.02         0.77         1.36         7.45         0.00        24.34 BELOW    0
+M7110    Harbor Lights Marina    3       779.38         2.15        58.29         0.00       718.94         0.00 PAID     0
+M7277    Red Oak Tavern 8        0         0.00         0.00         0.00         0.00         0.00         0.00 CARRY    0
+M7518    Quill Stationers 62     5     14298.93     -2178.51      1647.74         0.00     14829.70         0.00 PAID     2
+M8166    Red Oak Tavern 64       4    208643.43      5738.19     25363.15         9.00    177551.09         0.00 PAID     1
+M8229    Sakura Imports 15       2       889.54         2.76         0.00        50.00       936.78         0.00 PAID     0
+M8346    Harbor Lights Marina    3       100.93         1.67         2.48        50.00       146.78         0.00 PAID     0
+M8442    Atlas Cycles 2          1       -41.45        -1.04         0.00        50.00         0.00         9.59 BELOW    0
+M8556    Northside Hardware 4    2      1078.17         4.00        32.22         0.00      1041.95         0.00 PAID     0
+M8557    Harbor Lights Marina    4         6.19        -0.31         0.65         0.00         0.00         5.85 BELOW    0
+M8617    Harbor Lights Marina    2        61.24         1.05         1.50         0.00         0.00        58.69 BELOW    0
+M8655    Quill Stationers 13     1     15261.87       419.80         0.00         0.00     14842.07         0.00 PAID     1
+M8719    Red Oak Tavern 5        2        39.86         1.66         4.77         0.00        33.43         0.00 PAID     1
+M8891    Sakura Imports 1        1     21705.19         2.00      2170.31         0.00     19532.88         0.00 PAID     1
+M9332    Harbor Lights Marina    3     54884.93         2.25         0.00        50.00     54932.68         0.00 PAID     1
+X264                             0         0.00         0.00         0.00        -0.45         0.00        -0.45 ORPHAN   0
+X379                             0         0.00         0.00         0.00        20.94         0.00        20.94 ORPHAN   0
+         TOTAL USD             110   2055007.91     34166.45    147308.33       639.54   2081094.60   -206921.93
+  AVG TICKET USD: 18681.9
+  PAYOUT RATIO USD: 101.269%
+
+MERCHANTS 79  PAID 56  PAGES 2

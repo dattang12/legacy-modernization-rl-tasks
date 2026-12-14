@@ -1,0 +1,23 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240628  PAY DATE 20240703  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E8497    SMITH, DMITRI              73.25    0.00    4455.75    490.62    276.26     64.61    220.56      0.00    3403.70 100001
+         TOTAL ENG                                   4455.75    490.62    276.26     64.61    220.56      0.00    3403.70
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240628  PAY DATE 20240703  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6160    NGUYEN, GRACE              79.50    8.00    5558.28    986.93    344.61     80.60    277.91      0.00    3868.23 100002
+         TOTAL FIN                                   5558.28    986.93    344.61     80.60    277.91      0.00    3868.23
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240628  PAY DATE 20240703  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E9679    SILVA, ANA                 78.00    8.00    2919.42    313.98    181.00     42.33    160.57      0.00    2221.54 100003
+         TOTAL HR                                    2919.42    313.98    181.00     42.33    160.57      0.00    2221.54
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240628  PAY DATE 20240703  PAGE 4
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5081    KOWALSKI, DMITRI           75.75    0.25    3765.21    375.80    233.44     54.60    176.02    564.78    2360.57 100004
+E3400    MULLER, KEMAL               0.00    0.00    2365.38    220.87    146.65     34.30     72.62      0.00    1890.94 100005
+         TOTAL SALES                                 6130.59    596.67    380.09     88.90    248.64    564.78    4251.51
+         GRAND TOTAL                                19064.04   2388.20   1181.96    276.44    907.68    564.78   13744.98
+EMPLOYEES 5  CHECKS 5

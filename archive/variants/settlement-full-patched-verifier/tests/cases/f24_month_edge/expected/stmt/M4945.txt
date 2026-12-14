@@ -1,0 +1,6 @@
+STATEMENT M4945 Pine Street Deli 65
+DATE 07/03/2025
+
+06:41:59 SALE   T17521             9.16 GBP        11.64       0.39        11.25
+09:54:44 SALE   T10858             1.43 USD         1.43       0.25        12.43
+TOTAL 2 ITEMS                                       13.07       0.64        12.43

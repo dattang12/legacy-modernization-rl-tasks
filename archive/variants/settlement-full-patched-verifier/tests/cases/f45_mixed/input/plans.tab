@@ -1,0 +1,10 @@
+# plan|scheme|type|pct|fixed|min_fee|max_fee
+STD|*|SALE|2.5|0.10|0.25|
+STD|AMEX|SALE|3.5|0.10|0.25|40
+STD|*|REFUND|2.5|0||
+STD|*|CHBK|0|15.00
+GOLD|*|SALE|1.75|0.05|0.10|50
+GOLD|mc|sale|1.5|0.05|0.10
+GOLD|*|REFUND|1.75|0||
+GOLD|*|CHBK|0|12.50|0|
+STD|*|ADJ|0|0|0|

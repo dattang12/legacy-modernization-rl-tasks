@@ -1,0 +1,16 @@
+M1048    T03    NOTXN       0     1            -       790.37
+M2258    T03    NOTXN       0     1            -       812.99
+M2854    T06    NOTXN       0     1            -        57.85
+M2984    T09    COUNT       1     2         1.89        19.40
+M4110    T07    COUNT       1     2       890.05      1244.19
+M4558    T01    NOTXN       0     1            -         5.55
+M4896    T07    NOTXN       0     1            -       810.77
+M5107    T03    NOTXN       0     1            -         0.29
+M5760    T02    NOTXN       0     1            -       744.14
+M5928    T06    NOTXN       0     1            -        54.97
+M6343    T02    NOTXN       0     1            -    102223.93
+M6654    T08    NOTXN       0     1            -     37245.00
+M7045    T04    COUNT       2     3       517.89       518.03
+M7836    T02    NOTXN       0     1            -         1.85
+M9108    T03    NOTXN       0     1            -        35.00
+15 exceptions

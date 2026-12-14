@@ -1,0 +1,7 @@
+STATEMENT M8346 Harbor Lights Marina 46
+DATE 12/05/2024
+
+10:11:09 SALE   T52201             0.50 USD         0.50       0.06         0.44
+21:59:59 SALE   T55575           100.00 USD       100.00       1.55        98.89
+21:23:45 SALE   T66030             0.43 USD         0.43       0.06        99.26
+TOTAL 3 ITEMS                                      100.93       1.67        99.26

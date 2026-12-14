@@ -1,0 +1,6 @@
+STATEMENT M1267 Blue Harbor Coffee 45
+DATE 12/03/2024
+
+09:10:08 SALE   T96887             0.87 USD         0.87       0.10         0.77
+09:26:24 SALE   T68762            22.78 EUR        24.72       0.48        25.01
+TOTAL 2 ITEMS                                       25.59       0.58        25.01

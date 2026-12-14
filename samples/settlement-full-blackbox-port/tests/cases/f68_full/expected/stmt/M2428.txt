@@ -1,0 +1,5 @@
+STATEMENT M2428 Lakeview Books 63
+DATE 04/29/2025
+
+14:05:08 SALE   T39100           167.97 USD       233.20       6.16       227.04
+TOTAL 1 ITEMS                                      233.20       6.16       227.04

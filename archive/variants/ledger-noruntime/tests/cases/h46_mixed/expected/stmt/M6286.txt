@@ -1,0 +1,5 @@
+STATEMENT M6286 Harbor Lights Marina 59
+DATE 02/05/2025
+
+10:07:31 ADJ    T62614           -37.40 USD    -48508.00       0.05    -48508.05
+TOTAL 1 ITEMS                                   -48508.00       0.05    -48508.05

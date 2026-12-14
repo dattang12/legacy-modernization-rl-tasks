@@ -1,0 +1,6 @@
+STATEMENT M4185 Red Oak Tavern 76
+DATE 12/05/2024
+
+12:03:57 CHBK   C39353           -68.53 EUR       -68.53      15.00       -83.53
+21:59:58 SALE   T33113             2.31 EUR         2.31       0.25       -81.47
+TOTAL 2 ITEMS                                      -66.22      15.25       -81.47

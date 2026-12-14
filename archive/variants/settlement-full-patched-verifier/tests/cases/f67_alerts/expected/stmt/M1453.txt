@@ -1,0 +1,5 @@
+STATEMENT M1453 Atlas Cycles 24
+DATE 06/24/2024
+
+14:17:58 SALE   T35841         54350.06 USD     54350.06      50.00     54300.06
+TOTAL 1 ITEMS                                    54350.06      50.00     54300.06

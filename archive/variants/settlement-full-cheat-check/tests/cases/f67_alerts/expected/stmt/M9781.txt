@@ -1,0 +1,5 @@
+STATEMENT M9781 Pine Street Deli 78
+DATE 06/24/2024
+
+20:14:26 SALE   T41677            48.84 USD        48.84       0.90        47.94
+TOTAL 1 ITEMS                                       48.84       0.90        47.94

@@ -1,0 +1,6 @@
+STATEMENT M1621 Northside Hardware 90
+DATE 08/31/2025
+
+12:04:56 SALE   T70540            56.62 EUR        56.62       1.04        55.58
+18:12:23 SALE   T32826             2.77 EUR         2.77       0.10        58.25
+TOTAL 2 ITEMS                                       59.39       1.14        58.25

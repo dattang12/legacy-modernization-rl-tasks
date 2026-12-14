@@ -1,0 +1,21 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20251005   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M5950    Harbor Lights Marina    2       784.08        26.65         0.00         0.00       757.43         0.00 PAID     0
+M8086    Quill Stationers 63     4       858.85        21.87        41.84        16.13       811.27         0.00 PAID     0
+         TOTAL EUR               6      1642.93        48.52        41.84        16.13      1568.70         0.00
+  AVG TICKET EUR: 273.822
+  PAYOUT RATIO EUR: 95.4819%
+
+M1153    Lakeview Books 35       2        83.09         1.22         0.00         0.00        81.87         0.00 PAID     0
+M1343    Blue Harbor Coffee 1    3       693.98        18.64        33.76         0.00       641.58         0.00 PAID     0
+M2281    Quill Stationers 38     4      -262.30        32.33         0.00        37.55         0.00      -257.08 DEBIT    0
+M3339    Atlas Cycles 74         2       116.59         2.14         5.72         0.00       108.73         0.00 PAID     0
+M3661    Quill Stationers 97     4        39.31         2.11         0.00        28.23        65.43         0.00 PAID     0
+M7384    Sakura Imports 75       3      -120.29        15.25         0.00         0.00         0.00      -135.54 DEBIT    0
+M9723    Pine Street Deli 73     6      1604.88        28.45         0.00         0.00      1576.43         0.00 PAID     0
+         TOTAL USD              24      2155.26       100.14        39.48        65.78      2474.04      -392.62
+  AVG TICKET USD: 89.8025
+  PAYOUT RATIO USD: 114.791%
+
+MERCHANTS 9  PAID 7  PAGES 1

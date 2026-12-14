@@ -1,0 +1,5 @@
+STATEMENT M5032 Pine Street Deli 29
+DATE 04/29/2025
+
+19:19:23 SALE   T92079             2.64 USD         2.64       0.25         2.39
+TOTAL 1 ITEMS                                        2.64       0.25         2.39

@@ -1,0 +1,5 @@
+STATEMENT M2799 Red Oak Tavern 37
+DATE 08/29/2024
+
+17:53:37 SALE   T86468           358.14 KRW        41.00       0.67        40.33
+TOTAL 1 ITEMS                                       41.00       0.67        40.33

@@ -1,0 +1,5 @@
+STATEMENT M2239 Quill Stationers 28
+DATE 04/29/2025
+
+22:30:00 CHB    T81385             8.89 CAD         8.89       0.00         8.89
+TOTAL 1 ITEMS                                        8.89       0.00         8.89

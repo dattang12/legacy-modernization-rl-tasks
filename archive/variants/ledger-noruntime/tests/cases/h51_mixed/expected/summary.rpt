@@ -1,0 +1,39 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20250331   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M6815    Crème Brûlée Pati    1         2.20         0.10         0.06         0.00         2.04         0.00 PAID     0
+M8145    Atlas Cycles 10         2        12.51         0.10         0.31        47.16        59.26         0.00 PAID     1
+         TOTAL CAD               3        14.71         0.20         0.37        47.16        61.30         0.00
+  AVG TICKET CAD: 4.90333
+  PAYOUT RATIO CAD: 416.723%
+
+0015826  Sakura Imports 4        0         0.00         0.00         0.00        27.13        27.13         0.00 PAID     0
+M3822    Søren & Døtre Bage    1         8.26         0.31         0.99         0.00         6.96         0.00 PAID     0
+M9893    Northside Hardware 5    1         8.26         0.19         0.00         0.00         0.00         8.07 BELOW    1
+         TOTAL EUR               2        16.52         0.50         0.99        27.13        34.09         8.07
+  AVG TICKET EUR: 8.26
+  PAYOUT RATIO EUR: 206.356%
+
+64448    Søren & Døtre Bage    0         0.00         0.00         0.00        64.94        64.94         0.00 PAID     0
+M7669    Pine Street Deli 42     1         0.00         0.00         0.00         0.00         0.00         0.00 DEBIT    0
+         TOTAL GBP               1         0.00         0.00         0.00        64.94        64.94         0.00
+  AVG TICKET GBP: 0
+  PAYOUT RATIO GBP: 0%
+
+0441     Søren & Døtre Bage    1     50000.00        50.00         0.00         0.00     49950.00         0.00 PAID     1
+         TOTAL JPY               1     50000.00        50.00         0.00         0.00     49950.00         0.00
+  AVG TICKET JPY: 50000
+  PAYOUT RATIO JPY: 99.9%
+
+15826    Northside Hardware S    2    -21809.00         0.00         0.00         0.00         0.00    -21809.00 HELD     0
+         TOTAL KRW               2    -21809.00         0.00         0.00         0.00         0.00    -21809.00
+  AVG TICKET KRW: -10904.5
+  PAYOUT RATIO KRW: 0%
+
+1000     Søren & Døtre Bage    2        36.11         1.00         1.05        70.19       104.25         0.00 PAID     0
+M2462    Blue Harbor Coffee 7    4       -12.61         0.92         0.00        76.31        62.78         0.00 PAID     1
+         TOTAL USD               6        23.50         1.92         1.05       146.50       167.03         0.00
+  AVG TICKET USD: 3.91667
+  PAYOUT RATIO USD: 710.766%
+
+MERCHANTS 11  PAID 8  PAGES 1

@@ -1,0 +1,5 @@
+STATEMENT M8415 Quill Stationers 10
+DATE 08/07/2024
+
+18:30:17 SALE   T34896        112787.27 JPY    112787.00    1973.82    110813.18
+TOTAL 1 ITEMS                                   112787.00    1973.82    110813.18

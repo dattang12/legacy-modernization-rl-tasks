@@ -1,0 +1,6 @@
+STATEMENT M2776 Harbor Lights Marina 64
+DATE 08/29/2025
+
+13:23:16 SALE   T45656             0.44 USD       597.00      15.03       581.97
+19:30:49 SALE   T50997           630.23 KRW       630.00      15.85      1196.12
+TOTAL 2 ITEMS                                     1227.00      30.88      1196.12

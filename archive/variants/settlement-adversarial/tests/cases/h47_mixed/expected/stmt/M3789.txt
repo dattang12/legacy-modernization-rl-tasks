@@ -1,0 +1,5 @@
+STATEMENT M3789 Red Oak Tavern 95
+DATE 08/29/2024
+
+11:16:45 REFUND T82184          -810.60 CAD      -810.60     -14.19      -796.41
+TOTAL 1 ITEMS                                     -810.60     -14.19      -796.41

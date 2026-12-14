@@ -1,0 +1,6 @@
+STATEMENT M9924 Exactly Twenty Chars!
+DATE 11/13/2025
+
+19:18:12 REFUND T30165          -194.37 USD      -194.37       0.00      -194.37
+13:06:14 SALE   T40424           709.45 USD       709.45      17.84       497.24
+TOTAL 2 ITEMS                                      515.08      17.84       497.24

@@ -1,0 +1,6 @@
+STATEMENT M1972 Northside Hardware 32
+DATE 12/05/2024
+
+17:38:38 ADJ    T95984            34.51 USD        34.51       0.05        34.46
+21:59:58 SALE   T80108            52.91 USD        52.91       0.98        86.39
+TOTAL 2 ITEMS                                       87.42       1.03        86.39

@@ -1,0 +1,5 @@
+STATEMENT M8368 Northside Hardware 25
+DATE 04/29/2025
+
+08:49:31 SALE   T43523        200974.38 EUR    171491.44       2.00    171489.44
+TOTAL 1 ITEMS                                   171491.44       2.00    171489.44

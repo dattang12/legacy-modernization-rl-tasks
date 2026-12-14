@@ -1,0 +1,6 @@
+STATEMENT M5484 Orbit Games 56
+DATE 12/05/2024
+
+22:00:01 SALE   T46948             2.08 USD         1.92       0.25         1.67
+20:55:39 SALE   T36874            12.35 EUR        12.35       0.53        13.49
+TOTAL 2 ITEMS                                       14.27       0.78        13.49

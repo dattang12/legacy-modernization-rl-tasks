@@ -1,0 +1,6 @@
+STATEMENT M2947 Quill Stationers 57
+DATE 04/29/2025
+
+08:17:08 SALE   T47852             2.56 GBP         3.00       0.25         2.75
+18:13:00 CHB    T29854           271.91 EUR       271.91       0.00       274.66
+TOTAL 2 ITEMS                                      274.91       0.25       274.66

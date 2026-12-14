@@ -1,0 +1,5 @@
+STATEMENT M5848 Atlas Cycles 28
+DATE 12/05/2024
+
+12:04:17 SALE   T44549           753.46 USD       753.46       2.00       751.46
+TOTAL 1 ITEMS                                      753.46       2.00       751.46

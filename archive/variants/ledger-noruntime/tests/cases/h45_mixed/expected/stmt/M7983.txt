@@ -1,0 +1,5 @@
+STATEMENT M7983 Red Oak Tavern 4
+DATE 12/05/2024
+
+14:06:25 REFUND T80643           -27.29 EUR       -27.29      -0.48       -26.81
+TOTAL 1 ITEMS                                      -27.29      -0.48       -26.81

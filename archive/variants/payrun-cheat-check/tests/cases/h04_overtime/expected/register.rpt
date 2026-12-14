@@ -1,0 +1,24 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240210  PAY DATE 20240216  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E7038    BROWN, GRACE               70.20   14.00    1805.93    207.79    111.97     26.19     72.24      0.00    1387.74 100001
+         TOTAL ENG                                   1805.93    207.79    111.97     26.19     72.24      0.00    1387.74
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240210  PAY DATE 20240216  PAGE 2
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6243    BROWN, BEN                 80.00   13.20    6291.86   1123.40    390.10     91.23    311.45      0.00    4375.68 100002
+E8984    ROSSI, CHLOE                0.00    0.00    3009.61    406.77    186.60     43.64    150.48      0.00    2222.12 100003
+E9978    TANAKA, ELENA               0.00    0.00    3009.61    471.93    186.60     43.64    150.48      0.00    2156.96 100004
+E2272    TANAKA, KEMAL              76.25    2.45    3844.74    517.70    238.37     55.75    192.24      0.00    2840.68 100005
+         TOTAL HR                                   16155.82   2519.80   1001.67    234.26    804.65      0.00   11595.44
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240210  PAY DATE 20240216  PAGE 3
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5050    BROWN, BEN                  0.00    0.00    4615.38    840.00    286.15     66.92    253.38      0.00    3168.93 100006
+E1821    NGUYEN, ANA                74.00    9.25    2785.64    284.72    172.71     40.39    153.21      0.00    2134.61 100007
+E2872    ROSSI, BEN                  0.00    0.00    2000.00    249.73    124.00     29.00    109.80      0.00    1487.47 100008
+E1669    ROSSI, JONAS                0.00    0.00    3653.84    512.07    226.54     52.98    200.60      0.00    2661.65 100009
+E9206    TANAKA, KEMAL               0.00    0.00    5512.82   1015.83    341.79     79.94    302.65      0.00    3772.61 100010
+         TOTAL OPS                                  18567.68   2902.35   1151.19    269.23   1019.64      0.00   13225.27
+         GRAND TOTAL                                36529.43   5629.94   2264.83    529.68   1896.53      0.00   26208.45
+EMPLOYEES 10  CHECKS 10

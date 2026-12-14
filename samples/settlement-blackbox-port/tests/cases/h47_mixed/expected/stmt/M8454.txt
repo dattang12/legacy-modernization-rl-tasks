@@ -1,0 +1,5 @@
+STATEMENT M8454 Atlas Cycles 54
+DATE 08/29/2024
+
+10:14:28 REFUND T27549           -46.43 USD       -63.26      -1.11       -62.15
+TOTAL 1 ITEMS                                      -63.26      -1.11       -62.15

@@ -1,0 +1,5 @@
+STATEMENT 0076286 Harbor Lights Marina 62
+DATE 04/29/2025
+
+21:30:57 SALE   T96957            46.55 JPY        47.00       1.32        45.68
+TOTAL 1 ITEMS                                       47.00       1.32        45.68

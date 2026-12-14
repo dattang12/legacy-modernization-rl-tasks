@@ -1,0 +1,7 @@
+STATEMENT M4347 Harbor Lights Marina 95
+DATE 01/22/2024
+
+10:16:51 SALE   T42363             3.86 EUR         3.86       0.25         3.61
+13:32:51 ADJ    T85340            38.84 EUR        38.84       0.00        42.45
+21:31:19 REFUND T97879            -2.36 USD        -2.18       0.00        40.27
+TOTAL 3 ITEMS                                       40.52       0.25        40.27

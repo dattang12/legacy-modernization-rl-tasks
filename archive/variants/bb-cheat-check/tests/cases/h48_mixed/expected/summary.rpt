@@ -1,0 +1,31 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20250820   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M8631    Orbit Games 40          0         0.00         0.00         0.00         4.43         4.43         0.00 PAID     0
+         TOTAL EUR               0         0.00         0.00         0.00         4.43         4.43         0.00
+  AVG TICKET EUR: 0
+  PAYOUT RATIO EUR: 0%
+
+M86370   Lakeview Books 67       1         9.92         0.22         0.00         0.00         0.00         9.70 HELD     0
+M9108    Northside Hardware 5    1        -8.60         0.00         0.00         0.00         0.00        -8.60 DEBIT    0
+         TOTAL GBP               2         1.32         0.22         0.00         0.00         0.00         1.10
+  AVG TICKET GBP: 0.66
+  PAYOUT RATIO GBP: 0%
+
+M2283    Quill Stationers 25     1      5000.00        50.00         0.00        34.73         0.00      4984.73 HELD     0
+         TOTAL JPY               1      5000.00        50.00         0.00        34.73         0.00      4984.73
+  AVG TICKET JPY: 5000
+  PAYOUT RATIO JPY: 0%
+
+M9178    Blue Harbor Coffee 5    1     12476.00       312.00      1520.50        72.48         0.00     10715.98 HELD     0
+         TOTAL KRW               1     12476.00       312.00      1520.50        72.48         0.00     10715.98
+  AVG TICKET KRW: 12476
+  PAYOUT RATIO KRW: 0%
+
+0064821  Blue Harbor Coffee 9   11        38.02         1.14         0.00         0.00         0.00        36.88 HELD     0
+1E3      Harbor Lights Marina    3        21.20         0.89         0.00         0.00        20.31         0.00 PAID     0
+         TOTAL USD              14        59.22         2.03         0.00         0.00        20.31        36.88
+  AVG TICKET USD: 4.23
+  PAYOUT RATIO USD: 34.2958%
+
+MERCHANTS 7  PAID 2  PAGES 1

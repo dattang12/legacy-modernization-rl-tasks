@@ -1,0 +1,5 @@
+STATEMENT M6224 Sakura Imports 51
+DATE 08/29/2024
+
+20:14:44 SALE   T78248             1.55 GBP         2.02       0.25         1.77
+TOTAL 1 ITEMS                                        2.02       0.25         1.77

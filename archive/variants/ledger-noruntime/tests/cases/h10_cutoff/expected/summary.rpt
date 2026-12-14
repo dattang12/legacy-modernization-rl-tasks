@@ -1,0 +1,16 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240301   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M2102    Blue Harbor Coffee 6    3        54.34         1.13         0.00        14.23        67.44         0.00 PAID     0
+M9381    Northside Hardware 9    2       620.24        10.95         0.00         0.00       609.29         0.00 PAID     0
+         TOTAL EUR               5       674.58        12.08         0.00        14.23       676.73         0.00
+  AVG TICKET EUR: 134.916
+  PAYOUT RATIO EUR: 100.319%
+
+M1153    Northside Hardware 7    1        58.78         1.08         5.77         0.00        51.93         0.00 PAID     0
+M7043    Blue Harbor Coffee 5    3       172.88         4.63        16.82         0.00       151.43         0.00 PAID     0
+         TOTAL USD               4       231.66         5.71        22.59         0.00       203.36         0.00
+  AVG TICKET USD: 57.915
+  PAYOUT RATIO USD: 87.7838%
+
+MERCHANTS 4  PAID 4  PAGES 1

@@ -1,0 +1,5 @@
+STATEMENT M5896 Pine Street Deli 84
+DATE 10/20/2025
+
+16:35:19 SALE   T20738           805.66 EUR       805.66      14.15       791.51
+TOTAL 1 ITEMS                                      805.66      14.15       791.51

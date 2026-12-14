@@ -1,0 +1,5 @@
+STATEMENT M2088 Harbor Lights Marina 54
+DATE 06/24/2024
+
+15:39:13 SALE   T55432             2.87 USD         2.87       0.10         2.77
+TOTAL 1 ITEMS                                        2.87       0.10         2.77

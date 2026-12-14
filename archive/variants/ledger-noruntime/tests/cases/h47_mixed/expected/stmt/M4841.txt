@@ -1,0 +1,5 @@
+STATEMENT M4841 Lakeview Books 80
+DATE 08/07/2024
+
+07:50:39 S      T19381            53.84 USD        43.31       0.00        43.31
+TOTAL 1 ITEMS                                       43.31       0.00        43.31

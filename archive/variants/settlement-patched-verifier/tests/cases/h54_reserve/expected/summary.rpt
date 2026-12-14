@@ -1,0 +1,59 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240726   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M1036    Blue Harbor Coffee 4    7     93293.19      2334.33         0.00         0.00     90958.86         0.00 PAID     1
+M2676    Pine Street Deli 54     8    207077.27       108.99         0.00         0.00    206968.28         0.00 PAID     2
+M2712    Blue Harbor Coffee 4    5    136162.44      3405.34         0.00         0.00    132757.10         0.00 PAID     1
+M6795    Blue Harbor Coffee 4    2        49.34         0.97         2.41         0.00        45.96         0.00 PAID     0
+M8251    Pine Street Deli 71     9     29738.36      6021.62      2371.67         0.00     21345.07         0.00 PAID     3
+M8565    Blue Harbor Coffee 6    7    257407.21       102.47         0.00         0.00    257304.74         0.00 PAID     2
+M8858    Pine Street Deli 79     8    157495.10      3938.23      7677.84         0.00    145879.03         0.00 PAID     2
+M9137    Quill Stationers 19     6     21898.31        61.32         0.00         0.00     21836.99         0.00 PAID     1
+M9380    Pine Street Deli 72     6    328167.24       103.51         0.00         0.00    328063.73         0.00 PAID     2
+         TOTAL EUR              58   1231288.46     16076.78     10051.92         0.00   1205159.76         0.00
+  AVG TICKET EUR: 21229.1
+  PAYOUT RATIO EUR: 97.8779%
+
+M1098    Lakeview Books 57       6       823.79        23.36         0.00         0.00       800.43         0.00 PAID     0
+M1133    Blue Harbor Coffee 5    2       -20.93         0.25         0.00        22.34         1.16         0.00 PAID     0
+M1284    Pine Street Deli 51     5     19198.39      6175.01         0.00         0.00     13023.38         0.00 PAID     2
+M2890    Quill Stationers 9      7    146607.54        74.40         0.00        30.63    146563.77         0.00 PAID     1
+M2899    Lakeview Books 16       3       490.94        12.48        47.84         0.00       430.62         0.00 PAID     0
+M3019    Quill Stationers 50     8       120.24         4.74         0.00         0.00       115.50         0.00 PAID     0
+M3039    Atlas Cycles 5         12      1026.80        24.09        50.13         0.00       952.58         0.00 PAID     0
+M3069    Blue Harbor Coffee 6    6     91194.44      2280.43         0.00         0.00     88914.01         0.00 PAID     1
+M3082    Red Oak Tavern 13      12     71458.09      1788.66         0.00         0.00     69669.43         0.00 PAID     2
+M3452    Atlas Cycles 83         5    174485.76       101.63         0.00         0.00    174384.13         0.00 PAID     2
+M3782    Red Oak Tavern 94       7    546726.80       169.44         0.00         0.00    546557.36         0.00 PAID     3
+M3827    Lakeview Books 40       9   -162890.85        33.65         0.00        56.79         0.00   -162867.71 DEBIT    2
+M4174    Northside Hardware 3    5    -16398.59         1.64         0.00        27.85         0.00    -16372.38 DEBIT    2
+M4327    Atlas Cycles 58         5       265.27         4.89        26.03        58.71       293.06         0.00 PAID     1
+M4552    Northside Hardware 9    4     64684.14        60.21         0.00         0.00     64623.93         0.00 PAID     2
+M4679    Atlas Cycles 24         4      1450.41        25.59         0.00         0.00      1424.82         0.00 PAID     0
+M5632    Atlas Cycles 31         7     85382.78        51.94      8533.08         0.00     76797.76         0.00 PAID     1
+M6481    Orbit Games 91          4       -34.87        17.85         0.00         0.00         0.00       -52.72 DEBIT    0
+M7087    Quill Stationers 51     5    668445.97     16711.74     65173.42         0.00    586560.81         0.00 PAID     4
+M7536    Red Oak Tavern 13       4   -187940.87       602.12         0.00         0.00         0.00   -188542.99 DEBIT    2
+M7539    Lakeview Books 60       6    138295.07      3459.77     13483.53        61.72    121413.49         0.00 PAID     1
+M7606    Atlas Cycles 80         5    212423.53      5311.34         0.00        75.48    207187.67         0.00 PAID     2
+M7667    Sakura Imports 31       4       130.57         3.74        12.68        12.12       126.27         0.00 PAID     0
+M7810    Blue Harbor Coffee 5    3       151.15         4.08         0.00         0.00       147.07         0.00 PAID     0
+M7853    Blue Harbor Coffee 5    6    203511.92      5088.39         0.00         0.00    198423.53         0.00 PAID     1
+M7907    Blue Harbor Coffee 5   10     39903.61      1015.43         0.00         0.00     38888.18         0.00 PAID     1
+M8010    Orbit Games 54          8      -200.80         5.02         0.00        12.61         0.00      -193.21 DEBIT    0
+M8123    Northside Hardware 9    4       464.63        12.65        45.19         0.00       406.79         0.00 PAID     1
+M8498    Northside Hardware 5   12    291616.47       190.54         0.00         0.00    291425.93         0.00 PAID     4
+M8510    Orbit Games 91          5    157498.83       123.80         0.00         0.00    157375.03         0.00 PAID     2
+M8619    Orbit Games 54          5       190.25         5.18        18.50         0.00       166.57         0.00 PAID     0
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240726   PAGE   2
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M8664    Blue Harbor Coffee 2   12    119378.19      2998.19         0.00         0.00    116380.00         0.00 PAID     2
+M8953    Red Oak Tavern 72       8    141133.74        58.35         0.00         0.00    141075.39         0.00 PAID     1
+M9115    Blue Harbor Coffee 2    7    -87199.51        71.72         0.00         0.00         0.00    -87271.23 DEBIT    1
+M9816    Lakeview Books 67      11    266951.99       154.48     26679.75         0.00    240117.76         0.00 PAID     3
+         TOTAL USD             226   2989324.89     46666.80    114070.15       358.25   3284246.43   -455300.24
+  AVG TICKET USD: 13227.1
+  PAYOUT RATIO USD: 109.866%
+
+MERCHANTS 44  PAID 38  PAGES 2

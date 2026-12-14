@@ -1,0 +1,7 @@
+STATEMENT 1000 Blue Harbor Coffee 97
+DATE 04/22/2025
+
+17:46:39 SALE   T64250            59.87 EUR        59.87       1.10        58.77
+20:32:43 REFUND T99054           -37.99 EUR       -37.99       0.00        20.78
+07:25:42 SALE   T67490            58.00 USD        58.00       1.06        77.72
+TOTAL 3 ITEMS                                       79.88       2.16        77.72

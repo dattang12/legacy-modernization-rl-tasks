@@ -1,0 +1,6 @@
+STATEMENT M5436 Northside Hardware 61
+DATE 08/29/2024
+
+20:56:03 REFUND T18941          -110.63 USD      -150.74      -2.64      -148.10
+11:44:07 SALE   T94184            75.92 USD       103.44       1.86       -46.52
+TOTAL 2 ITEMS                                      -47.30      -0.78       -46.52

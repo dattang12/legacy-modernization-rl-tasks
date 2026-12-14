@@ -1,0 +1,6 @@
+STATEMENT M8327 Blue Harbor Coffee 53
+DATE 12/24/2024
+
+19:16:36 SALE   T64116           251.99 USD       251.99       4.46       247.53
+21:46:16 REFUND T30735            -5.25 USD        -5.25       0.00       242.28
+TOTAL 2 ITEMS                                      246.74       4.46       242.28

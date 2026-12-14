@@ -1,0 +1,31 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250523  PAY DATE 20250529  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6917    BROWN, FARID                0.00    0.00    5512.82    871.31    341.79     79.94    272.88      0.00    3946.90 100001
+E8049    KOWALSKI, JONAS            69.75    0.00    2445.24    282.47    151.60     35.46    121.04      0.00    1854.67 100002
+E9494    OKAFOR, LENA                0.00    0.00    2000.00    191.38    124.00     29.00    109.80      0.00    1545.82 100003
+         TOTAL ENG                                   9958.06   1345.16    617.39    144.40    503.72      0.00    7347.39
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250523  PAY DATE 20250529  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6994    SMITH, BEN                 76.00    2.25    2535.24    286.35    157.18     36.76    139.18      0.00    1915.77 100004
+E6780    TANAKA, GRACE               0.00    0.00    4615.38    634.76    286.15     66.92    184.62      0.00    3442.93 100005
+         TOTAL FIN                                   7150.62    921.11    443.33    103.68    323.80      0.00    5358.70
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250523  PAY DATE 20250529  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6973    BROWN, DMITRI               0.00    0.00    5512.82    976.13    341.79     79.94    220.51      0.00    3894.45 100006
+E8092    OKAFOR, KEMAL              80.00    7.00    3086.05    423.49    191.34     44.75    123.44      0.00    2303.03 100007
+         TOTAL HR                                    8598.87   1399.62    533.13    124.69    343.95      0.00    6197.48
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250523  PAY DATE 20250529  PAGE 4
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E4808    OKAFOR, DMITRI              0.00    0.00    5512.82    871.31    341.79     79.94    220.51      0.00    3999.27 100008
+         TOTAL OPS                                   5512.82    871.31    341.79     79.94    220.51      0.00    3999.27
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250523  PAY DATE 20250529  PAGE 5
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E2387    TANAKA, HIRO               69.50    7.75    1566.89    130.50     97.15     22.72     78.34      0.00    1238.18 100009
+         TOTAL SALES                                 1566.89    130.50     97.15     22.72     78.34      0.00    1238.18
+         GRAND TOTAL                                32787.26   4667.70   2032.79    475.43   1470.32      0.00   24141.02
+EMPLOYEES 9  CHECKS 9

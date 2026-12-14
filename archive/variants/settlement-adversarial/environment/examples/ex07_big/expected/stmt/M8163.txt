@@ -1,0 +1,7 @@
+STATEMENT M8163 Northside Hardware 34
+DATE 09/10/2024
+
+09:15:20 SALE   T53650             2.93 EUR         2.93       0.10         2.83
+10:16:48 SALE   T03467            78.48 EUR        78.48       1.42        79.89
+16:21:13 SALE   T83030           145.55 EUR       145.55       2.60       222.84
+TOTAL 3 ITEMS                                      226.96       4.12       222.84

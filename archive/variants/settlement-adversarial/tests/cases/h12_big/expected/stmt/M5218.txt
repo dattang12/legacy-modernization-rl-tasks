@@ -1,0 +1,5 @@
+STATEMENT M5218 Northside Hardware 92
+DATE 06/01/2024
+
+17:31:18 SALE   T83136            49.44 EUR      8129.00     203.32      7925.68
+TOTAL 1 ITEMS                                     8129.00     203.32      7925.68

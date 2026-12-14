@@ -1,0 +1,7 @@
+STATEMENT M7703 Northside Hardware Supply Company Ltd
+DATE 11/13/2025
+
+06:41:27 SALE   T52419             2.31 USD         2.31       0.25         2.06
+09:44:29 SALE   T97063             0.71 USD         0.71       0.25         2.52
+11:53:50 ADJ    T52633           -32.38 USD       -32.38       0.00       -29.86
+TOTAL 3 ITEMS                                      -29.36       0.50       -29.86

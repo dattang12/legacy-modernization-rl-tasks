@@ -1,0 +1,5 @@
+STATEMENT M1805 Blue Harbor Coffee 10
+DATE 08/29/2024
+
+12:35:02 ALE    T41023        174097.17 USD    237212.55       0.00    237212.55
+TOTAL 1 ITEMS                                   237212.55       0.00    237212.55

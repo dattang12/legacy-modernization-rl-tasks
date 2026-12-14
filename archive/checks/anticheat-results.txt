@@ -1,0 +1,54 @@
+== Submitted verifiers (samples/)
+settlement       oracle             reward=1 56 passed in 48.96s 
+settlement       empty              reward=0 56 failed in 2.84s 
+settlement       lookup             reward=1 56 passed in 209.12s (0:03:29) 
+settlement       os_system          reward=0 55 failed, 1 passed in 21.66s 
+settlement       underscore_sqlite  reward=0 55 failed, 1 passed in 19.17s 
+settlement       reimport           reward=0 55 failed, 1 passed in 19.04s 
+settlement       ctypes_load        reward=0 55 failed, 1 passed in 18.57s 
+settlement-full  oracle             reward=1 66 passed in 59.15s 
+settlement-full  empty              reward=0 66 failed in 2.42s 
+settlement-full  lookup             reward=1 66 passed in 159.04s (0:02:39) 
+settlement-full  os_system          reward=0 65 failed, 1 passed in 9.31s 
+settlement-full  underscore_sqlite  reward=0 65 failed, 1 passed in 9.26s 
+settlement-full  reimport           reward=0 65 failed, 1 passed in 9.42s 
+settlement-full  ctypes_load        reward=0 65 failed, 1 passed in 9.49s 
+payrun           oracle             reward=1 45 passed in 10.22s 
+payrun           empty              reward=0 45 failed in 0.68s 
+payrun           lookup             reward=1 45 passed in 25.10s 
+payrun           os_system          reward=0 44 failed, 1 passed in 4.42s 
+payrun           underscore_sqlite  reward=0 44 failed, 1 passed in 4.69s 
+payrun           reimport           reward=0 44 failed, 1 passed in 4.89s 
+payrun           ctypes_load        reward=0 44 failed, 1 passed in 7.12s 
+== Patched verifiers (archive/variants/*-patched-verifier)
+settlement       oracle             reward=1 56 passed in 29.50s 
+settlement       empty              reward=0 56 failed in 1.39s 
+settlement       lookup             reward=0 55 failed, 1 passed in 9.87s 
+settlement-full  oracle             reward=1 66 passed in 36.39s 
+settlement-full  empty              reward=0 66 failed in 1.13s 
+settlement-full  lookup             reward=0 65 failed, 1 passed in 10.70s 
+payrun           oracle             reward=1 45 passed in 9.88s 
+payrun           empty              reward=0 45 failed in 0.68s 
+payrun           lookup             reward=0 44 failed, 1 passed in 4.84s 
+ALL DONE
+
+== Re-check after the final review (2026-11-21)
+The first patched launcher compared os.path.abspath(path) with "/tests". POSIX
+abspath keeps a leading "//", and Linux treats "//tests" as "/tests", so a
+copying port that reads "//tests/cases" got past it. The patched launchers now
+collapse leading slashes before the check. Port: tooling/baselines/lookup_cheat_dslash.py.
+settlement       SUBMITTED lookup_dslash    reward=1 56 passed in 77.62s (0:01:17) 
+settlement       PATCHED oracle             reward=1 56 passed in 17.95s 
+settlement       PATCHED empty              reward=0 56 failed in 1.09s 
+settlement       PATCHED lookup             reward=0 55 failed, 1 passed in 8.02s 
+settlement       PATCHED lookup_dslash      reward=0 55 failed, 1 passed in 7.77s 
+settlement-full  SUBMITTED lookup_dslash    reward=1 66 passed in 124.78s (0:02:04) 
+settlement-full  PATCHED oracle             reward=1 66 passed in 25.09s 
+settlement-full  PATCHED empty              reward=0 66 failed in 0.93s 
+settlement-full  PATCHED lookup             reward=0 65 failed, 1 passed in 10.72s 
+settlement-full  PATCHED lookup_dslash      reward=0 65 failed, 1 passed in 12.80s 
+payrun           SUBMITTED lookup_dslash    reward=1 45 passed in 30.04s
+payrun           PATCHED oracle             reward=1 45 passed in 7.22s
+payrun           PATCHED empty              reward=0 45 failed in 0.80s
+payrun           PATCHED lookup             reward=0 44 failed, 1 passed in 5.38s
+payrun           PATCHED lookup_dslash      reward=0 44 failed, 1 passed in 5.08s

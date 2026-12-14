@@ -1,0 +1,5 @@
+STATEMENT M5170 Red Oak Tavern 67
+DATE 06/24/2024
+
+19:39:13 REFUND T36581        -46461.59 EUR    -46461.59       0.00    -46461.59
+TOTAL 1 ITEMS                                   -46461.59       0.00    -46461.59

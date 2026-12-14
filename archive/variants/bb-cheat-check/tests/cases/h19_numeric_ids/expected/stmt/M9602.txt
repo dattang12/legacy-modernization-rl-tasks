@@ -1,0 +1,6 @@
+STATEMENT M9602 Lakeview Books 83
+DATE 04/22/2025
+
+16:25:59 SALE   T65370           464.30 USD       464.30      11.71       452.59
+14:38:01 REFUND T63980           -37.59 USD       -37.59       0.00       415.00
+TOTAL 2 ITEMS                                      426.71      11.71       415.00

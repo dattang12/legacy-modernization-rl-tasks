@@ -1,0 +1,20 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250614  PAY DATE 20250620  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E8905    GARCIA, CHLOE              77.75    0.00    4072.55    383.86    252.50     59.05    186.75    670.88    2519.51 101998
+E9919    KOWALSKI, LENA             80.00    6.25    2947.59    317.81    182.75     42.74    110.83    176.86    2116.60 101999
+E3189    NGUYEN, CHLOE               0.00    0.00    5512.82    718.67    341.79     79.94    195.06    636.28    3541.08 102001
+         TOTAL ENG                                  12532.96   1420.34    777.04    181.73    492.64   1484.02    8177.19
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250614  PAY DATE 20250620  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E8208    BROWN, GRACE               77.75    6.00    3427.49    364.62    212.50     49.70    142.67    574.12    2083.88 102002
+         TOTAL FIN                                   3427.49    364.62    212.50     49.70    142.67    574.12    2083.88
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250614  PAY DATE 20250620  PAGE 3
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E9720    OKAFOR, ANA                 0.00    0.00    3653.84    475.68    226.54     52.98    200.60      0.00    2698.04 102003
+E9211    OKAFOR, CHLOE              69.25    0.00    1232.61     52.78     76.42     17.87     50.71    208.26     826.57 102004
+         TOTAL SALES                                 4886.45    528.46    302.96     70.85    251.31    208.26    3524.61
+         GRAND TOTAL                                20846.90   2313.42   1292.50    302.28    886.62   2266.40   13785.68
+EMPLOYEES 6  CHECKS 6

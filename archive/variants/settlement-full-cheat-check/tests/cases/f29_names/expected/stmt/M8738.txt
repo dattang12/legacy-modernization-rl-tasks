@@ -1,0 +1,7 @@
+STATEMENT M8738 Crème Brûlée Patisserie
+DATE 11/13/2025
+
+06:42:39 SALE   T97093            64.18 USD        64.18       1.17        63.01
+10:32:32 SALE   T67679            20.00 USD        20.00       0.40        82.61
+11:37:22 SALE   T42041           385.81 USD       385.81       6.80       461.62
+TOTAL 3 ITEMS                                      469.99       8.37       461.62

@@ -1,0 +1,6 @@
+STATEMENT M5656 Blue Harbor Coffee 10
+DATE 09/10/2024
+
+07:03:02 SALE   T20742            34.54 USD        34.54       0.96        33.58
+15:41:50 SALE   T83344            65.20 EUR        70.74       1.87       102.45
+TOTAL 2 ITEMS                                      105.28       2.83       102.45

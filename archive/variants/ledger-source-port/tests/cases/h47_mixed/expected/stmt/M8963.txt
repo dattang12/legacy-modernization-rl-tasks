@@ -1,0 +1,6 @@
+STATEMENT M8963 Blue Harbor Coffee 29
+DATE 08/07/2024
+
+19:05:04 ADJ    T09870            29.48 USD        23.72       0.00        23.72
+21:54:53 SALE   T33654            12.35 EUR        10.54       0.23        34.03
+TOTAL 2 ITEMS                                       34.26       0.23        34.03

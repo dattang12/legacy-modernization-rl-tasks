@@ -1,0 +1,564 @@
+000001|T10427|M6076|T05|20240208132038|ADJ|2.50|USD|AMEX|A1279|
+000002|T36106|M1960|T01|20240208115708|SALE|0.55|EUR|VISA|A9648|
+000003|T74279|M6076|T06|20240208175142|SALE|47.84|USD|MC|A6511|
+000004|T49067|M6076|T06|20240208175741|REFUND|0.99|USD|MC|A4053|
+000005|T35450|M6076|T09|20240208174538|SALE|351.20|USD|VISA|A8951|
+000006|T90855|M6076|T08|20240208193752|SALE|754.62|USD|DISC|A1510|
+000007|T46728|M5430|T09|20240208180108|ADJ|37.52|USD|DISC|A5203|
+000008|T05654|M5430|T04|20240208182333|SALE|636.45|USD|AMEX|A4654|
+000009|T01953|M1960|T08|20240208193737|SALE|165.07|EUR|VISA|A1065|
+000010|T29941|M4763|T05|20240208161129|REFUND|874.27|USD|DISC|A0125|R
+900001|T13420|M1960|T01|20240208175601|SALE|28.08|US|VISA|A1|
+000011|T55008|M1960|T04|20240208060420|SALE|0.41|EUR|AMEX|A5748|
+000012|T11422|M6076|T07|20240208205106|REFUND|4.39|USD|MC|A8225|
+000013|T74746|M6076|T02|20240208143049|SALE|10.99|USD|AMEX|A9946|
+000014|T71751|M4763|T08|20240208193712|ADJ|9.44|USD|VISA|A6526|
+000015|T60863|M6076|T05|20240208093132|SALE|262.22|USD|AMEX|A2950|
+000016|T19544|M4763|T01|20240207085322|SALE|120.22|USD|AMEX|A0816|R
+000017|T49489|M4763|T05|20240208123506|SALE|5.16|USD|AMEX|A0066|
+000018|T77525|M1960|T07|20240208070929|ADJ|-16.28|EUR|VISA|A2115|
+000019|T48198|M4763|T02|20240208140041|SALE|15.19|USD|VISA|A1142|
+000020|T92283|M5430|T02|20240208091649|SALE|2.61|USD|DISC|A0443|
+000021|T38099|M5430|T05|20240207203958|SALE|0.59|USD|AMEX|A9116|
+000022|T29288|M1960|T05|20240208173446|REFUND|22.95|EUR|MC|A2990|
+000023|T25739|M1960|T04|20240208120717|SALE|2.01|EUR|VISA|A0326|
+900005|T27949|M0000|T01|20240208175209|SALE|36.33|USD|VISA|A1|
+000024|T51673|M5430|T03|20240208061426|SALE|14.91|USD|DISC|A3179|
+000025|T40309|M1960|T03|20240207133512|REFUND|87.12|EUR|VISA|A1896|X
+000026|T84462|M6076|T05|20240207200016|REFUND|2.98|USD|AMEX|A0421|
+000027|T72477|M5430|T06|20240208105229|SALE|28.51|USD|VISA|A0434|
+000028|T37546|M1960|T02|20240208211150|SALE|45.53|EUR|MC|A5014|
+000029|T43562|M1960|T05|20240208074734|SALE|0.92|EUR|VISA|A6505|
+000030|T45581|M1960|T08|20240208062009|SALE|646.43|GBP|DISC|A0016|
+000031|T80017|M6076|T02|20240208060027|REFUND|61.14|USD|DISC|A4486|
+000032|T26858|M6076|T04|20240208110531|SALE|219.13|USD|DISC|A7509|
+000033|T19424|M6076|T06|20240208131231|SALE|50.73|USD|MC|A3778|
+900003|T51618|M1960|T01|20240209101010|SALE|18.37|USD|VISA|A1|
+000034|T69853|M6076|T05|20240208071454|SALE|49.65|USD|VISA|A8789|R
+000035|T52786|M4763|T02|20240208132944|REFUND|61.30|USD|AMEX|A7634|H
+000036|T07021|M1960|T08|20240208110446|SALE|69.90|EUR|DISC|A2000|
+000037|T39887|M4763|T07|20240208140049|REFUND|54.34|USD|MC|A5883|
+000038|T28194|M5430|T07|20240208163436|REFUND|40.84|USD|VISA|A0923|
+000039|T28223|M5430|T07|20240207170729|SALE|0.28|USD|MC|A9147|
+000040|T24212|M5430|T03|20240208121637|REFUND|37.61|USD|MC|A3438|
+000041|T90507|M5430|T04|20240208164544|REFUND|1.64|USD|DISC|A0341|
+000042|T64968|M4763|T04|20240208102547|REFUND|1.96|USD|AMEX|A4761|
+000043|T15629|M6076|T02|20240208160505|SALE|18.23|EUR|AMEX|A0892|
+000044|T91685|M6076|T04|20240208121503|SALE|852.21|USD|VISA|A0292|R
+000045|T75212|M1960|T05|20240208194452|SALE|69.45|GBP|DISC|A1723|
+000046|T35583|M1960|T01|20240208215539|ADJ|29.53|EUR|MC|A6957|
+000047|T79274|M1960|T07|20240208170359|SALE|25.56|EUR|VISA|A9017|
+000048|T48124|M1960|T04|20240208114421|SALE|50.76|EUR|DISC|A6223|H
+900000|  |M5430|T01|20240208093306|SALE|46.13|USD|VISA|A1|
+900004|TTTTTTTTTTTTTTTTT|M5430|T01|20240208144126|SALE|40.65|USD|VISA|A1|
+000049|T65752|M6076|T09|20240207145508|SALE|8.22|USD|AMEX|A9278|
+000050|T46235|M4763|T01|20240207132745|SALE|67.98|USD|VISA|A6088|
+900002|T96156|M5430|T01|20240209101010|SALE|40.10|USD|VISA|A1|
+000051|T71477|M1960|T02|20240208103356|SALE|10.03|USD|AMEX|A5137|
+000052|T68360|M5430|T07|20240208111542|SALE|494.79|USD|VISA|A1514|
+000053|T68202|M6076|T03|20240208060139|SALE|69.88|USD|DISC|A9378|
+000054|T84049|M1960|T06|20240208213727|ADJ|1.70|USD|VISA|A8618|
+000055|T91803|M4763|T04|20240208074939|SALE|2.74|GBP|AMEX|A2301|
+000056|T42001|M5430|T01|20240208180011|SALE|3.67|USD|AMEX|A8220|
+000057|T82600|M6076|T03|20240208070809|SALE|1.33|USD|DISC|A9395|
+000058|T40205|M4763|T01|20240208065528|SALE|76.68|USD|AMEX|A4009|
+000059|T12230|M1960|T07|20240207193328|SALE|43.01|EUR|DISC|A0686|
+junk line 0
+junk line 1
+junk line 2
+junk line 3
+junk line 4
+junk line 5
+junk line 6
+junk line 7
+junk line 8
+junk line 9
+junk line 10
+junk line 11
+junk line 12
+junk line 13
+junk line 14
+junk line 15
+junk line 16
+junk line 17
+junk line 18
+junk line 19
+junk line 20
+junk line 21
+junk line 22
+junk line 23
+junk line 24
+junk line 25
+junk line 26
+junk line 27
+junk line 28
+junk line 29
+junk line 30
+junk line 31
+junk line 32
+junk line 33
+junk line 34
+junk line 35
+junk line 36
+junk line 37
+junk line 38
+junk line 39
+junk line 40
+junk line 41
+junk line 42
+junk line 43
+junk line 44
+junk line 45
+junk line 46
+junk line 47
+junk line 48
+junk line 49
+junk line 50
+junk line 51
+junk line 52
+junk line 53
+junk line 54
+junk line 55
+junk line 56
+junk line 57
+junk line 58
+junk line 59
+junk line 60
+junk line 61
+junk line 62
+junk line 63
+junk line 64
+junk line 65
+junk line 66
+junk line 67
+junk line 68
+junk line 69
+junk line 70
+junk line 71
+junk line 72
+junk line 73
+junk line 74
+junk line 75
+junk line 76
+junk line 77
+junk line 78
+junk line 79
+junk line 80
+junk line 81
+junk line 82
+junk line 83
+junk line 84
+junk line 85
+junk line 86
+junk line 87
+junk line 88
+junk line 89
+junk line 90
+junk line 91
+junk line 92
+junk line 93
+junk line 94
+junk line 95
+junk line 96
+junk line 97
+junk line 98
+junk line 99
+junk line 100
+junk line 101
+junk line 102
+junk line 103
+junk line 104
+junk line 105
+junk line 106
+junk line 107
+junk line 108
+junk line 109
+junk line 110
+junk line 111
+junk line 112
+junk line 113
+junk line 114
+junk line 115
+junk line 116
+junk line 117
+junk line 118
+junk line 119
+junk line 120
+junk line 121
+junk line 122
+junk line 123
+junk line 124
+junk line 125
+junk line 126
+junk line 127
+junk line 128
+junk line 129
+junk line 130
+junk line 131
+junk line 132
+junk line 133
+junk line 134
+junk line 135
+junk line 136
+junk line 137
+junk line 138
+junk line 139
+junk line 140
+junk line 141
+junk line 142
+junk line 143
+junk line 144
+junk line 145
+junk line 146
+junk line 147
+junk line 148
+junk line 149
+junk line 150
+junk line 151
+junk line 152
+junk line 153
+junk line 154
+junk line 155
+junk line 156
+junk line 157
+junk line 158
+junk line 159
+junk line 160
+junk line 161
+junk line 162
+junk line 163
+junk line 164
+junk line 165
+junk line 166
+junk line 167
+junk line 168
+junk line 169
+junk line 170
+junk line 171
+junk line 172
+junk line 173
+junk line 174
+junk line 175
+junk line 176
+junk line 177
+junk line 178
+junk line 179
+junk line 180
+junk line 181
+junk line 182
+junk line 183
+junk line 184
+junk line 185
+junk line 186
+junk line 187
+junk line 188
+junk line 189
+junk line 190
+junk line 191
+junk line 192
+junk line 193
+junk line 194
+junk line 195
+junk line 196
+junk line 197
+junk line 198
+junk line 199
+junk line 200
+junk line 201
+junk line 202
+junk line 203
+junk line 204
+junk line 205
+junk line 206
+junk line 207
+junk line 208
+junk line 209
+junk line 210
+junk line 211
+junk line 212
+junk line 213
+junk line 214
+junk line 215
+junk line 216
+junk line 217
+junk line 218
+junk line 219
+junk line 220
+junk line 221
+junk line 222
+junk line 223
+junk line 224
+junk line 225
+junk line 226
+junk line 227
+junk line 228
+junk line 229
+junk line 230
+junk line 231
+junk line 232
+junk line 233
+junk line 234
+junk line 235
+junk line 236
+junk line 237
+junk line 238
+junk line 239
+junk line 240
+junk line 241
+junk line 242
+junk line 243
+junk line 244
+junk line 245
+junk line 246
+junk line 247
+junk line 248
+junk line 249
+junk line 250
+junk line 251
+junk line 252
+junk line 253
+junk line 254
+junk line 255
+junk line 256
+junk line 257
+junk line 258
+junk line 259
+junk line 260
+junk line 261
+junk line 262
+junk line 263
+junk line 264
+junk line 265
+junk line 266
+junk line 267
+junk line 268
+junk line 269
+junk line 270
+junk line 271
+junk line 272
+junk line 273
+junk line 274
+junk line 275
+junk line 276
+junk line 277
+junk line 278
+junk line 279
+junk line 280
+junk line 281
+junk line 282
+junk line 283
+junk line 284
+junk line 285
+junk line 286
+junk line 287
+junk line 288
+junk line 289
+junk line 290
+junk line 291
+junk line 292
+junk line 293
+junk line 294
+junk line 295
+junk line 296
+junk line 297
+junk line 298
+junk line 299
+junk line 300
+junk line 301
+junk line 302
+junk line 303
+junk line 304
+junk line 305
+junk line 306
+junk line 307
+junk line 308
+junk line 309
+junk line 310
+junk line 311
+junk line 312
+junk line 313
+junk line 314
+junk line 315
+junk line 316
+junk line 317
+junk line 318
+junk line 319
+junk line 320
+junk line 321
+junk line 322
+junk line 323
+junk line 324
+junk line 325
+junk line 326
+junk line 327
+junk line 328
+junk line 329
+junk line 330
+junk line 331
+junk line 332
+junk line 333
+junk line 334
+junk line 335
+junk line 336
+junk line 337
+junk line 338
+junk line 339
+junk line 340
+junk line 341
+junk line 342
+junk line 343
+junk line 344
+junk line 345
+junk line 346
+junk line 347
+junk line 348
+junk line 349
+junk line 350
+junk line 351
+junk line 352
+junk line 353
+junk line 354
+junk line 355
+junk line 356
+junk line 357
+junk line 358
+junk line 359
+junk line 360
+junk line 361
+junk line 362
+junk line 363
+junk line 364
+junk line 365
+junk line 366
+junk line 367
+junk line 368
+junk line 369
+junk line 370
+junk line 371
+junk line 372
+junk line 373
+junk line 374
+junk line 375
+junk line 376
+junk line 377
+junk line 378
+junk line 379
+junk line 380
+junk line 381
+junk line 382
+junk line 383
+junk line 384
+junk line 385
+junk line 386
+junk line 387
+junk line 388
+junk line 389
+junk line 390
+junk line 391
+junk line 392
+junk line 393
+junk line 394
+junk line 395
+junk line 396
+junk line 397
+junk line 398
+junk line 399
+junk line 400
+junk line 401
+junk line 402
+junk line 403
+junk line 404
+junk line 405
+junk line 406
+junk line 407
+junk line 408
+junk line 409
+junk line 410
+junk line 411
+junk line 412
+junk line 413
+junk line 414
+junk line 415
+junk line 416
+junk line 417
+junk line 418
+junk line 419
+junk line 420
+junk line 421
+junk line 422
+junk line 423
+junk line 424
+junk line 425
+junk line 426
+junk line 427
+junk line 428
+junk line 429
+junk line 430
+junk line 431
+junk line 432
+junk line 433
+junk line 434
+junk line 435
+junk line 436
+junk line 437
+junk line 438
+junk line 439
+junk line 440
+junk line 441
+junk line 442
+junk line 443
+junk line 444
+junk line 445
+junk line 446
+junk line 447
+junk line 448
+junk line 449
+junk line 450
+junk line 451
+junk line 452
+junk line 453
+junk line 454
+junk line 455
+junk line 456
+junk line 457
+junk line 458
+junk line 459
+junk line 460
+junk line 461
+junk line 462
+junk line 463
+junk line 464
+junk line 465
+junk line 466
+junk line 467
+junk line 468
+junk line 469
+junk line 470
+junk line 471
+junk line 472
+junk line 473
+junk line 474
+junk line 475
+junk line 476
+junk line 477
+junk line 478
+junk line 479
+junk line 480
+junk line 481
+junk line 482
+junk line 483
+junk line 484
+junk line 485
+junk line 486
+junk line 487
+junk line 488
+junk line 489
+junk line 490
+junk line 491
+junk line 492
+junk line 493
+junk line 494
+junk line 495
+junk line 496
+junk line 497
+junk line 498

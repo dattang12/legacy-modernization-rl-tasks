@@ -1,0 +1,6 @@
+STATEMENT M4168 Lakeview Books 90
+DATE 06/01/2024
+
+18:25:33 SALE   T79060             2.04 CAD         2.04       0.25         1.79
+20:29:20 SALE   T37640             1.76 USD         2.34       0.25         3.88
+TOTAL 2 ITEMS                                        4.38       0.50         3.88

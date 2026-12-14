@@ -1,0 +1,19 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241221  PAY DATE 20241227  PAGE 1
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5989    TANAKA, GRACE               0.00    0.00    4458.09    737.18    276.40     64.64    178.32      0.00    3201.55 100001
+         TOTAL FIN                                   4458.09    737.18    276.40     64.64    178.32      0.00    3201.55
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241221  PAY DATE 20241227  PAGE 2
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E2111    TANAKA, KEMAL               0.00    0.00    2500.03    323.34    155.00     36.25    137.50      0.00    1847.94 100002
+         TOTAL HR                                    2500.03    323.34    155.00     36.25    137.50      0.00    1847.94
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241221  PAY DATE 20241227  PAGE 3
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E3081    BROWN, IVY                  0.00    0.00    2669.62    262.86    165.52     38.71    146.83      0.00    2055.70 100003
+E8611    MULLER, ANA                 0.00    0.00    9615.38   1653.33    596.15    139.42    475.96      0.00    6750.52 100004
+E4431    OKAFOR, GRACE               0.00    0.00   10006.01   1866.24    620.37    145.09    307.18      0.00    7067.13 100005
+         TOTAL SALES                                22291.01   3782.43   1382.04    323.22    929.97      0.00   15873.35
+         GRAND TOTAL                                29249.13   4842.95   1813.44    424.11   1245.79      0.00   20922.84
+EMPLOYEES 5  CHECKS 5

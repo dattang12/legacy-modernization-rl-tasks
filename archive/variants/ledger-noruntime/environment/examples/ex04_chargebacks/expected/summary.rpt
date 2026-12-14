@@ -1,0 +1,21 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240122   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M1110    Northside Hardware 2    8       882.66        11.78        43.54         0.00       827.34         0.00 PAID     0
+M1273    Sakura Imports 53       5       184.44        21.10        16.33         0.00       147.01         0.00 PAID     0
+M3731    Orbit Games 75          4        -2.01         1.65         0.00         0.00         0.00        -3.66 DEBIT    0
+M4241    Quill Stationers 24    10      1176.65        48.49         0.00         0.00      1128.16         0.00 PAID     0
+         TOTAL EUR              27      2241.74        83.02        59.87         0.00      2102.51        -3.66
+  AVG TICKET EUR: 83.0274
+  PAYOUT RATIO EUR: 93.7892%
+
+M2719    Red Oak Tavern 70       5       368.11        10.18         0.00        35.09       393.02         0.00 PAID     0
+M3049    Harbor Lights Marina    8       212.73         4.73         0.00         0.00       208.00         0.00 PAID     0
+M4729    Lakeview Books 28       5       440.97         7.43         0.00         0.00       433.54         0.00 PAID     0
+M6417    Sakura Imports 24       6      1312.53        33.60         0.00         0.00      1278.93         0.00 PAID     0
+M7406    Blue Harbor Coffee 1   11      1197.52        69.21         0.00         0.00      1128.31         0.00 PAID     0
+         TOTAL USD              35      3531.86       125.15         0.00        35.09      3441.80         0.00
+  AVG TICKET USD: 100.91
+  PAYOUT RATIO USD: 97.4501%
+
+MERCHANTS 9  PAID 8  PAGES 1

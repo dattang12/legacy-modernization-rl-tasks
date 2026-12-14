@@ -1,0 +1,33 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250125  PAY DATE 20250131  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E4649    TANAKA, IVY                 0.00    0.00    5512.82    752.21    341.79     79.94    143.86   1076.92    3118.10 100001
+         TOTAL ENG                                   5512.82    752.21    341.79     79.94    143.86   1076.92    3118.10
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250125  PAY DATE 20250131  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E7162    MULLER, JONAS               0.00    0.00    3009.61    435.54    186.60     43.64    150.48    345.14    1848.21 100002
+E4741    OKAFOR, KEMAL              75.50    4.00    4193.99    594.48    260.03     60.81    207.60     62.91    3008.16 100003
+         TOTAL FIN                                   7203.60   1030.02    446.63    104.45    358.08    408.05    4856.37
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250125  PAY DATE 20250131  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E2186    NGUYEN, BEN                67.25    0.00    2696.05    242.58    167.16     39.09    137.32    269.80    1840.10 100004
+E2288    OKAFOR, ANA                 0.00    0.00    5512.82    909.89    341.79     79.94    259.24    275.64    3646.32 100005
+E9725    OKAFOR, ELENA              69.50    0.25    1606.31    104.17     99.59     23.29     52.21    325.04    1002.01 100006
+         TOTAL HR                                    9815.18   1256.64    608.54    142.32    448.77    870.48    6488.43
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250125  PAY DATE 20250131  PAGE 4
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E8667    GARCIA, HIRO               66.50    1.50    2292.07    207.30    142.11     33.24    109.25    335.00    1465.17 100007
+E5538    ROSSI, BEN                 75.50    7.75    2581.52    245.43    160.05     37.43    120.47    387.23    1630.91 100008
+E7960    SMITH, IVY                  0.00    0.00    2365.38    224.17    146.65     34.30     92.22    170.48    1697.56 100009
+         TOTAL OPS                                   7238.97    676.90    448.81    104.97    321.94    892.71    4793.64
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250125  PAY DATE 20250131  PAGE 5
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6307    SILVA, FARID               75.00    0.00    2860.50    326.42    177.35     41.48    138.29   2176.96       0.00       
+E2614    SILVA, HIRO                 0.00    0.00    2365.38    330.03    146.65     34.30    130.10      0.00    1724.30 100010
+         TOTAL SALES                                 5225.88    656.45    324.00     75.78    268.39   2176.96    1724.30
+         GRAND TOTAL                                34996.45   4372.22   2169.77    507.46   1541.04   5425.12   20980.84
+EMPLOYEES 11  CHECKS 10

@@ -1,0 +1,6 @@
+STATEMENT M9880 Red Oak Tavern 35
+DATE 02/02/2025
+
+11:51:51 SALE   T53642            39.81 USD        39.81       1.10        38.71
+06:11:24 SALE   T14877           709.05 USD       709.05      17.83       729.93
+TOTAL 2 ITEMS                                      748.86      18.93       729.93

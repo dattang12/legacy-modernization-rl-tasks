@@ -1,0 +1,7 @@
+STATEMENT M4633 Harbor Lights Marina 79
+DATE 02/26/2024
+
+10:55:17 SALE   T46376            65.07 EUR        70.60       1.86        68.74
+11:36:04 SALE   T52930             1.00 USD         1.00       0.25        69.49
+19:12:23 SALE   T41965           124.90 USD       124.90       3.22       191.17
+TOTAL 3 ITEMS                                      196.50       5.33       191.17

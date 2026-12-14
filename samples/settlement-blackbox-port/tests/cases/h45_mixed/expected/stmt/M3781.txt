@@ -1,0 +1,5 @@
+STATEMENT M3781 Quill Stationers 79
+DATE 08/21/2024
+
+07:52:11 ADJ    T35725            15.15 USD        15.15       0.00        15.15
+TOTAL 1 ITEMS                                       15.15       0.00        15.15

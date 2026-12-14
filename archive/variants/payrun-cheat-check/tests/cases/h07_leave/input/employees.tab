@@ -1,0 +1,5 @@
+# emp_id|name|dept|pay_type|rate|status|filing|allowances|state|hire_date|term_date
+E1670|BROWN, DMITRI|OPS|S|77777.77|A|M|1|IL|20180407|
+E2589|ROSSI, FARID|ENG|H|63.14|L|S|1|IL|20180807|
+E2197|SMITH, ANA|ENG|H|49.07|A|M|2|IL|20180509|
+E7593|BROWN, DMITRI|HR|S|48500.50|A|S||NY|20181028|

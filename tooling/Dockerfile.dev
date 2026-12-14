@@ -1,0 +1,5 @@
+# Authoring image: same base and tool versions as the task images.
+FROM ubuntu:24.04
+ENV DEBIAN_FRONTEND=noninteractive LC_ALL=C TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends gawk python3 && rm -rf /var/lib/apt/lists/*
+WORKDIR /w

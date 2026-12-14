@@ -1,0 +1,29 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250726  PAY DATE 20250801  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E2477    ROSSI, KEMAL                0.00    0.00    5512.82    795.93    341.79     79.94    220.51      0.00    4074.65 100001
+E9607    TANAKA, FARID              77.50   11.25    2129.25    187.01    132.01     30.87     85.17      0.00    1694.19 100002
+         TOTAL ENG                                   7642.07    982.94    473.80    110.81    305.68      0.00    5768.84
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250726  PAY DATE 20250801  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E8909    OKAFOR, DMITRI             80.00   28.00    2958.50    277.69    183.43     42.90    147.93      0.00    2306.55 100003
+         TOTAL FIN                                   2958.50    277.69    183.43     42.90    147.93      0.00    2306.55
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250726  PAY DATE 20250801  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6670    GARCIA, KEMAL               0.00    0.00    4615.38    634.76    286.15     66.92    253.38      0.00    3374.17 100004
+E2321    SILVA, KEMAL                0.00    0.00    3009.61    283.81    186.60     43.64    148.98      0.00    2346.58 100005
+         TOTAL HR                                    7624.99    918.57    472.75    110.56    402.36      0.00    5720.75
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250726  PAY DATE 20250801  PAGE 4
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E2225    MULLER, GRACE              80.00   44.00    4552.28    824.88    282.24     66.01    227.61      0.00    3151.54 100006
+         TOTAL OPS                                   4552.28    824.88    282.24     66.01    227.61      0.00    3151.54
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250726  PAY DATE 20250801  PAGE 5
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6643    BROWN, CHLOE                0.00    0.00    5512.82    723.16    341.79     79.94    302.65      0.00    4065.28 100007
+         TOTAL SALES                                 5512.82    723.16    341.79     79.94    302.65      0.00    4065.28
+         GRAND TOTAL                                28290.66   3727.24   1754.01    410.22   1386.23      0.00   21012.96
+EMPLOYEES 7  CHECKS 7

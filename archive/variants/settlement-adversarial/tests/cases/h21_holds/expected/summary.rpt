@@ -1,0 +1,19 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240207   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M5965    Lakeview Books 47       4       496.01        12.99        48.30        68.03       502.75         0.00 PAID     0
+M627     Sakura Imports 28       1        52.11         0.96         0.00        59.50         0.00       110.65 HELD     0
+         TOTAL EUR               5       548.12        13.95        48.30       127.53       502.75       110.65
+  AVG TICKET EUR: 109.624
+  PAYOUT RATIO EUR: 91.7226%
+
+M4587    Orbit Games 48          2      -361.46         0.10         0.00         0.00         0.00      -361.56 HELD     1
+M62770   Northside Hardware 6    3        90.72         1.73         0.00         0.00         0.00        88.99 HELD     0
+M6279    Pine Street Deli 90     5       374.13        11.32         0.00         0.00       362.81         0.00 PAID     0
+M8717    Quill Stationers 28     3      -109.78         0.10         0.00        60.78         0.00       -49.10 DEBIT    0
+M9399    Atlas Cycles 63         1        -1.31         0.00         0.00         0.00         0.00        -1.31 DEBIT    0
+         TOTAL USD              14        -7.70        13.25         0.00        60.78       362.81      -322.98
+  AVG TICKET USD: -0.55
+  PAYOUT RATIO USD: -4711.82%
+
+MERCHANTS 7  PAID 2  PAGES 1

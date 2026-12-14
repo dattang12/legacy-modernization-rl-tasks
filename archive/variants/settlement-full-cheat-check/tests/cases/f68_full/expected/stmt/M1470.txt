@@ -1,0 +1,5 @@
+STATEMENT M1470 Pine Street Deli 71
+DATE 04/29/2025
+
+07:42:50 SALE   T54924           158.13 USD       146.03       3.90       142.13
+TOTAL 1 ITEMS                                      146.03       3.90       142.13

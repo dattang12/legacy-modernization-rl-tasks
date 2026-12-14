@@ -1,0 +1,6 @@
+STATEMENT M8987 Quill Stationers 89
+DATE 02/26/2024
+
+08:45:46 SAL    T06322           697.15 GBP       886.08       0.00       886.08
+20:53:39 SALE   T28486            60.44 USD        60.44       1.11       945.41
+TOTAL 2 ITEMS                                      946.52       1.11       945.41

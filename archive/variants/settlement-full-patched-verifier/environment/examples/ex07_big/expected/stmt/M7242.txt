@@ -1,0 +1,6 @@
+STATEMENT M7242 Blue Harbor Coffee 82
+DATE 09/10/2024
+
+08:18:06 SALE   T08499           201.64 USD       201.64       3.58       198.06
+12:24:09 ADJ    T74973             5.22 USD         5.22       0.00       203.28
+TOTAL 2 ITEMS                                      206.86       3.58       203.28

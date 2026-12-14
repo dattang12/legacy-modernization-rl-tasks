@@ -1,0 +1,5 @@
+STATEMENT M1424 Quill Stationers 71
+DATE 08/21/2024
+
+18:40:44 SALE   T04987            45.12 USD        45.12       0.73        44.39
+TOTAL 1 ITEMS                                       45.12       0.73        44.39

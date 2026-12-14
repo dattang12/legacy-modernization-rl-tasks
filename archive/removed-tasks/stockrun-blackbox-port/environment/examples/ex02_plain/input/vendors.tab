@@ -1,0 +1,5 @@
+# vendor|min_order_value|order_multiple
+ACME|1000|1
+PACIFIC|0|5
+ZENITH|0|1
+BOLT|1000|1

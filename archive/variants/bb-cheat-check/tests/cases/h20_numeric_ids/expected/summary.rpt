@@ -1,0 +1,24 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20241224   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M3910    Atlas Cycles 83         3       632.04        11.23        15.52         0.00         0.00       605.29 HELD     0
+M4216    Blue Harbor Coffee 2    4       253.26        28.68         0.00         0.00       224.58         0.00 PAID     0
+         TOTAL EUR               7       885.30        39.91        15.52         0.00       224.58       605.29
+  AVG TICKET EUR: 126.471
+  PAYOUT RATIO EUR: 25.3677%
+
+0085513  Pine Street Deli 76     8      1097.31        20.64        26.91       112.08      1161.84         0.00 PAID     0
+85513    Lakeview Books 38       0         0.00         0.00         0.00        50.00        50.00         0.00 PAID     0
+M3450    Sakura Imports 85       6       519.84        13.09        50.67         0.00       456.08         0.00 PAID     0
+M4711    Orbit Games 67          5       518.32         9.31         0.00         0.00       509.01         0.00 PAID     0
+M5247    Northside Hardware 4    4       606.37        16.17         0.00         9.00       599.20         0.00 PAID     0
+M8327    Blue Harbor Coffee 5    2       246.74         4.46         6.05        50.00       286.23         0.00 PAID     0
+M8936    Harbor Lights Marina    6       252.14        24.21         6.83         3.07       224.17         0.00 PAID     0
+M9687    Northside Hardware 2    3      1310.24        33.17        31.92         4.69      1249.84         0.00 PAID     0
+X430                             0         0.00         0.00         0.00        12.18         0.00        12.18 ORPHAN   0
+X749                             0         0.00         0.00         0.00        13.46         0.00        13.46 ORPHAN   0
+         TOTAL USD              34      4550.96       121.05       122.38       254.48      4536.37        25.64
+  AVG TICKET USD: 133.852
+  PAYOUT RATIO USD: 99.6794%
+
+MERCHANTS 12  PAID 9  PAGES 1

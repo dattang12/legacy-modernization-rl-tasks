@@ -1,0 +1,6 @@
+STATEMENT M8415 Harbor Lights Marina 17
+DATE 08/29/2024
+
+08:35:02 SALE   T92176             1.02 EUR         1.02       0.25         0.77
+19:57:53 SALE   T63074           582.19 JPY         3.57       0.25         4.09
+TOTAL 2 ITEMS                                        4.59       0.50         4.09

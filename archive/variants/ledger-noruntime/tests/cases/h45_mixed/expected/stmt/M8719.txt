@@ -1,0 +1,6 @@
+STATEMENT M8719 Red Oak Tavern 5
+DATE 12/05/2024
+
+10:18:00 SALE   T47651             2.57 USD         2.57       0.25         2.32
+11:39:24 SALE   T57992            37.29 USD        37.29       1.41        38.20
+TOTAL 2 ITEMS                                       39.86       1.66        38.20

@@ -1,0 +1,6 @@
+STATEMENT M1770 Red Oak Tavern 1
+DATE 06/24/2024
+
+13:32:10 SALE   T26814           749.25 EUR       749.25      18.83       730.42
+13:49:50 SALE   T89961            59.48 EUR        59.48       1.59       788.31
+TOTAL 2 ITEMS                                      808.73      20.42       788.31

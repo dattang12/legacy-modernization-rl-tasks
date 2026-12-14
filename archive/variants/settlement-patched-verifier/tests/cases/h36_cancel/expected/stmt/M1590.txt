@@ -1,0 +1,5 @@
+STATEMENT M1590 Sakura Imports 72
+DATE 10/20/2025
+
+07:47:53 SALE   T14430            64.80 USD        64.80       1.72        63.08
+TOTAL 1 ITEMS                                       64.80       1.72        63.08

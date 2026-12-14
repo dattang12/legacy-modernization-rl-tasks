@@ -1,0 +1,5 @@
+STATEMENT M3714 Atlas Cycles 84
+DATE 06/01/2024
+
+19:16:49 SALE   T05062            51.65 EUR      8492.00      50.00      8442.00
+TOTAL 1 ITEMS                                     8492.00      50.00      8442.00

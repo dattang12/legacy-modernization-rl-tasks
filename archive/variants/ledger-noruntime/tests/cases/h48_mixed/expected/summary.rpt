@@ -1,0 +1,30 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20250916   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M6804    Pine Street Deli 20     0         0.00         0.00         0.00        64.72        64.72         0.00 PAID     0
+         TOTAL CAD               0         0.00         0.00         0.00        64.72        64.72         0.00
+  AVG TICKET CAD: 0
+  PAYOUT RATIO CAD: 0%
+
+64881    Blue Harbor Coffee 5    0         0.00         0.00         0.00        43.33        43.33         0.00 PAID     0
+         TOTAL EUR               0         0.00         0.00         0.00        43.33        43.33         0.00
+  AVG TICKET EUR: 0
+  PAYOUT RATIO EUR: 0%
+
+M3444    Northside Hardware 5    1         9.40         0.21         0.22         0.00         0.00         8.97 BELOW    0
+         TOTAL GBP               1         9.40         0.21         0.22         0.00         0.00         8.97
+  AVG TICKET GBP: 9.4
+  PAYOUT RATIO GBP: 0%
+
+M4089    Lakeview Books 65       0         0.00         0.00         0.00        21.99        21.99         0.00 PAID     0
+         TOTAL KRW               0         0.00         0.00         0.00        21.99        21.99         0.00
+  AVG TICKET KRW: 0
+  PAYOUT RATIO KRW: 0%
+
+0023700  Blue Harbor Coffee 9    2        30.01         0.63         0.00        79.55         0.00       108.93 HELD     0
+1E3      Harbor Lights Marina    2        27.05         0.90         0.00        48.19        74.34         0.00 PAID     0
+         TOTAL USD               4        57.06         1.53         0.00       127.74        74.34       108.93
+  AVG TICKET USD: 14.265
+  PAYOUT RATIO USD: 130.284%
+
+MERCHANTS 6  PAID 4  PAGES 1

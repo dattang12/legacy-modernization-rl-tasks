@@ -1,0 +1,5 @@
+STATEMENT M3526 Sakura Imports 3
+DATE 08/21/2024
+
+06:55:01 SALE   T57366         64467.30 USD     64467.30    1611.78     62855.52
+TOTAL 1 ITEMS                                    64467.30    1611.78     62855.52

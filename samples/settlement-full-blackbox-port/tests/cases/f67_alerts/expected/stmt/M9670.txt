@@ -1,0 +1,5 @@
+STATEMENT M9670 Atlas Cycles 74
+DATE 06/24/2024
+
+06:52:31 REFUND T93591           -27.96 USD       -27.96       0.00       -27.96
+TOTAL 1 ITEMS                                      -27.96       0.00       -27.96

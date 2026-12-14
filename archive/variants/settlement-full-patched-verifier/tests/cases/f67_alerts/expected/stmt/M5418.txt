@@ -1,0 +1,5 @@
+STATEMENT M5418 Lakeview Books 50
+DATE 06/24/2024
+
+14:37:37 SALE   T56098            38.98 USD        38.98       1.07        37.91
+TOTAL 1 ITEMS                                       38.98       1.07        37.91

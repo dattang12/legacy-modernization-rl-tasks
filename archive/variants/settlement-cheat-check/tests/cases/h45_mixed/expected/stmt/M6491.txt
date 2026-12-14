@@ -1,0 +1,5 @@
+STATEMENT M6491 Red Oak Tavern 76
+DATE 08/21/2024
+
+15:43:43 SALE   T31554            70.65 EUR        70.65       1.87        68.78
+TOTAL 1 ITEMS                                       70.65       1.87        68.78

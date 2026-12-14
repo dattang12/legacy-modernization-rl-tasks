@@ -1,0 +1,5 @@
+STATEMENT M1314 Harbor Lights Marina 51
+DATE 06/01/2024
+
+18:17:09 SALE   T84680           694.64 CAD       694.64      12.21       682.43
+TOTAL 1 ITEMS                                      694.64      12.21       682.43

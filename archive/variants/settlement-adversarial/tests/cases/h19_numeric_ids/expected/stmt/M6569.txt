@@ -1,0 +1,5 @@
+STATEMENT M6569 Sakura Imports 15
+DATE 04/22/2025
+
+20:34:29 SALE   T74192           802.18 USD       802.18      20.15       782.03
+TOTAL 1 ITEMS                                      802.18      20.15       782.03

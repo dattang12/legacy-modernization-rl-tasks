@@ -1,0 +1,5 @@
+STATEMENT M6135 Northside Hardware 83
+DATE 09/10/2024
+
+06:57:41 SALE   T39834        247802.57 GBP    314957.07    7874.03    307083.04
+TOTAL 1 ITEMS                                   314957.07    7874.03    307083.04

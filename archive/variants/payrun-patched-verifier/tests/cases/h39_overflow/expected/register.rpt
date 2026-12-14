@@ -1,0 +1,30 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241214  PAY DATE 20241220  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E8458    BROWN, BEN                  0.00    0.00    4615.38    634.76    286.15     66.92    253.85      0.00    3373.70 999999
+E1357    GARCIA, LENA               79.00    3.50    4213.34    546.32    261.23     61.09    208.56      0.00    3136.14 1000001
+E7414    SMITH, ELENA                0.00    0.00    2365.38    251.22    146.65     34.30    130.10      0.00    1803.11 1000002
+         TOTAL ENG                                  11194.10   1432.30    694.03    162.31    592.51      0.00    8312.95
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241214  PAY DATE 20241220  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E4667    GARCIA, HIRO               77.25    8.50    4148.10    623.09    257.18     60.15    228.15      0.00    2979.53 1000003
+E9721    KOWALSKI, HIRO              0.00    0.00    2365.38    330.03    146.65     34.30    130.10      0.00    1724.30 1000004
+         TOTAL FIN                                   6513.48    953.12    403.83     94.45    358.25      0.00    4703.83
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241214  PAY DATE 20241220  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E2160    ROSSI, KEMAL               75.25    0.00    3174.05    343.18    196.79     46.02     97.44      0.00    2490.62 1000005
+         TOTAL HR                                    3174.05    343.18    196.79     46.02     97.44      0.00    2490.62
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241214  PAY DATE 20241220  PAGE 4
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E4535    OKAFOR, JONAS              70.00    7.75    1818.75    185.70    112.76     26.37     99.85      0.00    1394.07 1000006
+         TOTAL OPS                                   1818.75    185.70    112.76     26.37     99.85      0.00    1394.07
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241214  PAY DATE 20241220  PAGE 5
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5078    BROWN, KEMAL               70.00    6.00    5110.05    853.97    316.82     74.10    280.54      0.00    3584.62 1000007
+         TOTAL SALES                                 5110.05    853.97    316.82     74.10    280.54      0.00    3584.62
+         GRAND TOTAL                                27810.43   3768.27   1724.23    403.25   1428.59      0.00   20486.09
+EMPLOYEES 8  CHECKS 8

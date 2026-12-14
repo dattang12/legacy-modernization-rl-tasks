@@ -1,0 +1,5 @@
+STATEMENT M5659 Red Oak Tavern 8
+DATE 08/21/2024
+
+11:47:05 REFUND T41361           -48.71 USD       -48.71      -1.22       -47.49
+TOTAL 1 ITEMS                                      -48.71      -1.22       -47.49

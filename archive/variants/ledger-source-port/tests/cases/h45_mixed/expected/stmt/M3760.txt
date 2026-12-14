@@ -1,0 +1,6 @@
+STATEMENT M3760 Northside Hardware 40
+DATE 12/05/2024
+
+14:10:46 SALE   T23086           257.28 USD       257.28       2.00       255.28
+19:55:07 SALE   T39843           178.15 USD       178.15       2.00       431.43
+TOTAL 2 ITEMS                                      435.43       4.00       431.43

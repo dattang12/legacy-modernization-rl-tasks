@@ -1,0 +1,5 @@
+STATEMENT M7384 Sakura Imports 75
+DATE 10/05/2025
+
+18:45:24 SALE   T41331             2.45 USD         2.45       0.25         2.20
+TOTAL 1 ITEMS                                        2.45       0.25         2.20

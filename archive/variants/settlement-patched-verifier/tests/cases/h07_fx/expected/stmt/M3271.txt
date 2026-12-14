@@ -1,0 +1,7 @@
+STATEMENT M3271 Quill Stationers 3
+DATE 10/20/2025
+
+17:07:10 ADJ    T01280            16.17 EUR        17.45       0.00        17.45
+11:25:40 SALE   T16101             2.57 CAD         1.89       0.10        19.24
+15:56:51 SALE   T56983            58.56 USD        58.56       1.07        76.73
+TOTAL 3 ITEMS                                       77.90       1.17        76.73

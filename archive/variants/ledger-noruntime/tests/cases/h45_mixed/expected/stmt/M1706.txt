@@ -1,0 +1,6 @@
+STATEMENT M1706 Lakeview Books 64
+DATE 12/05/2024
+
+22:00:01 SALE   T67048           570.55 USD       570.55       2.00       568.55
+16:31:47 REFUND T80203           -47.66 USD       -47.66      -0.83       521.72
+TOTAL 2 ITEMS                                      522.89       1.17       521.72

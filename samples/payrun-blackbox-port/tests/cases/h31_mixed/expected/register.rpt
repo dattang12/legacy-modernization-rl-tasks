@@ -1,0 +1,33 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241122  PAY DATE 20241127  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E3243    De La Cruz, Ana            80.00    5.53    3687.51    511.93    228.63     53.47    202.44      0.00    2691.04 999990
+E8903    Müller, Jürgen             78.75   23.12    1820.67    164.10      6.20     42.79     81.11    182.07    1344.40 999991
+         TOTAL ENG                                   5508.18    676.03    234.83     96.26    283.55    182.07    4035.44
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241122  PAY DATE 20241127  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E4275    MULLER, JONAS               0.00    0.00    1865.40    178.54    115.65     27.05     87.50    271.54    1185.12 999992
+E2358    Nuñez-Castañeda, María J   62.20    0.00    3141.49    500.75    194.77     45.55    125.66      0.00    2274.76 999993
+E6246    SILVA, DMITRI               0.00    0.00    3846.15    492.52    238.46     55.77    161.83    576.92    2320.65 999994
+         TOTAL FIN                                   8853.04   1171.81    548.88    128.37    374.99    848.46    5780.53
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241122  PAY DATE 20241127  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E3858    KOWALSKI, LENA              0.00    0.00    3846.15    540.84    238.46     90.39    146.15    192.31    2638.00 999995
+E8048    TANAKA, LENA                0.00    0.00    1955.05    185.11    121.21     28.35     49.64    338.01    1232.73 999996
+         TOTAL HR                                    5801.20    725.95    359.67    118.74    195.79    530.32    3870.73
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241122  PAY DATE 20241127  PAGE 4
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5517    SILVA, GRACE                0.00    0.00    1865.40    127.89     37.20     27.05     51.22    196.92    1425.12 999997
+E2963    smith, john                 0.00    0.00    2500.03    225.42    155.00     58.75     72.38    142.50    1845.98 999998
+         TOTAL OPS                                   4365.43    353.31    192.20     85.80    123.60    339.42    3271.10
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241122  PAY DATE 20241127  PAGE 5
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6841    SMITH, FARID                0.00    0.00       1.05      0.00      0.07      0.02      0.06      0.00       0.90 999999
+E4333    TANAKA, DMITRI              0.00    0.00       1.34      0.00      0.00      0.02      0.00      1.34      -0.02       
+         TOTAL SALES                                    2.39      0.00      0.07      0.04      0.06      1.34       0.88
+         GRAND TOTAL                                24530.24   2927.10   1335.65    429.21    977.99   1901.61   16958.68
+EMPLOYEES 11  CHECKS 10

@@ -1,0 +1,19 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241130  PAY DATE 20241206  PAGE 1
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E9870    MULLER, DMITRI              0.00    0.00    2000.50    171.65    124.03     29.01    110.03      0.00    1565.78 100001
+         TOTAL FIN                                   2000.50    171.65    124.03     29.01    110.03      0.00    1565.78
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241130  PAY DATE 20241206  PAGE 2
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E9440    BROWN, LENA                77.00    6.50    5523.92    761.97    342.48     80.10    169.58      0.00    4169.79 100002
+E5989    ROSSI, ANA                 67.25    0.00    2684.17    269.65    166.42     38.92    147.36      0.00    2061.82 100003
+E1295    SMITH, JONAS               80.00   13.75    1579.81    140.98     97.95     22.91     86.89      0.00    1231.08 100004
+         TOTAL OPS                                   9787.90   1172.60    606.85    141.93    403.83      0.00    7462.69
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241130  PAY DATE 20241206  PAGE 3
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E9504    NGUYEN, GRACE              71.00    0.00    3575.88    596.45    221.70     51.85    196.32      0.00    2509.56 100005
+         TOTAL SALES                                 3575.88    596.45    221.70     51.85    196.32      0.00    2509.56
+         GRAND TOTAL                                15364.28   1940.70    952.58    222.79    710.18      0.00   11538.03
+EMPLOYEES 5  CHECKS 5

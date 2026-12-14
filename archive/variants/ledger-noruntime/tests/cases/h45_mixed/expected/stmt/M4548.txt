@@ -1,0 +1,5 @@
+STATEMENT M4548 Sakura Imports 84
+DATE 12/05/2024
+
+11:03:44 SALE   T93172           181.50 USD       181.50       5.09       176.41
+TOTAL 1 ITEMS                                      181.50       5.09       176.41

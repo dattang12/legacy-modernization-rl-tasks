@@ -1,0 +1,26 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250920  PAY DATE 20250926  PAGE 1
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5300    KOWALSKI, ANA              68.50    0.00    2221.90    198.17    137.76     32.22    111.10      0.00    1742.65 100001
+E1300    NGUYEN, LENA                0.00    0.00    1865.40    195.03    115.65     27.05     74.62      0.00    1453.05 100002
+         TOTAL FIN                                   4087.30    393.20    253.41     59.27    185.72      0.00    3195.70
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250920  PAY DATE 20250926  PAGE 2
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E7592    TANAKA, HIRO               77.75    3.50    3015.39    473.03    186.95     43.72    150.77      0.00    2160.92 100003
+         TOTAL HR                                    3015.39    473.03    186.95     43.72    150.77      0.00    2160.92
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250920  PAY DATE 20250926  PAGE 3
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E7268    GARCIA, GRACE               0.00    0.00    1923.07    212.91    119.23     27.88    105.77      0.00    1457.28 100004
+E7077    GARCIA, HIRO               80.00    8.00    4157.48    424.84    257.76     60.28    228.66      0.00    3185.94 100005
+E1114    SILVA, LENA                69.50    5.50    2082.02    172.45    129.09     30.19     83.28      0.00    1667.01 100006
+         TOTAL OPS                                   8162.57    810.20    506.08    118.35    417.71      0.00    6310.23
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250920  PAY DATE 20250926  PAGE 4
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6330    BROWN, KEMAL               73.00    8.25    2080.59    197.29    129.00     30.17    114.22      0.00    1609.91 100007
+E5943    TANAKA, GRACE              76.25    0.00    3840.71    428.09    238.12     55.69    190.12      0.00    2928.69 100008
+         TOTAL SALES                                 5921.30    625.38    367.12     85.86    304.34      0.00    4538.60
+         GRAND TOTAL                                21186.56   2301.81   1313.56    307.20   1058.54      0.00   16205.45
+EMPLOYEES 8  CHECKS 8

@@ -1,0 +1,32 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240309  PAY DATE 20240315  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E7603    SMITH, ANA                  0.00    0.00    5512.82    909.74    341.79     79.94    258.86    418.33    3504.16 100001
+         TOTAL ENG                                   5512.82    909.74    341.79     79.94    258.86    418.33    3504.16
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240309  PAY DATE 20240315  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E1386    KOWALSKI, KEMAL             0.00    0.00    4615.38    760.61    286.15     66.92    253.85      0.00    3247.85 100002
+E4502    NGUYEN, JONAS               0.00    0.00    2000.50    215.07    124.03     29.01    106.53     60.00    1465.86 100003
+         TOTAL FIN                                   6615.88    975.68    410.18     95.93    360.38     60.00    4713.71
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240309  PAY DATE 20240315  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E4218    ROSSI, KEMAL                0.00    0.00    3000.01    433.34    186.00     43.50     92.10   2245.07       0.00       
+E7522    SMITH, LENA                67.25    0.00    2115.46    206.83    131.16     30.67     89.01    349.05    1308.74 100004
+         TOTAL HR                                    5115.47    640.17    317.16     74.17    181.11   2594.12    1308.74
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240309  PAY DATE 20240315  PAGE 4
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E4638    BROWN, BEN                 71.50    5.75    2428.96    249.34    150.60     35.22    127.86    100.00    1765.94 100005
+E5667    GARCIA, BEN                77.50    0.50    3630.80    378.18    225.11     52.65    111.47      0.00    2863.39 100006
+E4653    MULLER, KEMAL              77.25    0.00    3699.50    406.30    229.37     53.64    203.47      0.00    2806.72 100007
+         TOTAL OPS                                   9759.26   1033.82    605.08    141.51    442.80    100.00    7436.05
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240309  PAY DATE 20240315  PAGE 5
+DEPT SALES
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E2924    GARCIA, GRACE              69.75    4.75    4359.18    726.24    270.27     63.21    227.77    467.96    2603.73 100008
+E3544    TANAKA, GRACE              68.00    0.00    1741.92    111.01    108.00     25.26     78.49    172.10    1247.06 100009
+         TOTAL SALES                                 6101.10    837.25    378.27     88.47    306.26    640.06    3850.79
+         GRAND TOTAL                                33104.53   4396.66   2052.48    480.02   1549.41   3812.51   20813.45
+EMPLOYEES 10  CHECKS 9

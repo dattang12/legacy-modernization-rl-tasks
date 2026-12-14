@@ -1,0 +1,7 @@
+STATEMENT M3721 Blue Harbor Coffee 70
+DATE 12/03/2024
+
+17:51:15 SALE   T29859            39.75 USD        39.75       0.75        39.00
+10:38:33 SALE   T43018             1.06 USD         1.06       0.10        39.96
+20:51:26 SALE   T16377             0.10 USD         0.10       0.10        39.96
+TOTAL 3 ITEMS                                       40.91       0.95        39.96

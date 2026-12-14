@@ -1,0 +1,6 @@
+STATEMENT M7413 Mañana Tortillería y Antojitos
+DATE 11/13/2025
+
+13:50:47 REFUND T51662           -58.18 USD       -58.18       0.00       -58.18
+20:04:02 SALE   T01876        249532.67 USD    249532.67      50.00    249424.49
+TOTAL 2 ITEMS                                   249474.49      50.00    249424.49

@@ -1,0 +1,6 @@
+STATEMENT M1221 Harbor Lights Marina 8
+DATE 09/10/2024
+
+19:04:00 REFUND T91958        -90518.33 EUR    -90518.33       0.00    -90518.33
+19:06:36 SALE   T18002             1.29 EUR         1.29       0.25    -90517.29
+TOTAL 2 ITEMS                                   -90517.04       0.25    -90517.29

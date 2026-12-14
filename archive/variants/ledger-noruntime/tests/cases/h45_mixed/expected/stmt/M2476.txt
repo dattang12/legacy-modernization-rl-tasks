@@ -1,0 +1,5 @@
+STATEMENT M2476 Lakeview Books 15
+DATE 12/05/2024
+
+22:30:00 SALE   T29041             0.61 USD         0.61       0.06         0.55
+TOTAL 1 ITEMS                                        0.61       0.06         0.55

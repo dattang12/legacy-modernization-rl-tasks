@@ -1,0 +1,5 @@
+STATEMENT M2831 Blue Harbor Coffee 72
+DATE 08/29/2024
+
+20:36:30 SALE   T15547             0.77 JPY         1.00       0.25         0.75
+TOTAL 1 ITEMS                                        1.00       0.25         0.75

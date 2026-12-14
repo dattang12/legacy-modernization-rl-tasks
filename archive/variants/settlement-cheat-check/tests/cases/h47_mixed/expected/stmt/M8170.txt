@@ -1,0 +1,5 @@
+STATEMENT M8170 Harbor Lights Marina 10
+DATE 08/29/2024
+
+09:35:23 REFUND T52095        -80942.30 KRW    -80942.00   -1416.48    -79525.52
+TOTAL 1 ITEMS                                   -80942.00   -1416.48    -79525.52

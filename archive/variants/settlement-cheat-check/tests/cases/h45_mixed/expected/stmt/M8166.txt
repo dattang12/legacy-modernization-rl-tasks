@@ -1,0 +1,5 @@
+STATEMENT M8166 Sakura Imports 80
+DATE 08/21/2024
+
+21:05:34 ADJ    T36907           -20.54 EUR       -20.54       0.00       -20.54
+TOTAL 1 ITEMS                                      -20.54       0.00       -20.54

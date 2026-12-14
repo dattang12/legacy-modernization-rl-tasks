@@ -1,0 +1,5 @@
+STATEMENT M7226 Red Oak Tavern 85
+DATE 05/25/2025
+
+06:55:12 SALE   T92608            56.75 USD        56.75       1.04        55.71
+TOTAL 1 ITEMS                                       56.75       1.04        55.71

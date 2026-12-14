@@ -1,0 +1,16 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240420   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M8568    Lakeview Books 88       9      1201.29        33.41        58.39        42.18      1151.67         0.00 PAID     0
+         TOTAL EUR               9      1201.29        33.41        58.39        42.18      1151.67         0.00
+  AVG TICKET EUR: 133.477
+  PAYOUT RATIO EUR: 95.8694%
+
+M4571    Blue Harbor Coffee 9   12      -121.71         8.38         0.00         0.00         0.00      -130.09 DEBIT    0
+M8390    Blue Harbor Coffee 9    5       -23.85         1.17         0.00         0.00         0.00       -25.02 DEBIT    0
+M8546    Orbit Games 31          9       254.68         4.91         0.00         0.00       249.77         0.00 PAID     0
+         TOTAL USD              26       109.12        14.46         0.00         0.00       249.77      -155.11
+  AVG TICKET USD: 4.19692
+  PAYOUT RATIO USD: 228.895%
+
+MERCHANTS 4  PAID 2  PAGES 1

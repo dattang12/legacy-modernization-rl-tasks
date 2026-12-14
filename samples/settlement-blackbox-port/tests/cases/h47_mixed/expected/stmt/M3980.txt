@@ -1,0 +1,5 @@
+STATEMENT M3980 Northside Hardware 16
+DATE 08/29/2024
+
+08:12:00 SALE   T90575        181009.54 CAD    132848.15       2.00    132846.15
+TOTAL 1 ITEMS                                   132848.15       2.00    132846.15

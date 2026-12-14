@@ -1,0 +1,17 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240719   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M6551    Harbor Lights Marina    9       615.83        18.03        29.89         0.00       567.91         0.00 PAID     0
+M6936    Red Oak Tavern 25      11      1441.75        25.52         0.00         0.00      1416.23         0.00 PAID     1
+         TOTAL EUR              20      2057.58        43.55        29.89         0.00      1984.14         0.00
+  AVG TICKET EUR: 102.879
+  PAYOUT RATIO EUR: 96.4308%
+
+M1705    Mañana Tortillería   15      1375.65        44.42         0.00         0.00      1331.23         0.00 PAID     0
+M2790    Sakura Imports 22      12       435.86         8.29         0.00         8.39       435.96         0.00 PAID     0
+M3480    Café Zürich Gastro    9      1049.04        34.62        50.72        26.50       990.20         0.00 PAID     0
+         TOTAL USD              36      2860.55        87.33        50.72        34.89      2757.39         0.00
+  AVG TICKET USD: 79.4597
+  PAYOUT RATIO USD: 96.3937%
+
+MERCHANTS 5  PAID 5  PAGES 1

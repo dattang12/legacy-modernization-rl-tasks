@@ -1,0 +1,26 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251115  PAY DATE 20251121  PAGE 1
+DEPT ENG
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E2520    GARCIA, LENA                0.00    0.00    4615.38    655.79    286.15     66.92    230.77      0.00    3375.75 123456
+E5443    KOWALSKI, ANA               0.00    0.00    3009.61    303.66    186.60     43.64    120.38      0.00    2355.33 123457
+E6917    ROSSI, KEMAL               80.00   15.50    2383.01    228.42    147.75     34.55    131.07      0.00    1841.22 123458
+         TOTAL ENG                                  10008.00   1187.87    620.50    145.11    482.22      0.00    7572.30
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251115  PAY DATE 20251121  PAGE 2
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E7955    GARCIA, ELENA              80.00   11.50    2020.86    170.25    125.29     29.30    110.95      0.00    1585.07 123459
+         TOTAL FIN                                   2020.86    170.25    125.29     29.30    110.95      0.00    1585.07
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251115  PAY DATE 20251121  PAGE 3
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E5033    TANAKA, BEN                 0.00    0.00    2000.00    187.57    124.00     29.00    100.00      0.00    1559.43 123460
+         TOTAL HR                                    2000.00    187.57    124.00     29.00    100.00      0.00    1559.43
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251115  PAY DATE 20251121  PAGE 4
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E3764    SILVA, KEMAL               77.00    1.50    5514.70    832.76    341.91     79.96    169.30      0.00    4090.77 123461
+E4650    SMITH, JONAS               76.00    0.00    4618.52    599.25    286.35     66.97    230.93      0.00    3435.02 123462
+E2109    TANAKA, LENA               58.00    0.00    2600.36    259.57    161.22     37.71    130.02      0.00    2011.84 123463
+         TOTAL OPS                                  12733.58   1691.58    789.48    184.64    530.25      0.00    9537.63
+         GRAND TOTAL                                26762.44   3237.27   1659.27    388.05   1223.42      0.00   20254.43
+EMPLOYEES 8  CHECKS 8

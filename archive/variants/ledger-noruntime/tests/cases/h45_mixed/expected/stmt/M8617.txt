@@ -1,0 +1,6 @@
+STATEMENT M8617 Harbor Lights Marina 98
+DATE 12/05/2024
+
+07:34:12 SALE   T74680            12.35 USD        12.35       0.27        12.08
+21:59:58 SALE   T78692            48.89 USD        48.89       0.78        60.19
+TOTAL 2 ITEMS                                       61.24       1.05        60.19

@@ -1,0 +1,20 @@
+NIGHTSETL SETTLEMENT SUMMARY                    RUN DATE 20240601   PAGE   1
+MERCHANT NAME                  CNT        GROSS         FEES      RESERVE        PRIOR       PAYOUT        CARRY STATUS  HV
+-------- -------------------- ---- ------------ ------------ ------------ ------------ ------------ ------------ ------ ---
+M3780    Quill Stationers 55     2        74.40         1.40         0.00         0.00        73.00         0.00 PAID     0
+M5797    Northside Hardware 7    5        65.07         3.43         0.00         0.00        61.64         0.00 PAID     0
+M6869    Quill Stationers 19     1        14.75         0.31         1.44         0.00         0.00        13.00 BELOW    0
+M8030    Quill Stationers 58     2       928.02        23.40         0.00        36.38       941.00         0.00 PAID     0
+         TOTAL EUR              10      1082.24        28.54         1.44        36.38      1075.64        13.00
+  AVG TICKET EUR: 108.224
+  PAYOUT RATIO EUR: 99.3902%
+
+M1708    Orbit Games 10          1        55.83         1.50         5.43         0.00        48.90         0.00 PAID     0
+M3989    Red Oak Tavern 76       5       899.42        22.93         0.00        33.77       910.26         0.00 PAID     0
+M7296    Red Oak Tavern 57       7       536.49         9.77        52.67        55.07       529.12         0.00 PAID     0
+M9685    Orbit Games 79          4      -269.27        17.54         0.00         6.72         0.00      -280.09 DEBIT    1
+         TOTAL USD              17      1222.47        51.74        58.10        95.56      1488.28      -280.09
+  AVG TICKET USD: 71.91
+  PAYOUT RATIO USD: 121.744%
+
+MERCHANTS 8  PAID 6  PAGES 1

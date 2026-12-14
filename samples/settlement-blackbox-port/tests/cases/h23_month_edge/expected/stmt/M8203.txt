@@ -1,0 +1,6 @@
+STATEMENT M8203 Quill Stationers 53
+DATE 03/01/2024
+
+09:01:24 SALE   T80840           740.37 USD       740.37      13.01       727.36
+14:06:53 SALE   T13113           873.77 USD       873.77      15.34      1585.79
+TOTAL 2 ITEMS                                     1614.14      28.35      1585.79

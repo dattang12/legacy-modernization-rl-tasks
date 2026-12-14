@@ -1,0 +1,5 @@
+STATEMENT M1914 Sakura Imports 15
+DATE 12/05/2024
+
+18:33:47 SALE   T34959            47.85 USD        47.85       0.89        46.96
+TOTAL 1 ITEMS                                       47.85       0.89        46.96

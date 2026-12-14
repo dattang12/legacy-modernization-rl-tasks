@@ -1,0 +1,5 @@
+STATEMENT M6121 Quill Stationers 17
+DATE 12/05/2024
+
+10:21:49 SALE   T13879           613.95 USD       613.95       2.00       611.95
+TOTAL 1 ITEMS                                      613.95       2.00       611.95

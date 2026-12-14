@@ -1,0 +1,17 @@
+0064821  T02    AMOUNT      3     3        30.20        30.21
+1E3      T02    NOTERM      1     0        19.99            -
+64821    T05    NOTXN       0     2            -         6.91
+M2283    T04    NOTXN       0     1            -        16.28
+M2283    T09    NOTXN       0     1            -         4.20
+M3837    T03    NOTXN       0     1            -        33.33
+M3837    T06    NOTXN       0     1            -         0.19
+M863     T07    NOTXN       0     1            -         0.66
+M863     T08    NOTXN       0     1            -      5000.00
+M863     T09    NOTXN       0     1            -         0.20
+M8631    T01    NOTXN       0     1            -         2.20
+M8631    T03    NOTXN       0     1            -        10.20
+M8631    T06    NOTXN       0     1            -         0.01
+M86370   T07    NOTXN       0     1            -        10.20
+M9108    T06    NOTXN       0     1            -         2.09
+M9178    T09    NOTXN       0     1            -       813.23
+16 exceptions

@@ -1,0 +1,5 @@
+STATEMENT M8946 Lakeview Books 95
+DATE 08/07/2024
+
+14:55:51 SALE   T40303             9.00 USD     11952.00       5.00     11947.00
+TOTAL 1 ITEMS                                    11952.00       5.00     11947.00

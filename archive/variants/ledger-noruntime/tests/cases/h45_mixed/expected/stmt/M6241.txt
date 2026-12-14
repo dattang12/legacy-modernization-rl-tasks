@@ -1,0 +1,5 @@
+STATEMENT M6241 Harbor Lights Marina 77
+DATE 12/05/2024
+
+12:07:21 SALE   T66606        114770.78 USD    114770.78       2.00    114768.78
+TOTAL 1 ITEMS                                   114770.78       2.00    114768.78

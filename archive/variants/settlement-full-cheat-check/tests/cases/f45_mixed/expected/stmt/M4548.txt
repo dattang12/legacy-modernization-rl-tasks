@@ -1,0 +1,6 @@
+STATEMENT M4548 Pine Street Deli 61
+DATE 08/21/2024
+
+12:33:45 SALE   T37605            36.59 USD        36.59       1.38        35.21
+21:59:59 ADJ    T12209           -27.15 USD       -27.15       0.00         8.06
+TOTAL 2 ITEMS                                        9.44       1.38         8.06

@@ -1,0 +1,6 @@
+STATEMENT M6534 Blue Harbor Coffee 58
+DATE 06/01/2024
+
+08:22:18 SALE   T43380             4.42 USD       667.00      11.72       655.28
+21:00:56 SALE   T18420            46.39 EUR      7627.00      50.00      8232.28
+TOTAL 2 ITEMS                                     8294.00      61.72      8232.28

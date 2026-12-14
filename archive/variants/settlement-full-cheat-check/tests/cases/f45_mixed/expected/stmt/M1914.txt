@@ -1,0 +1,5 @@
+STATEMENT M1914 Sakura Imports 1
+DATE 08/21/2024
+
+10:42:26 SALE   T04231            12.50 USD        12.50       0.27        12.23
+TOTAL 1 ITEMS                                       12.50       0.27        12.23

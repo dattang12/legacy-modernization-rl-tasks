@@ -1,0 +1,5 @@
+STATEMENT M2257 Harbor Lights Marina 57
+DATE 06/24/2024
+
+12:19:16 SALE   T60411             2.32 USD         2.32       0.10         2.22
+TOTAL 1 ITEMS                                        2.32       0.10         2.22

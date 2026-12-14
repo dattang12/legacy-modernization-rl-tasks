@@ -1,0 +1,6 @@
+STATEMENT M6747 Sakura Imports 42
+DATE 08/29/2024
+
+07:03:27 SALE   T27753           611.39 KRW         0.41       0.25         0.16
+16:51:25 REFUND T13672            -2.87 GBP        -3.36      -0.08        -3.12
+TOTAL 2 ITEMS                                       -2.95       0.17        -3.12

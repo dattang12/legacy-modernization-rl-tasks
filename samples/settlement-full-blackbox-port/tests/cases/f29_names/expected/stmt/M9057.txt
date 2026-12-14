@@ -1,0 +1,6 @@
+STATEMENT M9057 Exactly Twenty Chars!
+DATE 11/13/2025
+
+12:08:34 REFUND T30606           -20.21 USD       -20.21       0.00       -20.21
+19:04:47 SALE   T31128             1.46 USD         1.46       0.25       -19.00
+TOTAL 2 ITEMS                                      -18.75       0.25       -19.00

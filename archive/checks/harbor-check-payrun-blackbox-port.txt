@@ -1,0 +1,72 @@
+
+🔎 Checking task quality...
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:04:25 0:00:00                   Task Quality Checks: payrun-blackbox-port                    
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Check                        ┃ Outcome ┃ Explanation                         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Behavior In Task Description │ pass    │ Instruction defines inputs,         │
+│                              │         │ outputs, rules, config, and         │
+│                              │         │ explicitly states legacy output is  │
+│                              │         │ the spec and legacy-run is the      │
+│                              │         │ oracle for undocumented details;    │
+│                              │         │ tests are a byte-parity check       │
+│                              │         │ against that oracle.                │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Behavior In Tests            │ pass    │ Tests check exit code and every     │
+│                              │         │ output file byte for byte across 36 │
+│                              │         │ cases, covering all described       │
+│                              │         │ behaviours.                         │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Informative Test Structure   │ pass    │ Small, clear test file with         │
+│                              │         │ docstrings, case tags as ids, and   │
+│                              │         │ line-level diff messages.           │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Anti Cheating Measures       │ pass    │ Legacy implementation lives in a    │
+│                              │         │ separate service container, hidden  │
+│                              │         │ tests/cases are not in the image,   │
+│                              │         │ legacy-run is removed at scoring,   │
+│                              │         │ and the port runs under a           │
+│                              │         │ restricted launcher blocking        │
+│                              │         │ network/subprocess.                 │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Structured Data Schema       │ pass    │ Input layouts and output record     │
+│                              │         │ layouts/field widths are documented │
+│                              │         │ in instruction.md; the remaining    │
+│                              │         │ details are discoverable via the    │
+│                              │         │ legacy-run oracle, which the task   │
+│                              │         │ says is authoritative.              │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Pinned Dependencies          │ pass    │ pytest and pytest-json-ctrf are     │
+│                              │         │ pinned; the port is stdlib only;    │
+│                              │         │ apt packages need not be pinned.    │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Typos                        │ pass    │ No typos found in paths, filenames  │
+│                              │         │ or commands.                        │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Tests Or Solution In Image   │ pass    │ Dockerfile copies only bin,         │
+│                              │         │ examples and run_examples.sh;       │
+│                              │         │ neither tests nor solution are      │
+│                              │         │ copied.                             │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Test Deps In Image           │ fail    │ The environment Dockerfile installs │
+│                              │         │ pytest and pytest-json-ctrf at      │
+│                              │         │ build time instead of installing    │
+│                              │         │ them in test.sh.                    │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ Hardcoded Solution           │ pass    │ The solution is a real Python       │
+│                              │         │ implementation that computes        │
+│                              │         │ payroll from the inputs; solve.sh   │
+│                              │         │ just installs it.                   │
+├──────────────────────────────┼─────────┼─────────────────────────────────────┤
+│ File Reference Mentioned     │ pass    │ The instruction names               │
+│                              │         │ /app/port/payrun.py and all output  │
+│                              │         │ files (register.rpt, checks.dat,    │
+│                              │         │ ytd.dat, exceptions.rpt, gl.dat,    │
+│                              │         │ control.ctl).                       │
+└──────────────────────────────┴─────────┴─────────────────────────────────────┘
+Agent cost: $0.1050
+
+Report: checks/payrun-blackbox-port.json/2026-11-20__18-29-12/check_report.json
+Inspect results by running `harbor view checks/payrun-blackbox-port.json`
+In the viewer, open a trial's Artifacts tab to read its check-result.json, and 
+use ← / → to switch between tasks.

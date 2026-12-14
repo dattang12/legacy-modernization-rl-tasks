@@ -1,0 +1,7 @@
+STATEMENT M6104 Harbor Lights Marina 55
+DATE 08/21/2024
+
+10:58:05 SALE   T98757            27.92 USD        27.92       0.80        27.12
+16:37:42 SALE   T76795            15.00 USD        15.00       0.47        41.65
+17:48:18 SALE   T72275            60.65 USD        60.65       1.62       100.68
+TOTAL 3 ITEMS                                      103.57       2.89       100.68

@@ -1,0 +1,6 @@
+STATEMENT M4831 Quill Stationers 32
+DATE 09/10/2024
+
+07:24:31 REFUND T99093          -443.73 GBP      -563.98       0.00      -563.98
+18:21:22 REFUND T19795            -2.52 USD        -2.52       0.00      -566.50
+TOTAL 2 ITEMS                                     -566.50       0.00      -566.50

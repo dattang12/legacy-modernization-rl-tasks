@@ -1,0 +1,6 @@
+STATEMENT M7836 Northside Hardware 50
+DATE 06/01/2024
+
+16:45:33 REFUND T40055           -12.40 EUR       -13.52       0.00       -13.52
+21:49:09 SALE   T04951        227066.72 JPY      1505.37      37.73      1454.12
+TOTAL 2 ITEMS                                     1491.85      37.73      1454.12

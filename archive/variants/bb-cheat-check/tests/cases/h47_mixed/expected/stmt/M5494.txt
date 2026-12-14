@@ -1,0 +1,5 @@
+STATEMENT M5494 Pine Street Deli 12
+DATE 08/29/2024
+
+21:48:03 SALE   T64869            63.48 CAD      7097.00     195.27      6901.73
+TOTAL 1 ITEMS                                     7097.00     195.27      6901.73

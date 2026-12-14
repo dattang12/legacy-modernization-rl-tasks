@@ -1,0 +1,4 @@
+# vendor|min_order_value|order_multiple
+ACME|1000|1
+NORDIC|1000|2
+BOLT|100|1

@@ -1,0 +1,18 @@
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240323  PAY DATE 20240328  PAGE 1
+DEPT FIN
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E8426    MULLER, JONAS              80.00   33.25    7866.53   1541.17    487.72    114.06    241.50      0.00    5482.08 100001
+         TOTAL FIN                                   7866.53   1541.17    487.72    114.06    241.50      0.00    5482.08
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240323  PAY DATE 20240328  PAGE 2
+DEPT HR
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E6742    BROWN, ELENA               80.00   14.25    2545.53    287.67    157.82     36.91     78.15      0.00    1984.98 100002
+         TOTAL HR                                    2545.53    287.67    157.82     36.91     78.15      0.00    1984.98
+PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240323  PAY DATE 20240328  PAGE 3
+DEPT OPS
+EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
+E9062    BROWN, DMITRI               0.00    0.00    4615.38    735.17    286.15     66.92    253.38      0.00    3273.76 100003
+E1363    NGUYEN, FARID               0.00    0.00    2365.38    330.03    146.65     34.30    129.86      0.00    1724.54 100004
+         TOTAL OPS                                   6980.76   1065.20    432.80    101.22    383.24      0.00    4998.30
+         GRAND TOTAL                                17392.82   2894.04   1078.34    252.19    702.89      0.00   12465.36
+EMPLOYEES 4  CHECKS 4

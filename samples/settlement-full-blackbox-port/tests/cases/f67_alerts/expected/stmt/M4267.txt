@@ -1,0 +1,6 @@
+STATEMENT M4267 Blue Harbor Coffee 96
+DATE 06/24/2024
+
+06:19:25 SALE   T77682             0.65 EUR         0.65       0.25         0.40
+19:59:18 REFUND T78227            -1.32 EUR        -1.32       0.00        -0.92
+TOTAL 2 ITEMS                                       -0.67       0.25        -0.92
