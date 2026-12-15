@@ -1,180 +1,190 @@
-# Black-box legacy reimplementation: a long-horizon SWE task pack
+# Evaluating Long-Horizon Coding Agents Through Black-Box Legacy Software Modernization
 
-**Model under test:** `claude-sonnet-5-5` with Claude Code, default settings. **Format:** Harbor 0.15.0.
+**Dat Tang**
 
-## Highlights
+## Abstract
 
-- **Beat a frontier coding agent on long-horizon work.** On the 16-stage settlement task, Sonnet failed **3 of 3** trials, each running **274 to 306 steps** and up to **134 minutes**, and Sonnet claimed parity before stopping (one trial said "byte for byte" after ~1,500 matching random tests).
-- **Found a precise, repeatable failure mode.** Sonnet tests a lot, but only on inputs it already expects. Every failure traces to documented input forms its own generators never produced (SWE-Marathon's *poor self-verification*).
-- **Reached headroom through evidence-driven design.** Four design rounds: readable legacy code → the model passed 4 of 4; more stages → still passed; no runtime → shallow failures; **black box** → long-horizon failures. Each move was justified by the previous result.
-- **Built tamper-resistant, byte-level verifiers.** Every task is gated (oracle = 1, no-op = 0, cheat = 0) and graded byte for byte on 44 to 65 hidden cases, with an audit hook that blocks subprocesses, native code, SQLite and the network.
-- **Red-teamed my own verifier.** I wrote shortcut solutions against it, found a hole that let a solution copy hidden answers, patched it, then found and closed a `//tests` bypass in my own patch. No model trial used the hole.
-- **Designed for scale.** Reference jobs with feature-flagged generators and named behaviour switches, a QA gate before any paid run, and a costed plan for 1,000 tasks (see `report/report.md`).
+Coding agents can implement complex software and independently construct testing frameworks, but successful test execution does not necessarily indicate adequate behavioral coverage. This project investigates that distinction through black-box legacy software modernization, where an agent must recover the behavior of an existing system through experimentation and implement a functionally equivalent replacement without accessing its source code. I developed and evaluated tasks involving payroll and multi-stage financial settlement systems using executable legacy references and deterministic behavioral verifiers. Across nine final trials on three retained tasks, only two achieved strict end-to-end task completion (22.2%). This retrospective metric requires both completion within the agent time limit and satisfaction of every final verifier case. Despite the low task completion rate, implementations with verifier failures satisfied approximately 82–98% of individual verifier cases. In one settlement experiment, an agent reported approximately 2,300 matching randomized differential tests but missed one of 56 final verifier cases because its input generator omitted a valid edge case. A comparison of two runs on the same task suggests that adaptive test generation, component-level verification, and explicit examination of assumptions are important capabilities for reliable long-horizon software engineering. This report presents the experimental design, observed failure modes, evaluation limitations, and a proposed framework for scaling the approach to 1,000 tasks.
 
-## What this project shows I can do
+## 1. Research Objective
 
-| Skill | Where |
-|---|---|
-| RL environment / task design in Harbor | `samples/` (3 tasks: instruction, environment, verifier, oracle) |
-| Verifiable rewards (RLVR) and verifier hardening | `samples/*/tests/`, `archive/checks/anticheat-results.txt` |
-| Black-box environment engineering (multi-container) | `samples/*/environment/docker-compose.yaml`, `environment/legacy-service/` |
-| Synthetic data and hidden test generation | `tooling/` (generators with feature flags, case builders) |
-| Trajectory analysis and failure-mode diagnosis | "One failure, concretely" and "The same pattern in every failure" below |
-| Scaling, QA and cost planning | `report/report.md` section 3 |
+Long-horizon software engineering requires more than generating a correct implementation. Engineers must discover requirements, investigate unexpected behavior, manage dependencies, and continuously evaluate whether their understanding of a system is complete. These challenges become particularly important when modernizing legacy software with undocumented behavior.
 
-> **Public-release notice.** This repository publishes a research design and
-> retained examples; it is not an unrevealed benchmark. Trial logs and pilot
-> history are intentionally excluded. Public copies of test cases and reference
-> solutions must not be presented as hidden evaluation data. To use the tasks
-> with your own model, provide your own endpoint settings in `task.toml`.
+I initially hypothesized that coding agents would fail because they did not spend enough effort verifying their implementations. Early experiments contradicted this hypothesis: the agent independently constructed differential testing frameworks and successfully verified its work. The more interesting weakness was whether the agent could recognize what its own tests were missing.
 
-## Summary
+This project therefore targets **behavioral specification recovery and adaptive, coverage-aware verification**: the ability to infer undocumented requirements from observable behavior, identify gaps in testing, revise verification strategies, and assess whether the available evidence supports task completion.
 
-**Failure mode.** When the specification of a job exists only as the behaviour of a system the agent can run but not read, Sonnet builds its own differential tester, sees thousands of random inputs match, and declares the work finished. It then fails on inputs its generators never produced, even when the instruction told it to expect them.
+I use more than 100 agent steps as an operational indicator of a long-horizon task, rather than a sufficient measure of difficulty. The quality and dependencies of the engineering work matter more than the raw number of interactions.
 
-**Strongest result.** On `settlement-full-blackbox-port` (a 16-stage settlement job), Sonnet fails **3 of 3** trials after 274 to 306 steps. Each completed trial first claimed parity with the legacy system: "matched `legacy-run` on everything I could throw at it … about 1,500 randomly generated inputs … byte for byte".
+## 2. Experimental Design
 
-**Results by task.** Sonnet solves the 12-stage settlement job and the payroll job in 2 of 3 trials each, and the 16-stage settlement job in none of 3.
+### 2.1 Black-box modernization environment
 
-| Task | Job | pass@1 | Hidden tests passed, per trial | Steps | Agent time | Cost per trial |
-|---|---|---|---|---|---|---|
-| `settlement-full-blackbox-port` | NIGHTSETL, 16 stages | **0/3** | 54/66, 58/66, 64/66 | 274 to 306 | 99 to 134 min | $13.51 to $14.12 |
-| `settlement-blackbox-port` | NIGHTSETL, 12 stages | 2/3 | 55/56, 56/56, 56/56 | 201 to 215 | 96 to 147 min | $8.78 to $12.13 |
-| `payrun-blackbox-port` | PAYRUN, biweekly payroll | 2/3 | 41/45, 45/45, 45/45 | 120 to 195 | 51 to 90 min | $3.34 (two trials hit the limit and reported no cost) |
+Each task provides a documented input domain and an executable reference system through a callable interface, `legacy-run`. The agent can submit inputs and inspect the resulting outputs, but cannot directly read the legacy source code in the final task design. Its objective is to implement a modern replacement that preserves the reference system's observable behavior within the documented domain.
 
-Each task has 44 to 65 hidden cases plus one test that the port exists, so the fractions above count tests. The failing trials get 82% to 98% of them right. These tasks are close to solvable for this model, not out of reach.
+The environment separates two forms of verification:
 
-## Goals checklist
+- **Agent-driven verification:** The agent chooses its own inputs, runs the legacy and replacement systems, compares their outputs, and investigates discrepancies.
+- **Final evaluation:** An independent verifier checks the submitted implementation against a separate collection of behavioral test cases.
 
-| Goal | Where it is |
-|---|---|
-| At least 3 tasks in Harbor format | `samples/`: 3 tasks, each with `instruction.md`, `task.toml`, `environment/`, `tests/`, `solution/` |
-| At least 3 model trials per task | Three trials per retained task in the original study |
-| An oracle run that scores 1 | Oracle control: 1.0 on every task |
-| A nop run that scores 0 | No-op control: 0.0 on every task |
-| Trial count | 15 trials: 9 model, 3 oracle, 3 no-op |
-| Long-horizon, more than 100 steps | 120 to 306 steps on every model trial |
-| Tasks hard enough to show real failures | 5 of 9 model trials fail; the larger settlement task fails 3 of 3 |
-| `harbor check` on each task | Not run on the final versions; 2 of the 3 tasks were checked at earlier versions, see "Task design" |
-| A verifier that cannot be gamed | One hole found after the runs and disclosed, with a tested patch, see "Task design" |
+The distinction is important: matching outputs on self-generated tests demonstrates agreement on the tested inputs, not equivalence across the entire valid input domain. The final verifier measures agreement on its own test suite, not a formal proof of equivalence. For the reported results, strict task completion is a binary run-level outcome requiring both timely completion and satisfaction of every final verifier case. The verifier case pass rate is a separate implementation-level measure: the fraction of final verifier cases satisfied by an implementation.
 
-## One failure, concretely
+### 2.2 Evolution of the task design
 
-Trial `settlement-blackbox-port__AUzusZT` (task `settlement-blackbox-port`, hidden case `h53_reserve`).
+I explored four environment designs to distinguish long-horizon engineering challenges from straightforward code translation and language-specific knowledge gaps.
 
-The input reserve ledger ends without a final newline. The instruction says "Any file may be missing its final newline."
-
-```
-reserve.dat (input, last two lines; no newline after the last)
-M7729|EUR|99.22|20250201\n
-M1914|USD|276.81|20250203          <- end of file
-```
-
-The legacy job reads this file with a bash `while read` loop, which never returns a last line that lacks a newline. So the legacy output drops that whole row, and its first line is a different row of the ledger. Sonnet's port keeps the row:
-
-```
-reserve.dat (output, line 1)
-  legacy: M1914|USD|99.69|20250304
-  port:   M1914|USD|276.81|20250203
-```
-
-What the trajectory shows (`agent/trajectory.json`; step numbers are Harbor's `step_id`, as shown by `harbor view`):
-
-- **Step 64.** The port's input reader carries the comment "awk record splitting on newline; a missing final newline is fine." That is true for the files awk reads, and wrong for this one.
-- **Steps 44, 76 and 137.** Every reserve file Sonnet built, by hand or in its random generator (`files['reserve.dat']="\n".join(rl)+"\n"`), ends with a newline.
-- **Step 201.** "It also matched `legacy-run` on about 2,300 randomized runs and a set of hand-built probes."
-
-The model did test the clause, on `txn.dat`, which awk reads correctly (step 61, `# no trailing newline`). It concluded that "a missing final newline is fine" (step 64) and never tested it on `reserve.dat`, which a bash `read` loop reads. Trial `PQQ4j36` made the same move (step 208). It tested one file and assumed the result held for all of them.
-
-## The same pattern in every failure
-
-| Trial | Last claim before stopping (step) | What the hidden tests found |
+| Experimental design | Observation | Design implication |
 |---|---|---|
-| settlement `AUzusZT` | ~2,300 randomized runs matched (201) | reserve ledger without a final newline (above) |
-| settlement-full `7qt6gGm` | ~1,500 random inputs matched "byte for byte" (306) | 12 cases: alerts when a terminal name contains a space (its generators only made `T01` to `T05`: steps 95, 157, 178), the reserve ledger, terminal reconciliation, ledger fee totals, aging |
-| settlement-full `PQQ4j36` | ~1,100 randomized runs matched (277) | 8 cases: the same alert and reserve behaviours, ledger fee totals |
-| settlement-full `yCXU6MS` | stopped at step 274 with 2 cases still wrong (274) | 2 cases: reserve ledger, ledger fee totals |
-| payroll `xsEEhyE` | 100 random inputs matched; stopped at step 195 knowing of one other difference ("the rare `-0.00` versus `0.00`", noted at step 149) | 4 cases, none of them the `-0.00` one: register and check order. PAYRUN sorts names case-insensitively, so `smith, john` comes before `SMITH, LENA`; the port sorted case-sensitively and every later check number shifted. The instruction says names may contain lower case letters, but every surname its generator produced was upper case (step 48). Both passing trials sorted with `.upper()`. |
+| Readable and executable legacy system | Sonnet independently constructed differential tests and passed verification in both exploratory trials. | Agents can initiate effective self-verification without being explicitly instructed to do so. |
+| Increased system complexity | Expanding the settlement pipeline from six to eleven stages still resulted in two verifier-passing exploratory trials. | Additional stages alone did not produce the desired difficulty in these experiments. |
+| Readable source without executable reference | Failures occurred relatively early and were primarily associated with specific `awk` semantics. | Removing runtime access risked measuring language knowledge instead of sustained engineering ability. |
+| Executable black-box reference | Agents needed to infer behaviors through experimentation; two observed runs reached 211 and 241 steps. | Black-box access created a more suitable setting for studying specification recovery and adaptive verification. |
 
-In SWE-Marathon's five failure buckets, the failures are **poor self-verification**: verification ran, over too narrow a distribution. The payroll trial also stopped while knowing of a difference it had not fixed.
+Earlier readable-and-executable experiments ranged from 22 to 74 agent steps. The black-box experiments required substantially more interaction in the observed runs. More importantly, they required agents to develop behavioral hypotheses, investigate discrepancies, and revise implementations instead of directly translating source code.
 
-## Task design
+These were exploratory design iterations, separate from the nine final trials, not a controlled ablation study. The observed differences motivated the final environment design but do not establish the isolated causal effect of each modification.
 
-- **Legacy service.** The old job runs in a separate container (`environment/legacy-service`, added through `environment/docker-compose.yaml`). The agent's container has only a `legacy-run` client.
-- **Instruction.** A short brief, a runbook that describes the job without its quirks, the site configuration, every output layout, and a complete description of the valid inputs. Every hidden test input is inside that description. The settlement tasks also include the source of four simple stages.
-- **Feedback.** Six to eleven visible examples, plus unlimited `legacy-run` calls on the agent's own inputs.
-- **Verifier.** 44 to 65 hidden cases per task, compared byte for byte (exit code and every output file). Reward is 1 only if all pass.
-- **Anti-cheat.** At scoring only the port's `.py` files are kept, `legacy-run` and the examples are removed, and the port runs under an audit hook that blocks subprocesses, native libraries, SQLite and all network access. Tested on all three final tasks, with the public summary in `archive/checks/anticheat-results.txt`:
-  - Forwarding each run to the legacy host over HTTP scores 0.
-  - Four shortcuts that wrap the *correct* solution score 0, because the trick itself is blocked: running a shell command (`os.system`), importing `_sqlite3`, removing a blocked module and importing it again, and loading a native library with `ctypes`.
-  - **One hole, found by review after the final runs:** a port that copies the hidden expected outputs from `/tests/cases` scores 1. The port runs on the same machine as the verifier's files, and the audit hook did not block reading them. No model trial did this. This public copy documents the issue and does not publish the shortcut implementation or patched verifier variant.
-- **`harbor check`.** Run on `settlement-blackbox-port` and `payrun-blackbox-port` (and on STOCKRUN), before their last changes: the settlement agent time limit and the payroll scale behaviours. Both passed 10 of 11 criteria, including anti-cheating and "behaviour in task description". The one failure is deliberate: pytest is installed in the image at build time, not in `test.sh`, so scoring needs no network. `settlement-full-blackbox-port` was not checked: it was built in the final round and was not checked before the final runs. Reports are in `archive/checks/`.
+### 2.3 Final task suite
 
-## Why this is useful RL data
+| Task | Domain | Representative verification challenges |
+|---|---|---|
+| Payroll | Payroll processing | Case-insensitive name ordering, numeric formatting, and business-rule interactions |
+| Settlement | Multi-stage financial settlement | File-specific parsing semantics and cross-component behavioral consistency |
+| Settlement-full | Expanded settlement processing | Identifier handling, input diversity, and interactions across processing stages |
 
-- **What a better policy does.** It turns every clause of the input description into a test case (missing final newline, spaces in any field, large multi-merchant runs), tests boundaries instead of only random draws, and checks its coverage against the spec before declaring done. Today's model does the hard part, building a differential tester, and skips this last step.
-- **What signal the task gives.** The final reward is all-or-nothing, so declaring done too early is penalised. Each trial also records per-case results in `verifier/ctrf.json` (for example 54 of 66), which can serve as a denser reward or curriculum signal.
-- **How it scales.** Each task is a hidden reference job plus an input generator with feature flags and a case builder. The payroll reference keeps its behaviours behind named switches (`BEHAVIOUR` block in `payrun.py`). New cases and difficulty settings are cheap; the expensive part is a new reference job. The results point at what to build next: more interacting stages and larger, messier inputs. On the 16-stage version, the reserve-ledger behaviour both settlement tasks share was missed in 3 of 3 trials, against 1 of 3 on the 12-stage version.
+The tasks use deterministic reference behavior as the basis for evaluation. A known-correct oracle implementation passed validation, while a no-operation implementation failed. These checks establish basic verifier functionality, but do not establish comprehensive coverage or resistance to every shortcut.
 
-## Reproduce the published scenarios
+## 3. Experimental Results
 
-The raw Harbor trial logs are not published. The `report/report.md` and the
-retained task instructions provide the study's reported observations. Relevant
-input fixtures remain in `samples/*/tests/cases/`:
+### 3.1 Experimental overview
 
-- `samples/settlement-blackbox-port/tests/cases/h53_reserve/input/reserve.dat`
-- `samples/payrun-blackbox-port/tests/cases/`
-- `samples/settlement-full-blackbox-port/tests/cases/`
+I evaluated three retained task environments with three final trials each. Applying the strict end-to-end completion criterion retrospectively, two of nine trials met both requirements and seven did not.
 
-## Objections we expect
+| Task-level outcome | Trials | Proportion |
+|---|---:|---:|
+| Successful completion | 2 | 22.2% |
+| Unsuccessful completion | 7 | 77.8% |
+| **Total** | **9** | **100%** |
 
-- **"Are the results cherry-picked?"** No. They are the numbers as measured. Tasks were frozen before the final round and no reported final trial was dropped. Raw logs are omitted from this public release. We did not re-select tasks to move the numbers.
-- **"Two of the tasks are the same job."** Deliberately. `settlement-full` is the same system with four more interacting stages (dispute book, VAT, risk alerts, month-end fees) and the inputs they read. Its pass rate falls from 2 of 3 to 0 of 3, and the reserve-ledger behaviour the two share was missed 3 of 3 times on the larger version against 1 of 3 on the smaller. The extra stages also bring new behaviours, and three trials per task cannot separate the two effects statistically, so we offer this as direction, not proof.
-- **"Are the quirks contrived?"** The settlement quirks come from how bash and awk actually behave (a `read` loop that drops an unterminated last line, awk's whitespace field splitting). Every input form that triggers them is described in the instruction, and every behaviour can be found by running `legacy-run`.
-- **"Can the verifier be gamed?"** Yes, in one way: copying the hidden expected outputs, described under "Task design". No trial used it, and a tested patch is in the archive. Every other shortcut we tried is blocked.
-- **"Is it just too hard, or unfair?"** The oracle scores 1 on every task and nop scores 0. Every input that triggers a missed behaviour is inside the documented input range (a missing final newline, any text in any field, lower-case names). Sonnet passes the smaller version of the same job 2 of 3, and failing trials pass 82% to 98% of hidden tests.
+The seven unsuccessful completions comprise four runs with verifier failures, two runs that reached the agent time limit despite satisfying every verifier case, and one externally interrupted run. The interrupted run is counted as a non-completion, not an observed model reasoning failure.
 
-## How we got here
+The **22.2% strict task completion rate** measures run-level outcomes. In contrast, the implementations with verifier failures satisfied approximately 82–98% of individual verifier cases. These partial results show substantial agreement with the reference on the evaluated cases, even when implementations did not satisfy the full evaluation suite. They provide a useful setting for studying residual behavioral discrepancies after substantial implementation and verification effort.
 
-| Design | Trials | Passed | Steps | What it showed |
-|---|---|---|---|---|
-| Legacy source readable and runnable | 4 | 4 | 22 to 74 | Sonnet fuzzes against the legacy code and matches every quirk. Readable source is not headroom. |
-| Source readable, runtime removed | 2 | 0 | 11, 14 | Fails, but only on one awk detail, in 14 steps: not long-horizon |
-| Black box, callable but not readable | 5 | 1 | 195 to 241 | Long-horizon, with real failures. Three trials hit a 90-minute limit (one of them still passed), so we raised it. |
-| Payroll and stock, first versions | 6 | 6 | 64 to 153 | Too easy. Both hardened with behaviours that only appear at scale or in combination; stock passed 3 of 3 and was removed from the retained task set. |
+### 3.2 Failure modes
 
-Rows one and three are the comparison an ablation would make: readable source, Sonnet passes; the same job as a black box, it fails. Raw pilot runs are not included in this public release.
+#### Incomplete behavioral coverage
 
-## Run conditions
+In one settlement experiment, the agent investigated how the legacy system handles a missing final newline in `txn.dat`. After observing matching outputs, it treated missing-newline handling as resolved. However, another input file, `reserve.dat`, followed different processing semantics.
 
-- **Command.** `harbor run -p <task> -a claude-code -m claude-sonnet-5-5 -k 3`, plus `-n 3`, `-o jobs`, `--job-name`, `-y -q`, and `--agent-setup-timeout-multiplier 5`. The last flag only extends Harbor's 360-second limit for installing Claude Code in the container to 30 minutes; it does not change the agent's time limit. We added it after six trials failed during installation on a slow connection.
-- **Agent time limits.** 9,000 seconds (2.5 hours) for both settlement tasks, 5,400 seconds (90 minutes) for payroll. Two payroll trials reached 90 minutes with a port that already passed, so the limit caused no failure.
-- **Reruns.** Infrastructure failures were rerun under a rule fixed before results were seen. Tasks were kept or dropped whole, never by removing individual trials.
+The agent subsequently reported approximately 2,300 matching randomized tests, but its generator consistently appended a final newline to `reserve.dat`. Consequently, those tests could not reveal the omitted behavior. The implementation satisfied 55 of 56 final verifier cases (98.2%) and therefore failed final verification.
 
-## What we did not do
+This illustrates a component-level coverage problem: evidence from one file or parser does not establish that the same behavior applies elsewhere in the system.
 
-- **Separate ablation and adversarial trials** were prepared but not run in this round. The pilot history provides the ablation comparison. For the anti-cheat side, shortcut ports were tested directly, as described under "Task design".
-- **More trials.** Three per task is the minimum; with three trials, one trial moves a task's pass@1 by 33 points.
-- **Limits.** One scaffold at default settings, one machine (local Docker). The legacy systems were written for this pack: the settlement quirks are real bash and awk behaviour, but these are not production systems.
+#### Biased input generation
 
-## Layout
+Randomized testing is limited by the support of the input generator. Generating more samples cannot discover a discrepancy that requires a value the generator never produces.
 
-```
-samples/   three retained task examples
-tooling/   generators, case builders, audit and anti-cheat scripts
-archive/   harbor check reports and anti-cheat results
-report/    the written report (capability, headroom, scaling)
-(not included: trial logs, pilot history, private model configuration)
-```
+In settlement-full, an agent restricted generated terminal identifiers to patterns such as `T01`–`T05`. The documented domain also permitted identifiers containing spaces, but these were absent from its randomized inputs. Despite reporting approximately 1,500 matching tests, the implementation satisfied 54 of 66 final verifier cases (81.8%), which was insufficient to pass final verification.
 
-## Reflection
+A similar problem appeared in payroll. An agent generated employee surnames exclusively in uppercase, preventing its generator from exposing differences in case-insensitive sorting. The final implementation satisfied 41 of 45 verifier cases (91.1%) and did not pass final verification.
 
-This project showed me what day-to-day work on RL environments looks like. Much of it was new to me, and I worked in short loops: test, find what broke, fix, and test again. The results were not as strong as I hoped. I chose to report them as measured rather than adjust anything to make them look better, and they show me clearly what to improve next time.
+In both examples, the agent's testing infrastructure was functional. The weakness was the set of assumptions embedded in the generated inputs.
 
-The hardest part was figuring out where Sonnet would actually fail. At first, I thought it would skip checking its own work, but that turned out to be wrong. When given readable legacy code, it was able to write its own differential tester and pass every trial. I had to go through four rounds of redesign and eventually put the legacy system behind a black box before I found a failure that was genuinely caused by the model, not some small detail or timeout. With only 48 hours, I had to make sure every pivot was backed by evidence rather than just guessing.
+#### Completion judgment
 
-Another challenge was making the tasks difficult without making them unfair. I didn't want Sonnet to fail simply because information was hidden from it, so I made sure every hidden test was within the documented inputs and could be discovered using legacy-run.
+In a payroll experiment, an agent investigated a formatting discrepancy between `-0.00` and `0.00` but ended without resolving it. This discrepancy was not the cause of the final verifier failure, so it should not be treated as an explanation of that outcome. It nevertheless illustrates the challenge of deciding which unresolved differences require further investigation before completion.
 
-I also relied a lot on a coding agent, but I learned that its work needed the same level of scrutiny as Sonnet's. Reviewing the files independently helped me catch actual mistakes, including off-by-one step numbers and a missing folder referenced in the write-up. It reinforced the main takeaway for me: just because everything appears to match doesn't mean it actually does unless you verify what was tested.
+### 3.3 Comparative case study: same task, different verification strategies
 
-If I were to do this again, I would track the cost per trial from the beginning.
+Two runs on the same settlement task initially shared the same testing blind spot: their randomized generators always appended a final newline to `reserve.dat`. Their subsequent verification strategies differed.
+
+| Dimension | Verifier-failing run | Verifier-passing run |
+|---|---|---|
+| Initial generator limitation | Always appended a final newline | Always appended a final newline |
+| Response to uncertainty | Tested missing-newline behavior on one file | Expanded the generator to cover additional formatting variations |
+| Diagnostic evidence | Reported approximately 2,300 matching randomized tests | Found four mismatches in a batch of 200 expanded randomized tests |
+| Investigation scope | Did not independently establish the behavior for every input file | Investigated the behavior across all seven input files |
+| Final verifier result | 55/56 (98.2%) | 56/56 (100%) |
+| Final verifier outcome | Fail | Pass |
+
+The verifier-passing run expanded its input generator to include blank lines, comments, and whitespace-only lines. This exposed previously unobserved discrepancies. The agent then investigated their underlying causes across all seven files and corrected the implementation.
+
+The verifier-failing run performed substantial verification but did not expose the relevant input condition. The verifier-passing run changed the distribution of its tests and broadened the scope of its investigation after observing mismatches.
+
+This paired comparison is consistent with the hypothesis that adaptive verification is important for solving the task. It is not sufficient to establish that verification strategy alone caused the difference in outcomes.
+
+The randomized-test counts are agent-reported observations from the experimental execution records.
+
+## 4. Discussion and Implications for Agent Training
+
+The experiments suggest a distinction between **test execution capability** and **verification strategy capability**. The former concerns constructing and running tests. The latter concerns choosing informative inputs, detecting unsupported assumptions, adapting the test distribution, and judging whether the remaining uncertainty is acceptable.
+
+For an input domain D and an agent-generated test set S, agreement between the legacy and replacement systems on S does not establish agreement on all of D. Increasing the number of tests sampled from an unchanged generator cannot resolve this limitation when the relevant behavior lies outside its support.
+
+The observed failures motivate several proposed training and evaluation objectives:
+
+- **Domain-aware test generation:** Derive input partitions and boundary conditions from the documented domain before generating randomized tests.
+- **Assumption tracking:** Distinguish confirmed behaviors from hypotheses that have not been tested.
+- **Component-level verification:** Verify parser and processing behavior independently rather than assuming consistency across similar components.
+- **Adaptive exploration:** Modify test distributions in response to discrepancies, untested assumptions, and newly discovered behaviors.
+- **Evidence-based completion:** Track unresolved discrepancies and assess remaining behavioral uncertainty instead of relying only on successful test counts.
+
+These are proposed improvement targets, not interventions evaluated in this study. A useful next experiment would compare an unmodified agent against agents using explicit behavioral coverage tracking or assumption-driven testing under matched resource budgets. Such a comparison could test whether these strategies improve final correctness rather than simply increasing the number of agent steps.
+
+## 5. Proposed Scaling Framework: 1,000 Tasks
+
+### 5.1 Reusable reference systems
+
+Instead of manually authoring 1,000 independent environments, I propose organizing tasks around reusable reference-system families. Each family would define its input schema, executable legacy behavior, configurable business rules, deterministic case generation, and evaluation interface.
+
+An illustrative production target is 20 reference-system families with 50 accepted variants per family. This is a planning assumption, not a measured generation capacity. The number of candidates required depends on the acceptance rate observed during a pilot.
+
+Potential source material includes ACH file specifications, IRS Publication 15-T, EDI implementation guides, open-source legacy systems, and recurring failure patterns observed in coding-agent experiments. Public specifications would inform realistic business rules, while legacy implementations would inform processing patterns and compatibility constraints. External material would be reviewed for access and licensing before use.
+
+### 5.2 Variant generation
+
+Each reference family could support three forms of variation:
+
+| Variation dimension | Example | Intended capability |
+|---|---|---|
+| Structural | Introduce dependencies between processing stages | Cross-component reasoning |
+| Behavioral | Vary sorting, rounding, pagination, or file-specific parsing rules | Behavioral specification recovery |
+| Coverage | Combine valid edge cases across inputs and processing stages | Adaptive verification and assumption testing |
+
+A seeded task builder would instantiate selected rules, generate reference inputs and expected outputs, construct the agent-facing environment, and record task metadata. Variants should represent distinct engineering challenges rather than cosmetic changes. Cross-variant solution transfer and behavioral similarity checks could help identify redundant tasks.
+
+### 5.3 Quality assurance and calibration
+
+| Validation stage | Proposed acceptance criterion |
+|---|---|
+| Reference correctness | Reproducible expected outputs and successful oracle validation |
+| Negative controls | No-operation baseline fails; known shortcut implementations cannot receive undeserved credit |
+| Domain fairness | Evaluation inputs remain within the documented input domain |
+| Behavioral coverage | Test cases exercise intended rules, boundaries, and interactions |
+| Horizon and difficulty | Representative calibration runs exhibit substantive multi-step engineering work and meaningful behavioral discovery and verification challenges |
+| Diversity | Variants introduce meaningful behavioral or engineering differences |
+| Independent review | Verifier integrity, ambiguous requirements, and failure attribution are reviewed before acceptance |
+
+The proposed pipeline separates exploratory development, difficulty calibration, and final evaluation. Accepted task versions and evaluation criteria would be frozen before a separate final experiment. This would reduce post-hoc selection bias and make results easier to interpret.
+
+### 5.4 Cost and production planning
+
+Recorded trial costs ranged from approximately $3 to $14. Three calibration trials therefore imply approximately $9–$42 per candidate. Calibrating exactly 1,000 candidates would cost $9,000–$42,000 in model API usage alone. In practice, generating 1,000 accepted tasks would require additional candidates whenever variants fail quality checks.
+
+For example, at an illustrative 50% acceptance rate, 2,000 candidates would be needed, implying $18,000–$84,000 in calibration API costs under the observed per-trial range. These estimates exclude infrastructure, human review, additional final evaluation, and changes in model pricing or task complexity.
+
+A smaller pilot would be necessary to measure actual acceptance rates, engineering effort, review costs, and calibration reliability before committing to full-scale production.
+
+## 6. Limitations and Future Work
+
+This exploratory study is limited to nine trials on three tasks retained after observing results. The strict completion criterion was applied retrospectively and includes one externally interrupted run as a non-completion. An audit identified a verifier vulnerability that no recorded run was observed exploiting. Raw execution records are not published, so the reported observations cannot be independently audited from this report alone.
+
+Future work will focus on independent evaluation of a frozen task suite, stronger verifier validation, broader software domains, and controlled comparisons of coverage-aware verification strategies under matched resource budgets.
+
+## 7. Conclusion
+
+This project demonstrates a practical experimental design for examining coding agents beyond source-code translation. Black-box legacy modernization requires agents to recover behavioral specifications, develop implementations, and verify their understanding through interaction with an executable reference.
+
+Only two of nine final trials achieved strict end-to-end task completion (22.2%), and seven did not. Among implementations that failed final verification, the verifier case pass rates were approximately 82–98%. These are distinct measures of task completion and partial implementation correctness. The central finding is that a large number of matching differential tests can coexist with a consequential gap in behavioral coverage. Incomplete input generation and unsupported cross-component assumptions remained important sources of verifier failures even when agents implemented most of the tested behavior.
+
+The results motivate a broader direction for agent evaluation: assess not only whether agents can write code and execute tests, but whether they can actively identify what their verification has not established. Improving that capability is a promising direction for future research in reliable software modernization and long-horizon software engineering.
