@@ -1,5 +1,0 @@
-STATEMENT M2853 Exactly Twenty Chars!
-DATE 01/31/2025
-
-23:59:59 SALE   T37405             9.00 CAD         9.00       0.21         8.79
-TOTAL 1 ITEMS                                        9.00       0.21         8.79

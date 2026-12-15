@@ -1,7 +1,0 @@
-STATEMENT M8454 Northside Hardware 71
-DATE 08/07/2024
-
-09:14:11 SALE   T43933             3.10 EUR         2.65       0.10         2.55
-09:09:48 ALE    T03780            10.21 EUR         8.71       0.00        11.26
-11:30:57 SALE   T84381            43.07 USD        34.65       0.57        45.34
-TOTAL 3 ITEMS                                       46.01       0.67        45.34

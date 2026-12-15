@@ -1,5 +1,0 @@
-STATEMENT M6815 Crème Brûlée Patisserie
-DATE 03/31/2025
-
-21:59:59 SALE   T50059             2.20 CAD         2.20       0.10         2.10
-TOTAL 1 ITEMS                                        2.20       0.10         2.10

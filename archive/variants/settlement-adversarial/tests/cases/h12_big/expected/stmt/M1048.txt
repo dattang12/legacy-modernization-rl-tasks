@@ -1,5 +1,0 @@
-STATEMENT M1048 Blue Harbor Coffee 43
-DATE 06/01/2024
-
-20:48:14 SALE   T00316           321.25 KRW       321.00       8.12       312.88
-TOTAL 1 ITEMS                                      321.00       8.12       312.88

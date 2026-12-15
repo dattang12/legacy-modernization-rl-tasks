@@ -1,5 +1,0 @@
-STATEMENT M1114 Harbor Lights Marina 14
-DATE 04/29/2025
-
-09:32:10 SALE   T17490             2.48 JPY         2.00       0.25         1.75
-TOTAL 1 ITEMS                                        2.00       0.25         1.75

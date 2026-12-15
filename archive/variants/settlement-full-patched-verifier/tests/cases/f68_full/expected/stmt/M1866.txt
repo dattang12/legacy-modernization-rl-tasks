@@ -1,5 +1,0 @@
-STATEMENT M1866 Northside Hardware 81
-DATE 04/29/2025
-
-14:55:28 SALE   T61661           278.51 EUR       278.51       2.00       276.51
-TOTAL 1 ITEMS                                      278.51       2.00       276.51

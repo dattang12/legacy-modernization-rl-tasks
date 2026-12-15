@@ -1,5 +1,0 @@
-STATEMENT M6582 Lakeview Books 30
-DATE 04/29/2025
-
-22:30:00 REFUND T61306           -34.34 USD       -26.33       0.10       -26.43
-TOTAL 1 ITEMS                                      -26.33       0.10       -26.43

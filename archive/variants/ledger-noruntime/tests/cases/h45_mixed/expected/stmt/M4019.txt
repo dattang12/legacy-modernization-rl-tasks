@@ -1,6 +1,0 @@
-STATEMENT M4019 Blue Harbor Coffee 77
-DATE 12/05/2024
-
-20:53:06 SALE   T63365             1.00 GBP         1.27       0.10         1.17
-22:00:01 SALE   T04572            38.59 USD        38.59       0.73        39.03
-TOTAL 2 ITEMS                                       39.86       0.83        39.03

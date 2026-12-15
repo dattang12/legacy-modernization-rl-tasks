@@ -1,6 +1,0 @@
-STATEMENT M3590 Blue Harbor Coffee 75
-DATE 06/01/2024
-
-09:49:27 SALE   T39476            28.62 USD        28.62       0.55        28.07
-21:36:13 SALE   T91525            72.01 EUR        78.49       1.42       105.14
-TOTAL 2 ITEMS                                      107.11       1.97       105.14

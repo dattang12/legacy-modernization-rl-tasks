@@ -1,5 +1,0 @@
-STATEMENT M5210 Sakura Imports 57
-DATE 09/10/2024
-
-17:36:26 SALE   T33145           326.59 USD       326.59       5.77       320.82
-TOTAL 1 ITEMS                                      326.59       5.77       320.82

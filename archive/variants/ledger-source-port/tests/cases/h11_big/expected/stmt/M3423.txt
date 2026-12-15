@@ -1,6 +1,0 @@
-STATEMENT M3423 Harbor Lights Marina 74
-DATE 08/31/2025
-
-14:53:50 REFUND T88176           -67.74 USD       -62.44       0.00       -62.44
-11:27:35 ADJ    T38484           -24.33 EUR       -24.33       0.00       -86.77
-TOTAL 2 ITEMS                                      -86.77       0.00       -86.77

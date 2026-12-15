@@ -1,5 +1,0 @@
-STATEMENT M7066 Lakeview Books 43
-DATE 06/24/2024
-
-09:36:16 SALE   T07749           313.85 GBP       398.90      10.07       388.83
-TOTAL 1 ITEMS                                      398.90      10.07       388.83

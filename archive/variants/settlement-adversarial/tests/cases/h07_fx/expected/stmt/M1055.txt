@@ -1,5 +1,0 @@
-STATEMENT M1055 Red Oak Tavern 17
-DATE 10/20/2025
-
-13:57:06 SALE   T06855            53.19 GBP        69.21       1.26        67.95
-TOTAL 1 ITEMS                                       69.21       1.26        67.95

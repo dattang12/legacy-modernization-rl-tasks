@@ -1,6 +1,0 @@
-STATEMENT M7849 Harbor Lights Marina 35
-DATE 12/03/2024
-
-06:52:34 REFUND T96640           -32.10 USD       -32.10       0.00       -32.10
-11:07:00 REFUND T77585           -23.21 USD       -23.21       0.00       -55.31
-TOTAL 2 ITEMS                                      -55.31       0.00       -55.31

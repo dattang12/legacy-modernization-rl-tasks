@@ -1,5 +1,0 @@
-STATEMENT M5436 Lakeview Books 17
-DATE 02/26/2024
-
-11:00:05 SALE   T56045             1.15 EUR         1.15       0.10         1.05
-TOTAL 1 ITEMS                                        1.15       0.10         1.05

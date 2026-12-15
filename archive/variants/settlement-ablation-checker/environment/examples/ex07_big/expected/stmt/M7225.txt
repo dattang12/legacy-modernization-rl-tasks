@@ -1,5 +1,0 @@
-STATEMENT M7225 Pine Street Deli 2
-DATE 09/10/2024
-
-09:05:48 SALE   T99120            12.53 USD        12.53       0.27        12.26
-TOTAL 1 ITEMS                                       12.53       0.27        12.26

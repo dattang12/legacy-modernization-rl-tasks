@@ -1,5 +1,0 @@
-STATEMENT M2564 Lakeview Books 47
-DATE 09/02/2025
-
-10:42:18 REFUND T40157          -756.40 GBP      -961.38       0.00      -961.38
-TOTAL 1 ITEMS                                     -961.38       0.00      -961.38

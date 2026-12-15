@@ -1,6 +1,0 @@
-STATEMENT M1362 Harbor Lights Marina 56
-DATE 04/29/2025
-
-19:40:59 SALE   T87417             4.64 EUR         3.96       0.25         3.71
-21:34:32 SALE   T95538           843.88 USD       646.95      16.92       633.74
-TOTAL 2 ITEMS                                      650.91      17.17       633.74

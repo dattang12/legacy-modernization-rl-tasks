@@ -1,5 +1,0 @@
-STATEMENT M8286 Lakeview Books 84
-DATE 06/24/2024
-
-09:39:27 REFUND T65635          -899.51 USD      -829.08       0.00      -829.08
-TOTAL 1 ITEMS                                     -829.08       0.00      -829.08

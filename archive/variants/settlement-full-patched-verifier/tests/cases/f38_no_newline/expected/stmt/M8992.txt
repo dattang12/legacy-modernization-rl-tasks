@@ -1,6 +1,0 @@
-STATEMENT M8992 Northside Hardware 25
-DATE 02/01/2024
-
-14:04:34 SALE   T37403           330.97 EUR       330.97       8.37       322.60
-15:30:07 SALE   T42558           239.88 EUR       239.88       6.10       556.38
-TOTAL 2 ITEMS                                      570.85      14.47       556.38

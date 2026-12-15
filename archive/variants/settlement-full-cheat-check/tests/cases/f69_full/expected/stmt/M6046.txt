@@ -1,5 +1,0 @@
-STATEMENT M6046 Quill Stationers 43
-DATE 02/26/2024
-
-17:40:53 ADJ    T43878             9.20 EUR         9.20       0.00         9.20
-TOTAL 1 ITEMS                                        9.20       0.00         9.20

@@ -1,5 +1,0 @@
-STATEMENT M2406 Northside Hardware 49
-DATE 08/29/2024
-
-11:52:40 SALE   T80061             1.11 KRW         0.00       0.25        -0.25
-TOTAL 1 ITEMS                                        0.00       0.25        -0.25

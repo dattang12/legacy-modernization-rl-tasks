@@ -1,23 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251227  PAY DATE 20260102  PAGE 1
-DEPT FIN
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E1587    ROSSI, BEN                  0.00    0.00    1836.87    191.55    113.89     26.63     87.25     91.84    1325.71 123456
-         TOTAL FIN                                   1836.87    191.55    113.89     26.63     87.25     91.84    1325.71
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251227  PAY DATE 20260102  PAGE 2
-DEPT HR
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E7174    MULLER, ELENA               0.00    0.00    2500.03    232.06    155.00     36.25    102.00    460.00    1514.72 123457
-E3750    OKAFOR, FARID              80.00   16.00    3581.76    597.77    222.07     51.94    143.27     75.00    2491.71 123458
-E9979    TANAKA, ANA                 0.00    0.00    9615.38   1507.44    596.15    139.42    468.12   1248.27    5655.98 123459
-E8431    Ødegård, Åse                0.00    0.00    1865.40    146.41    115.65     27.05     57.27      0.00    1519.02 123460
-         TOTAL HR                                   17562.57   2483.68   1088.87    254.66    770.66   1783.27   11181.43
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251227  PAY DATE 20260102  PAGE 3
-DEPT SALES
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E8837    De La Cruz, Ana            79.50    5.75    1444.37    147.07     89.55     20.94     65.00    166.11     955.70 123461
-E8841    De La Cruz, Ana             0.00    0.00    1958.67    127.53    121.44     28.40     82.41    293.80    1305.09 123462
-E5414    NGUYEN, LENA                0.00    0.00    1865.40    126.78    115.65     27.05     84.35    357.02    1154.55 123463
-E8692    smith, john                 0.00    0.00    2991.45    334.97    185.47     43.38    156.41    392.50    1878.72 123464
-         TOTAL SALES                                 8259.89    736.35    512.11    119.77    388.17   1209.43    5294.06
-         GRAND TOTAL                                27659.33   3411.58   1714.87    401.06   1246.08   3084.54   17801.20
-EMPLOYEES 9  CHECKS 9

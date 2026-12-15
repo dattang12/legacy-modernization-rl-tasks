@@ -1,26 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251108  PAY DATE 20251114  PAGE 1
-DEPT FIN
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E5724    SILVA, HIRO                 0.00    0.00    3653.84    400.78    226.54     52.98    146.15      0.00    2827.39 109999
-E1926    SMITH, KEMAL               79.75    6.25    1913.51    230.81    118.64     27.75    105.24      0.00    1431.07 110001
-         TOTAL FIN                                   5567.35    631.59    345.18     80.73    251.39      0.00    4258.46
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251108  PAY DATE 20251114  PAGE 2
-DEPT HR
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E3331    BROWN, HIRO                75.25    0.00    4630.89    778.70    287.12     67.15    142.17      0.00    3355.75 110002
-E5049    ROSSI, FARID                0.00    0.00    5512.82    795.93    341.79     79.94    302.65      0.00    3992.51 110003
-         TOTAL HR                                   10143.71   1574.63    628.91    147.09    444.82      0.00    7348.26
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251108  PAY DATE 20251114  PAGE 3
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E2582    GARCIA, ANA                78.00    0.25    4875.71    718.43    302.29     70.70    195.03      0.00    3589.26 110004
-E9013    GARCIA, JONAS              79.25    7.75    4432.89    716.93    274.84     64.28    177.32      0.00    3199.52 110005
-E4520    KOWALSKI, IVY              70.00    0.00    5050.50    865.25    313.13     73.23    277.78      0.00    3521.11 110006
-         TOTAL OPS                                  14359.10   2300.61    890.26    208.21    650.13      0.00   10309.89
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20251108  PAY DATE 20251114  PAGE 4
-DEPT SALES
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E4191    BROWN, CHLOE               65.25    0.00    2092.61    218.58    129.74     30.34    115.09      0.00    1598.86 110007
-         TOTAL SALES                                 2092.61    218.58    129.74     30.34    115.09      0.00    1598.86
-         GRAND TOTAL                                32162.77   4725.41   1994.09    466.37   1461.43      0.00   23515.47
-EMPLOYEES 8  CHECKS 8

@@ -1,6 +1,0 @@
-STATEMENT M9745 Quill Stationers 82
-DATE 05/25/2025
-
-13:26:27 SALE   T05088           716.78 USD       716.78      25.19       691.59
-20:17:01 SALE   T62172             2.01 USD         2.01       0.25       693.35
-TOTAL 2 ITEMS                                      718.79      25.44       693.35

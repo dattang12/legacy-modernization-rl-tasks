@@ -1,5 +1,0 @@
-STATEMENT M4051 Northside Hardware 71
-DATE 12/05/2024
-
-10:10:01 REFUND T83707          -663.12 USD      -663.12     -11.60      -651.52
-TOTAL 1 ITEMS                                     -663.12     -11.60      -651.52

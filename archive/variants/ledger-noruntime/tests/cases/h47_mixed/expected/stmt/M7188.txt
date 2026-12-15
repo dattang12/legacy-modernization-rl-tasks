@@ -1,6 +1,0 @@
-STATEMENT M7188 Sakura Imports 49
-DATE 08/07/2024
-
-06:40:38 REFUND T96007           -12.50 GBP       -20.60       0.00       -20.60
-11:41:37 SALE   T85636           298.05 CAD       298.05       8.74       268.71
-TOTAL 2 ITEMS                                      277.45       8.74       268.71

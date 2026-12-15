@@ -1,6 +1,0 @@
-STATEMENT M3586 Quill Stationers 34
-DATE 04/29/2025
-
-08:51:38 SALE   T60604            76.96 EUR        76.96       2.79        74.17
-15:32:25 SALE   T60136            50.32 EUR        50.32       1.41       123.08
-TOTAL 2 ITEMS                                      127.28       4.20       123.08

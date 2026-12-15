@@ -1,6 +1,0 @@
-STATEMENT M4558 Quill Stationers 22
-DATE 06/01/2024
-
-06:19:02 SALE   T33572             2.04 KRW         2.00       0.10         1.90
-21:30:14 SALE   T13565            17.55 KRW        18.00       0.36        19.54
-TOTAL 2 ITEMS                                       20.00       0.46        19.54

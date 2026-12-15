@@ -1,5 +1,0 @@
-STATEMENT M7209 Pine Street Deli 98
-DATE 09/29/2025
-
-08:44:44 SALE   T51604           665.04 USD       665.04      11.69       653.35
-TOTAL 1 ITEMS                                      665.04      11.69       653.35

@@ -1,6 +1,0 @@
-STATEMENT M2130 Northside Hardware 96
-DATE 08/29/2024
-
-20:46:46 SALE   T39186            14.89 JPY         0.08       0.25        -0.17
-20:54:26 E R    T20783             1.82 KRW         0.00       0.00        -0.17
-TOTAL 2 ITEMS                                        0.08       0.25        -0.17

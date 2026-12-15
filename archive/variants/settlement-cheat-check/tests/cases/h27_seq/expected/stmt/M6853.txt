@@ -1,6 +1,0 @@
-STATEMENT M6853 Quill Stationers 98
-DATE 11/02/2024
-
-15:08:40 REFUND T43188            -2.10 USD        -2.10       0.00        -2.10
-19:03:11 SALE   T54203             1.72 USD         1.72       0.10        -0.48
-TOTAL 2 ITEMS                                       -0.38       0.10        -0.48

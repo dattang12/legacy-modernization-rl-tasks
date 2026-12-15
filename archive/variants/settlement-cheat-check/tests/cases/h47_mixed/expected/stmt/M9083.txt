@@ -1,5 +1,0 @@
-STATEMENT M9083 Blue Harbor Coffee 81
-DATE 08/29/2024
-
-06:24:29 SALE   T03603            19.45 KRW        19.00       0.38        18.62
-TOTAL 1 ITEMS                                       19.00       0.38        18.62

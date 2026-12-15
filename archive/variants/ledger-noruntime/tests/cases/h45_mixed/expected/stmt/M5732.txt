@@ -1,5 +1,0 @@
-STATEMENT M5732 Blue Harbor Coffee 45
-DATE 12/05/2024
-
-21:59:58 SALE   T68567         77997.61 USD     77997.61    2145.03     75852.58
-TOTAL 1 ITEMS                                    77997.61    2145.03     75852.58

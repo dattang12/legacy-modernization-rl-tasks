@@ -1,6 +1,0 @@
-STATEMENT M7743 Pine Street Deli 83
-DATE 12/03/2024
-
-12:44:22 SALE   T19969           740.96 USD       740.96      13.02       727.94
-20:35:29 SALE   T83891             1.67 USD         1.67       0.10       729.51
-TOTAL 2 ITEMS                                      742.63      13.12       729.51

@@ -1,5 +1,0 @@
-STATEMENT M2326 Quill Stationers 69
-DATE 08/07/2024
-
-08:36:33 SALE   T77548           188.68 USD    250571.00    7266.66    243304.34
-TOTAL 1 ITEMS                                   250571.00    7266.66    243304.34

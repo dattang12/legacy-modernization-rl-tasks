@@ -1,5 +1,0 @@
-STATEMENT 0441 Søren & Døtre Bageri ApS Kbh
-DATE 03/31/2025
-
-17:16:27 SALE   T90953         50000.00 JPY     50000.00      50.00     49950.00
-TOTAL 1 ITEMS                                    50000.00      50.00     49950.00

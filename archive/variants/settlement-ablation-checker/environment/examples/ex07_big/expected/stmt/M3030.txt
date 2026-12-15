@@ -1,5 +1,0 @@
-STATEMENT M3030 Harbor Lights Marina 25
-DATE 09/10/2024
-
-11:44:26 SALE   T88754             1.79 USD         1.79       0.25         1.54
-TOTAL 1 ITEMS                                        1.79       0.25         1.54

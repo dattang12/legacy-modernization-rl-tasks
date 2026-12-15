@@ -1,25 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240713  PAY DATE 20240719  PAGE 1
-DEPT ENG
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E6435    KOWALSKI, FARID            72.50    3.50    5707.68   1102.32    353.88     82.76    313.92      0.00    3854.80 100995
-E8246    ROSSI, IVY                  0.00    0.00    3653.84    380.94    226.54     52.98    112.17      0.00    2881.21 100996
-E5800    SMITH, GRACE               68.25    0.00    2854.22    299.68    176.96     41.39    114.17      0.00    2222.02 100997
-E8022    SMITH, IVY                  0.00    0.00    5512.82   1055.52    341.79     79.94    275.64      0.00    3759.93 100998
-E9844    TANAKA, ANA                 0.00    0.00    2365.38    257.26    146.65     34.30    117.09      0.00    1810.08 100999
-         TOTAL ENG                                  20093.94   3095.72   1245.82    291.37    932.99      0.00   14528.04
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240713  PAY DATE 20240719  PAGE 2
-DEPT FIN
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E7540    GARCIA, ELENA               0.00    0.00    2365.38    265.95    146.65     34.30    130.10      0.00    1788.38 101001
-E3536    MULLER, KEMAL              80.00    0.50    2971.60    279.25    184.24     43.09    118.86      0.00    2346.16 101002
-         TOTAL FIN                                   5336.98    545.20    330.89     77.39    248.96      0.00    4134.54
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240713  PAY DATE 20240719  PAGE 3
-DEPT HR
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E3076    GARCIA, ANA                78.00    0.00    5217.62    905.33    323.49     75.66    208.70      0.00    3704.44 101003
-E7098    ROSSI, JONAS               80.00    7.50    1897.09    189.94    117.62     27.51    104.34      0.00    1457.68 101004
-E4646    SILVA, BEN                 70.50    2.00    5103.10    772.91    316.39     73.99    280.16      0.00    3659.65 101005
-E7460    TANAKA, FARID              70.75    0.00    2285.69    256.47    141.71     33.14     91.43      0.00    1762.94 101006
-         TOTAL HR                                   14503.50   2124.65    899.21    210.30    684.63      0.00   10584.71
-         GRAND TOTAL                                39934.42   5765.57   2475.92    579.06   1866.58      0.00   29247.29
-EMPLOYEES 11  CHECKS 11

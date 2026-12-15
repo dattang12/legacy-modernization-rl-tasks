@@ -1,5 +1,0 @@
-STATEMENT M1307 Harbor Lights Marina 59
-DATE 01/28/2024
-
-07:08:03 SALE   T07702             0.47 USD       618.00       5.00       613.00
-TOTAL 1 ITEMS                                      618.00       5.00       613.00

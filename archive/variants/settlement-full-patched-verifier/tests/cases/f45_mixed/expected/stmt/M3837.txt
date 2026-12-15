@@ -1,5 +1,0 @@
-STATEMENT M3837 Quill Stationers 53
-DATE 08/21/2024
-
-15:57:13 SALE   T31648             9.00 USD         9.00       0.42         8.58
-TOTAL 1 ITEMS                                        9.00       0.42         8.58

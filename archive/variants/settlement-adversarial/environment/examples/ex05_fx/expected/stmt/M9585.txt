@@ -1,6 +1,0 @@
-STATEMENT M9585 Sakura Imports 8
-DATE 08/29/2025
-
-10:26:17 SALE   T59935             1.28 GBP         1.28       0.10         1.18
-14:44:55 REFUND T38442          -137.55 GBP      -137.55       0.00      -136.37
-TOTAL 2 ITEMS                                     -136.27       0.10      -136.37

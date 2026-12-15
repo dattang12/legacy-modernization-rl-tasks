@@ -1,6 +1,0 @@
-STATEMENT M9827 Sakura Imports 61
-DATE 08/31/2025
-
-15:15:04 SALE   T61599           238.97 USD       238.97       4.23       234.74
-15:54:38 REFUND T01089           -51.00 USD       -51.00       0.00       183.74
-TOTAL 2 ITEMS                                      187.97       4.23       183.74

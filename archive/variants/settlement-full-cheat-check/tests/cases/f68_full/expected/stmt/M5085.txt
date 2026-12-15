@@ -1,6 +1,0 @@
-STATEMENT M5085 Pine Street Deli 3
-DATE 04/29/2025
-
-23:59:59 SALE   T44646            46.91 USD        65.13       1.19        63.94
-21:59:58 SALE   T77314            44.26 CAD        44.26       0.82       107.38
-TOTAL 2 ITEMS                                      109.39       2.01       107.38

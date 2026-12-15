@@ -1,21 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250927  PAY DATE 20251003  PAGE 1
-DEPT ENG
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E2550    KOWALSKI, LENA             80.00    7.75    5284.01    816.35    327.61     76.62    290.09      0.00    3773.34 100001
-E1457    NGUYEN, ANA                76.75    1.50    3343.05    526.49    207.27     48.47    162.90     85.00    2312.92 100002
-E9752    Van der Westhuizen-Brown    0.00    0.00    3009.61    359.34    186.60     43.64    140.04    180.58    2099.41 100003
-         TOTAL ENG                                  11636.67   1702.18    721.48    168.73    593.03    265.58    8185.67
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250927  PAY DATE 20251003  PAGE 2
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E1503    MULLER, ANA                 0.00    0.00    2000.00    159.10    124.00     29.00     65.60    360.00    1262.30 100004
-E2854    ROSSI, JONAS                0.00    0.00    4615.38    719.66    286.15     66.92    175.38    230.77    3136.50 100005
-         TOTAL OPS                                   6615.38    878.76    410.15     95.92    240.98    590.77    4398.80
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250927  PAY DATE 20251003  PAGE 3
-DEPT SALES
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E2183    MULLER, FARID               0.00    0.00    3009.61    252.81    186.60     43.64    135.43    300.96    2090.17 100006
-E4846    smith, john                 0.00    0.00    3653.84    327.61    226.54     52.98    167.04    279.23    2600.44 100007
-         TOTAL SALES                                 6663.45    580.42    413.14     96.62    302.47    580.19    4690.61
-         GRAND TOTAL                                24915.50   3161.36   1544.77    361.27   1136.48   1436.54   17275.08
-EMPLOYEES 7  CHECKS 7

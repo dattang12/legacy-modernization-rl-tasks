@@ -1,6 +1,0 @@
-STATEMENT M6795 Blue Harbor Coffee 4
-DATE 07/26/2024
-
-16:01:44 SALE   T15361            11.87 EUR        11.87       0.26        11.61
-17:23:43 SALE   T64282            37.47 EUR        37.47       0.71        48.37
-TOTAL 2 ITEMS                                       49.34       0.97        48.37

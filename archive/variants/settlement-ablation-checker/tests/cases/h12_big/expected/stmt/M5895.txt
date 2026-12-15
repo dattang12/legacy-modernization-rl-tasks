@@ -1,5 +1,0 @@
-STATEMENT M5895 Lakeview Books 66
-DATE 06/01/2024
-
-15:45:27 SALE   T19577           538.17 GBP       674.57      16.96       657.61
-TOTAL 1 ITEMS                                      674.57      16.96       657.61

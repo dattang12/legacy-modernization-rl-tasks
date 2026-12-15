@@ -1,6 +1,0 @@
-STATEMENT M3819 Blue Harbor Coffee 55
-DATE 06/24/2024
-
-11:39:09 SALE   T43338             2.43 USD         2.43       0.10         2.33
-06:02:18 SALE   T69155           211.72 USD       211.72       3.76       210.29
-TOTAL 2 ITEMS                                      214.15       3.86       210.29

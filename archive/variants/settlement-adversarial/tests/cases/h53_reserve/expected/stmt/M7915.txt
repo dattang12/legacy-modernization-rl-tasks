@@ -1,7 +1,0 @@
-STATEMENT M7915 Harbor Lights Marina 39
-DATE 05/03/2025
-
-17:09:55 SALE   T58284            40.15 EUR        40.15       1.10        39.05
-18:22:10 REFUND T00453          -877.36 EUR      -877.36       0.00      -838.31
-18:26:12 REFUND T27399            -1.40 EUR        -1.40       0.00      -839.71
-TOTAL 3 ITEMS                                     -838.61       1.10      -839.71

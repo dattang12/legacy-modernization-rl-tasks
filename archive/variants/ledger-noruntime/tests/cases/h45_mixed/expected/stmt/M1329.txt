@@ -1,5 +1,0 @@
-STATEMENT M1329 Lakeview Books 84
-DATE 12/05/2024
-
-21:20:26 SALE   T22494            71.54 USD        71.54       2.07        69.47
-TOTAL 1 ITEMS                                       71.54       2.07        69.47

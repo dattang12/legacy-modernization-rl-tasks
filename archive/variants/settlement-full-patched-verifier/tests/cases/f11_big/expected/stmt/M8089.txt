@@ -1,6 +1,0 @@
-STATEMENT M8089 Quill Stationers 40
-DATE 08/31/2025
-
-18:33:29 ADJ    T64355            18.64 GBP        21.84       0.00        21.84
-12:34:20 ADJ    T72768           -16.25 EUR       -16.25       0.00         5.59
-TOTAL 2 ITEMS                                        5.59       0.00         5.59

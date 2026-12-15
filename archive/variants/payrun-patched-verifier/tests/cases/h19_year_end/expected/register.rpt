@@ -1,22 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241228  PAY DATE 20250103  PAGE 1
-DEPT ENG
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E5293    BROWN, HIRO                 0.00    0.00    3653.84    423.34    226.54     85.86    146.15      0.00    2771.95 100001
-E2110    OKAFOR, GRACE               0.00    0.00    5512.82   1015.83    341.79     79.94    220.51      0.00    3854.75 100002
-E9670    OKAFOR, LENA               80.00    5.00    5195.75    795.23    322.14     75.34    207.83      0.00    3795.21 100003
-         TOTAL ENG                                  14362.41   2234.40    890.47    241.14    574.49      0.00   10421.91
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241228  PAY DATE 20250103  PAGE 2
-DEPT HR
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E3168    KOWALSKI, ELENA             0.00    0.00    3009.61    283.81    186.60     43.64    120.38      0.00    2375.18 100004
-E6344    SMITH, FARID               73.50    0.00    1727.25    138.77    107.09     25.05     85.50      0.00    1370.84 100005
-E1022    SMITH, HIRO                59.50    3.25    3273.41    529.79     12.40     47.46    130.94      0.00    2552.82 100006
-         TOTAL HR                                    8010.27    952.37    306.09    116.15    336.82      0.00    6298.84
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241228  PAY DATE 20250103  PAGE 3
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E7999    KOWALSKI, ANA               0.00    0.00    3009.61    471.93    186.60     43.64    165.53      0.00    2141.91 100007
-E4999    TANAKA, JONAS               0.00    0.00    3009.61    334.00    186.60     43.64     92.40      0.00    2352.97 100008
-         TOTAL OPS                                   6019.22    805.93    373.20     87.28    257.93      0.00    4494.88
-         GRAND TOTAL                                28391.90   3992.70   1569.76    444.57   1169.24      0.00   21215.63
-EMPLOYEES 8  CHECKS 8

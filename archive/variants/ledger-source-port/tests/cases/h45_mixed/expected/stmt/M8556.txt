@@ -1,6 +1,0 @@
-STATEMENT M8556 Northside Hardware 45
-DATE 12/05/2024
-
-20:44:01 SALE   T94617           745.75 USD       745.75       2.00       743.75
-21:59:58 SALE   T12011           332.42 USD       332.42       2.00      1074.17
-TOTAL 2 ITEMS                                     1078.17       4.00      1074.17

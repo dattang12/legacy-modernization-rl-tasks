@@ -1,25 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241214  PAY DATE 20241220  PAGE 1
-DEPT ENG
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E4546    MULLER, ELENA              58.12    0.00    1592.03    173.19     98.71     23.08     87.56      0.00    1209.49 100001
-E1875    NGUYEN, ANA                77.00    6.33    1848.98    149.61    114.64     26.81     73.96      0.00    1483.96 100002
-E9452    TANAKA, ELENA              68.58    0.00    1984.71    160.81    123.05     28.78    109.16      0.00    1562.91 100003
-         TOTAL ENG                                   5425.72    483.61    336.40     78.67    270.68      0.00    4256.36
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241214  PAY DATE 20241220  PAGE 2
-DEPT FIN
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E6429    MULLER, ELENA               0.00    0.00    2000.00    227.26    124.00     29.00     61.40      0.00    1558.34 100004
-         TOTAL FIN                                   2000.00    227.26    124.00     29.00     61.40      0.00    1558.34
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241214  PAY DATE 20241220  PAGE 3
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E7324    NGUYEN, DMITRI             72.25    0.83    1965.99    187.30    121.89     28.51     78.64      0.00    1549.65 100005
-E5144    SMITH, GRACE               59.50    0.00    1455.62     97.33     90.25     21.11     44.69      0.00    1202.24 100006
-         TOTAL OPS                                   3421.61    284.63    212.14     49.62    123.33      0.00    2751.89
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241214  PAY DATE 20241220  PAGE 4
-DEPT SALES
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E5728    TANAKA, ANA                53.08    0.00    4320.54    769.44    267.87     62.65    132.64      0.00    3087.94 100007
-         TOTAL SALES                                 4320.54    769.44    267.87     62.65    132.64      0.00    3087.94
-         GRAND TOTAL                                15167.87   1764.94    940.41    219.94    588.05      0.00   11654.53
-EMPLOYEES 7  CHECKS 7

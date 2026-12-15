@@ -1,7 +1,0 @@
-STATEMENT M5815 Blue Harbor Coffee 87
-DATE 10/20/2025
-
-07:35:43 SALE   T66229            43.24 EUR        63.48       1.69        61.79
-18:50:04 SALE   T22358            54.36 USD        73.95       1.95       133.79
-19:28:16 SALE   T47390             6.40 KRW         0.01       0.25       133.55
-TOTAL 3 ITEMS                                      137.44       3.89       133.55

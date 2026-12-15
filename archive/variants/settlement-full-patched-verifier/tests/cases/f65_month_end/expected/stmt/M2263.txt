@@ -1,5 +1,0 @@
-STATEMENT M2263 Harbor Lights Marina 18
-DATE 10/28/2025
-
-17:51:13 SALE   T30749            78.62 USD        78.62       1.43        77.19
-TOTAL 1 ITEMS                                       78.62       1.43        77.19

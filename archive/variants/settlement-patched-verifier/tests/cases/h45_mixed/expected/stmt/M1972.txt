@@ -1,5 +1,0 @@
-STATEMENT M1972 Pine Street Deli 19
-DATE 08/21/2024
-
-21:59:58 SALE   T40817            34.19 USD        34.19       0.95        33.24
-TOTAL 1 ITEMS                                       34.19       0.95        33.24

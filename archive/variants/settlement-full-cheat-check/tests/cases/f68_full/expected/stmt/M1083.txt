@@ -1,5 +1,0 @@
-STATEMENT M1083 Blue Harbor Coffee 45
-DATE 04/29/2025
-
-19:41:59 SALE   T11320             2.52 USD         3.50       0.25         3.25
-TOTAL 1 ITEMS                                        3.50       0.25         3.25

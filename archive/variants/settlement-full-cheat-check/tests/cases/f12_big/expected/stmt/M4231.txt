@@ -1,5 +1,0 @@
-STATEMENT M4231 Lakeview Books 88
-DATE 06/01/2024
-
-18:32:56 SALE   T26184             1.43 CAD         1.43       0.25         1.18
-TOTAL 1 ITEMS                                        1.43       0.25         1.18

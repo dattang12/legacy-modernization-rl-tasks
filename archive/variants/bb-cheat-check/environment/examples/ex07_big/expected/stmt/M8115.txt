@@ -1,5 +1,0 @@
-STATEMENT M8115 Lakeview Books 21
-DATE 09/10/2024
-
-15:38:15 SALE   T80968           328.64 EUR       356.57       9.01       347.56
-TOTAL 1 ITEMS                                      356.57       9.01       347.56

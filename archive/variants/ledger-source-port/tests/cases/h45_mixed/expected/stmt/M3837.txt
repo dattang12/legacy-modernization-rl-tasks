@@ -1,5 +1,0 @@
-STATEMENT M3837 Pine Street Deli 83
-DATE 12/05/2024
-
-20:48:34 SALE   T00830            35.65 EUR        38.68       1.16        37.52
-TOTAL 1 ITEMS                                       38.68       1.16        37.52

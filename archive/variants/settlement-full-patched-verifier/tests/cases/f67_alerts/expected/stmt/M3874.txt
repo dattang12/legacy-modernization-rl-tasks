@@ -1,5 +1,0 @@
-STATEMENT M3874 Sakura Imports 8
-DATE 06/24/2024
-
-17:28:15 SALE   T81159            65.99 USD        65.99       1.75        64.24
-TOTAL 1 ITEMS                                       65.99       1.75        64.24

@@ -1,33 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240511  PAY DATE 20240517  PAGE 1
-DEPT ENG
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E8787    BROWN, ANA                 80.00   20.25    4809.04    846.87    298.16     69.73    264.50      0.00    3329.78 100001
-E6898    OKAFOR, CHLOE              80.00   22.75    3380.38    365.82    209.58     49.02    132.82     60.00    2563.14 100002
-E2344    SILVA, ELENA               80.00   15.75    4735.66    854.64    293.61     68.67    257.16     60.00    3201.58 100003
-         TOTAL ENG                                  12925.08   2067.33    801.35    187.42    654.48    120.00    9094.50
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240511  PAY DATE 20240517  PAGE 2
-DEPT FIN
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E1397    MULLER, CHLOE               0.00    0.00    3009.61    406.77    186.60     43.64    165.53      0.00    2207.07 100004
-E8425    MULLER, JONAS              80.00   13.00    6418.75   1128.44    397.96     93.07    352.39      0.00    4446.89 100005
-E9085    SILVA, GRACE                0.00    0.00    5512.82    711.10    341.79     79.94    248.08    551.28    3580.63 100006
-         TOTAL FIN                                  14941.18   2246.31    926.35    216.65    766.00    551.28   10234.59
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240511  PAY DATE 20240517  PAGE 3
-DEPT HR
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E2101    BROWN, DMITRI              80.00   27.00    2945.02    418.69    182.59     42.70    138.42    176.70    1985.92 100007
-E8298    BROWN, FARID               79.50   10.25    5029.29    601.98    311.82     72.92    245.20    562.93    3234.44 100008
-E6748    BROWN, LENA                80.00   32.00    4951.04    575.49    306.96     71.79    248.13    439.56    3309.11 100009
-         TOTAL HR                                   12925.35   1596.16    801.37    187.41    631.75   1179.19    8529.47
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240511  PAY DATE 20240517  PAGE 4
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E5830    MULLER, ANA                80.00   26.25    6237.34    839.96    386.72     90.44    286.92   1020.60    3612.70 100010
-         TOTAL OPS                                   6237.34    839.96    386.72     90.44    286.92   1020.60    3612.70
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240511  PAY DATE 20240517  PAGE 5
-DEPT SALES
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E6420    NGUYEN, IVY                80.00   25.75    4465.05    470.32    276.83     64.74    116.52    669.76    2866.88 100011
-         TOTAL SALES                                 4465.05    470.32    276.83     64.74    116.52    669.76    2866.88
-         GRAND TOTAL                                51494.00   7220.08   3192.62    746.66   2455.67   3540.83   34338.14
-EMPLOYEES 11  CHECKS 11

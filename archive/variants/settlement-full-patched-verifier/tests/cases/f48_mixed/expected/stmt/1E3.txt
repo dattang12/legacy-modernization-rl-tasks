@@ -1,7 +1,0 @@
-STATEMENT 1E3 Harbor Lights Marina 72
-DATE 08/20/2025
-
-22:00:00 SALE   T34183            19.99 EUR        21.59       0.64        20.95
-17:37:07 SALE   T99413             0.03 EUR         0.03       0.25        20.73
-20:25:45 REFUND T46998           -61.08 JPY        -0.42       0.00        20.31
-TOTAL 3 ITEMS                                       21.20       0.89        20.31

@@ -1,7 +1,0 @@
-STATEMENT M6539 Northside Hardware 89
-DATE 04/13/2025
-
-09:31:58 SALE   T89282            26.92 USD        26.92       0.77        26.15
-11:51:17 SALE   T01328             1.98 USD         1.98       0.25        27.88
-16:29:57 SALE   T48834            43.04 USD        43.04       1.18        69.74
-TOTAL 3 ITEMS                                       71.94       2.20        69.74

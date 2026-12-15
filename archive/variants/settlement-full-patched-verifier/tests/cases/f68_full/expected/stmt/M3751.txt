@@ -1,5 +1,0 @@
-STATEMENT M3751 Red Oak Tavern 26
-DATE 04/29/2025
-
-22:30:00 REF    T92911            34.31 GBP        40.21       0.00        40.21
-TOTAL 1 ITEMS                                       40.21       0.00        40.21

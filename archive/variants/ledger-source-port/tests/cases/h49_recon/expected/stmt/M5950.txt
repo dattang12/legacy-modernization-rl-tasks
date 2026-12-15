@@ -1,5 +1,0 @@
-STATEMENT M5950 Harbor Lights Marina 1
-DATE 10/05/2025
-
-07:40:10 SALE   T84938           805.58 EUR       805.58      14.15       791.43
-TOTAL 1 ITEMS                                      805.58      14.15       791.43

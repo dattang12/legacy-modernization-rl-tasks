@@ -1,7 +1,0 @@
-STATEMENT M2102 Blue Harbor Coffee 62
-DATE 03/01/2024
-
-16:53:32 REFUND T10144            -4.66 EUR        -4.66       0.00        -4.66
-21:12:49 SALE   T83684            55.68 EUR        55.68       1.02        50.00
-21:59:58 SALE   T48401             2.83 GBP         3.32       0.11        53.21
-TOTAL 3 ITEMS                                       54.34       1.13        53.21

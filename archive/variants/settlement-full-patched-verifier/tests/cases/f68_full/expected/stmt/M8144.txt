@@ -1,5 +1,0 @@
-STATEMENT M8144 Northside Hardware 79
-DATE 04/29/2025
-
-21:59:59 SALE   T92974            51.27 CAD        51.27       0.95        50.32
-TOTAL 1 ITEMS                                       51.27       0.95        50.32

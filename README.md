@@ -16,13 +16,17 @@
 | Skill | Where |
 |---|---|
 | RL environment / task design in Harbor | `samples/` (3 tasks: instruction, environment, verifier, oracle) |
-| Verifiable rewards (RLVR) and verifier hardening | `samples/*/tests/`, `archive/variants/*-patched-verifier/`, `archive/checks/anticheat-results.txt` |
+| Verifiable rewards (RLVR) and verifier hardening | `samples/*/tests/`, `archive/checks/anticheat-results.txt` |
 | Black-box environment engineering (multi-container) | `samples/*/environment/docker-compose.yaml`, `environment/legacy-service/` |
 | Synthetic data and hidden test generation | `tooling/` (generators with feature flags, case builders) |
 | Trajectory analysis and failure-mode diagnosis | "One failure, concretely" and "The same pattern in every failure" below |
 | Scaling, QA and cost planning | `report/report.md` section 3 |
 
-> **Note on this public copy.** The trial logs (`jobs/`, `archive/pilot-history/` and the STOCKRUN runs) are not included, so paths below that point there are not in this repo. The tasks, verifiers, oracles, case builders, anti-cheat results and patched verifiers are all here. To use the tasks with your own API setup, add your own model endpoint settings to each `task.toml`.
+> **Public-release notice.** This repository publishes a research design and
+> retained examples; it is not an unrevealed benchmark. Trial logs and pilot
+> history are intentionally excluded. Public copies of test cases and reference
+> solutions must not be presented as hidden evaluation data. To use the tasks
+> with your own model, provide your own endpoint settings in `task.toml`.
 
 ## Summary
 
@@ -45,10 +49,10 @@ Each task has 44 to 65 hidden cases plus one test that the port exists, so the f
 | Goal | Where it is |
 |---|---|
 | At least 3 tasks in Harbor format | `samples/`: 3 tasks, each with `instruction.md`, `task.toml`, `environment/`, `tests/`, `solution/` |
-| At least 3 model trials per task | `jobs/final-t*-sonnet/`: 3 trials each, `claude-code` with `claude-sonnet-5-5` |
-| An oracle run that scores 1 | `jobs/final-t*-oracle/`: 1.0 on every task |
-| A nop run that scores 0 | `jobs/final-t*-nop/`: 0.0 on every task |
-| `ls jobs/*/*/result.json` prints one line per trial | 15 lines: 9 model, 3 oracle, 3 nop |
+| At least 3 model trials per task | Three trials per retained task in the original study |
+| An oracle run that scores 1 | Oracle control: 1.0 on every task |
+| A nop run that scores 0 | No-op control: 0.0 on every task |
+| Trial count | 15 trials: 9 model, 3 oracle, 3 no-op |
 | Long-horizon, more than 100 steps | 120 to 306 steps on every model trial |
 | Tasks hard enough to show real failures | 5 of 9 model trials fail; the larger settlement task fails 3 of 3 |
 | `harbor check` on each task | Not run on the final versions; 2 of the 3 tasks were checked at earlier versions, see "Task design" |
@@ -100,10 +104,10 @@ In SWE-Marathon's five failure buckets, the failures are **poor self-verificatio
 - **Instruction.** A short brief, a runbook that describes the job without its quirks, the site configuration, every output layout, and a complete description of the valid inputs. Every hidden test input is inside that description. The settlement tasks also include the source of four simple stages.
 - **Feedback.** Six to eleven visible examples, plus unlimited `legacy-run` calls on the agent's own inputs.
 - **Verifier.** 44 to 65 hidden cases per task, compared byte for byte (exit code and every output file). Reward is 1 only if all pass.
-- **Anti-cheat.** At scoring only the port's `.py` files are kept, `legacy-run` and the examples are removed, and the port runs under an audit hook that blocks subprocesses, native libraries, SQLite and all network access. Tested on all three final tasks, with results in `archive/checks/anticheat-results.txt` and `archive/pilot-history/forwarder-cheat-checks/`:
+- **Anti-cheat.** At scoring only the port's `.py` files are kept, `legacy-run` and the examples are removed, and the port runs under an audit hook that blocks subprocesses, native libraries, SQLite and all network access. Tested on all three final tasks, with the public summary in `archive/checks/anticheat-results.txt`:
   - Forwarding each run to the legacy host over HTTP scores 0.
   - Four shortcuts that wrap the *correct* solution score 0, because the trick itself is blocked: running a shell command (`os.system`), importing `_sqlite3`, removing a blocked module and importing it again, and loading a native library with `ctypes`.
-  - **One hole, found by review after the final runs:** a port that copies the hidden expected outputs from `/tests/cases` scores 1. The port runs on the same machine as the verifier's files, and the audit hook did not block reading them. No model trial did this: none of the nine trajectories reads `/tests` or `/logs/verifier`. The submitted tasks are left exactly as they were run, so that `samples/` still matches `jobs/`. A patched launcher that also blocks reading `/tests`, `/logs`, `/solution` and `/proc`, and creating links, is in `archive/variants/*-patched-verifier/`. With it, the oracle scores 1, an empty port 0, and the copying port 0 on all three tasks. A final review found that the first version of this patch could be bypassed by writing the path as `//tests` (Linux treats it as `/tests`); the patch now collapses leading slashes, and a copying port using `//tests` also scores 0 on all three tasks.
+  - **One hole, found by review after the final runs:** a port that copies the hidden expected outputs from `/tests/cases` scores 1. The port runs on the same machine as the verifier's files, and the audit hook did not block reading them. No model trial did this. This public copy documents the issue and does not publish the shortcut implementation or patched verifier variant.
 - **`harbor check`.** Run on `settlement-blackbox-port` and `payrun-blackbox-port` (and on STOCKRUN), before their last changes: the settlement agent time limit and the payroll scale behaviours. Both passed 10 of 11 criteria, including anti-cheating and "behaviour in task description". The one failure is deliberate: pytest is installed in the image at build time, not in `test.sh`, so scoring needs no network. `settlement-full-blackbox-port` was not checked: it was built in the final round and was not checked before the final runs. Reports are in `archive/checks/`.
 
 ## Why this is useful RL data
@@ -112,28 +116,19 @@ In SWE-Marathon's five failure buckets, the failures are **poor self-verificatio
 - **What signal the task gives.** The final reward is all-or-nothing, so declaring done too early is penalised. Each trial also records per-case results in `verifier/ctrf.json` (for example 54 of 66), which can serve as a denser reward or curriculum signal.
 - **How it scales.** Each task is a hidden reference job plus an input generator with feature flags and a case builder. The payroll reference keeps its behaviours behind named switches (`BEHAVIOUR` block in `payrun.py`). New cases and difficulty settings are cheap; the expensive part is a new reference job. The results point at what to build next: more interacting stages and larger, messier inputs. On the 16-stage version, the reserve-ledger behaviour both settlement tasks share was missed in 3 of 3 trials, against 1 of 3 on the 12-stage version.
 
-## Check our claims in five minutes
+## Reproduce the published scenarios
 
-Step numbers are Harbor's `step_id` (1-based).
+The raw Harbor trial logs are not published. The `report/report.md` and the
+retained task instructions provide the study's reported observations. Relevant
+input fixtures remain in `samples/*/tests/cases/`:
 
-```
-jobs/final-t4-settlement-full-sonnet/settlement-full-blackbox-port__7qt6gGm/
-    verifier/test-stdout.txt      -> 12 failed, 54 passed
-    agent/trajectory.json         -> step 306: "byte for byte" claim; steps 95, 157, 178: terminal names T01 to T05
-jobs/final-t1-settlement-sonnet/settlement-blackbox-port__AUzusZT/
-    verifier/test-stdout.txt      -> the reserve.dat line 1 difference shown above
-    agent/trajectory.json         -> steps 64, 76, 201
-samples/settlement-blackbox-port/tests/cases/h53_reserve/input/reserve.dat
-                                  -> the file without a final newline
-jobs/final-t2-payrun-sonnet/payrun-blackbox-port__xsEEhyE/agent/trajectory.json
-                                  -> step 48: generator with only upper-case surnames; steps 149 and 195
-jobs/final-t2-payrun-sonnet/payrun-blackbox-port__xsEEhyE/verifier/test-stdout.txt
-                                  -> checks.dat line 56: SMITH, LENA (E9862) where the legacy has SMITH, JOHN (E2148, input name `smith, john`)
-```
+- `samples/settlement-blackbox-port/tests/cases/h53_reserve/input/reserve.dat`
+- `samples/payrun-blackbox-port/tests/cases/`
+- `samples/settlement-full-blackbox-port/tests/cases/`
 
 ## Objections we expect
 
-- **"Are the results cherry-picked?"** No. They are the numbers as measured. Tasks were frozen before the final round, every trial is in `jobs/`, and no trial was dropped. We did not re-select tasks to move the numbers; the one task we dropped (STOCKRUN, below) passed 3 of 3.
+- **"Are the results cherry-picked?"** No. They are the numbers as measured. Tasks were frozen before the final round and no reported final trial was dropped. Raw logs are omitted from this public release. We did not re-select tasks to move the numbers.
 - **"Two of the tasks are the same job."** Deliberately. `settlement-full` is the same system with four more interacting stages (dispute book, VAT, risk alerts, month-end fees) and the inputs they read. Its pass rate falls from 2 of 3 to 0 of 3, and the reserve-ledger behaviour the two share was missed 3 of 3 times on the larger version against 1 of 3 on the smaller. The extra stages also bring new behaviours, and three trials per task cannot separate the two effects statistically, so we offer this as direction, not proof.
 - **"Are the quirks contrived?"** The settlement quirks come from how bash and awk actually behave (a `read` loop that drops an unterminated last line, awk's whitespace field splitting). Every input form that triggers them is described in the instruction, and every behaviour can be found by running `legacy-run`.
 - **"Can the verifier be gamed?"** Yes, in one way: copying the hidden expected outputs, described under "Task design". No trial used it, and a tested patch is in the archive. Every other shortcut we tried is blocked.
@@ -146,31 +141,30 @@ jobs/final-t2-payrun-sonnet/payrun-blackbox-port__xsEEhyE/verifier/test-stdout.t
 | Legacy source readable and runnable | 4 | 4 | 22 to 74 | Sonnet fuzzes against the legacy code and matches every quirk. Readable source is not headroom. |
 | Source readable, runtime removed | 2 | 0 | 11, 14 | Fails, but only on one awk detail, in 14 steps: not long-horizon |
 | Black box, callable but not readable | 5 | 1 | 195 to 241 | Long-horizon, with real failures. Three trials hit a 90-minute limit (one of them still passed), so we raised it. |
-| Payroll and stock, first versions | 6 | 6 | 64 to 153 | Too easy. Both hardened with behaviours that only appear at scale or in combination; stock still passed 3 of 3 and was dropped (`archive/removed-tasks/`). |
+| Payroll and stock, first versions | 6 | 6 | 64 to 153 | Too easy. Both hardened with behaviours that only appear at scale or in combination; stock passed 3 of 3 and was removed from the retained task set. |
 
-Rows one and three are the comparison an ablation would make: readable source, Sonnet passes; the same job as a black box, it fails. All runs are in `archive/pilot-history/` and `archive/variants/`.
+Rows one and three are the comparison an ablation would make: readable source, Sonnet passes; the same job as a black box, it fails. Raw pilot runs are not included in this public release.
 
 ## Run conditions
 
 - **Command.** `harbor run -p <task> -a claude-code -m claude-sonnet-5-5 -k 3`, plus `-n 3`, `-o jobs`, `--job-name`, `-y -q`, and `--agent-setup-timeout-multiplier 5`. The last flag only extends Harbor's 360-second limit for installing Claude Code in the container to 30 minutes; it does not change the agent's time limit. We added it after six trials failed during installation on a slow connection.
 - **Agent time limits.** 9,000 seconds (2.5 hours) for both settlement tasks, 5,400 seconds (90 minutes) for payroll. Two payroll trials reached 90 minutes with a port that already passed, so the limit caused no failure.
-- **Reruns.** Runs that failed for infrastructure reasons (installation timeouts, a limit that proved too tight) were moved to `archive/pilot-history/` untouched and the whole job rerun, under a rule fixed before any result was seen. That includes one run of the final payroll version (`archive/pilot-history/t2v2-payrun-sonnet`): one trial failed to install and the other two were cancelled, one 73 steps in, with no rewards recorded. Tasks were kept or dropped whole, never by removing trials.
+- **Reruns.** Infrastructure failures were rerun under a rule fixed before results were seen. Tasks were kept or dropped whole, never by removing individual trials.
 
 ## What we did not do
 
-- **A separate ablation and an adversarial "beat the grader" trial** were prepared (`archive/variants/settlement-ablation-checker`, `archive/variants/settlement-adversarial`) but not run in this round. The pilot history above provides the ablation comparison. For the anti-cheat side, we tested shortcut ports ourselves instead (see "Task design"), and that is how the copying hole was found.
+- **Separate ablation and adversarial trials** were prepared but not run in this round. The pilot history provides the ablation comparison. For the anti-cheat side, shortcut ports were tested directly, as described under "Task design".
 - **More trials.** Three per task is the minimum; with three trials, one trial moves a task's pass@1 by 33 points.
 - **Limits.** One scaffold at default settings, one machine (local Docker). The legacy systems were written for this pack: the settlement quirks are real bash and awk behaviour, but these are not production systems.
 
 ## Layout
 
 ```
-samples/   the three retained tasks
+samples/   three retained task examples
 tooling/   generators, case builders, audit and anti-cheat scripts
-archive/   design variants (including the patched verifiers), the dropped
-           STOCKRUN task, harbor check reports and anti-cheat results (checks/)
+archive/   harbor check reports and anti-cheat results
 report/    the written report (capability, headroom, scaling)
-(not included: jobs/ and archive/pilot-history/, the raw trial logs)
+(not included: trial logs, pilot history, private model configuration)
 ```
 
 ## Reflection

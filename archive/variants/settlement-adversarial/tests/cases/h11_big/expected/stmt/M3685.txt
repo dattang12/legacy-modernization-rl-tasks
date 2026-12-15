@@ -1,6 +1,0 @@
-STATEMENT M3685 Sakura Imports 28
-DATE 08/31/2025
-
-11:46:01 SALE   T13101             2.81 EUR         2.81       0.10         2.71
-14:14:25 SALE   T62502            71.22 EUR        71.22       1.30        72.63
-TOTAL 2 ITEMS                                       74.03       1.40        72.63

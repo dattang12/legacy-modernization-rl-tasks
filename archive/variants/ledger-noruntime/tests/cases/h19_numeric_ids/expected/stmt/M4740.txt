@@ -1,7 +1,0 @@
-STATEMENT M4740 Harbor Lights Marina 97
-DATE 04/22/2025
-
-13:23:42 SALE   T48868             0.16 USD         0.16       0.25        -0.09
-19:20:26 SALE   T47051             1.09 USD         1.09       0.25         0.75
-19:57:57 SALE   T57227             0.39 USD         0.39       0.25         0.89
-TOTAL 3 ITEMS                                        1.64       0.75         0.89

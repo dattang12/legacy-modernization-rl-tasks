@@ -1,6 +1,0 @@
-STATEMENT M9796 Blue Harbor Coffee 58
-DATE 08/31/2025
-
-12:03:46 SALE   T97662             1.24 USD         1.24       0.10         1.14
-20:57:02 SALE   T30879            74.69 USD        74.69       1.36        74.47
-TOTAL 2 ITEMS                                       75.93       1.46        74.47

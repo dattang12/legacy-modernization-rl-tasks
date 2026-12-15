@@ -1,19 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240113  PAY DATE 20240119  PAGE 1
-DEPT FIN
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E2058    GARCIA, ANA                80.00    6.50    2995.86    294.54    185.74     43.44    164.77      0.00    2307.37 199997
-E5998    NGUYEN, CHLOE               0.00    0.00    2365.38    265.95    146.65     34.30    130.10      0.00    1788.38 199998
-E9307    NGUYEN, CHLOE              60.25    0.00    3732.44    492.84    231.41     54.12    114.59      0.00    2839.48 199999
-         TOTAL FIN                                   9093.68   1053.33    563.80    131.86    409.46      0.00    6935.23
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240113  PAY DATE 20240119  PAGE 2
-DEPT HR
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E7956    GARCIA, KEMAL               0.00    0.00    2000.00    182.46    124.00     29.00    109.80      0.00    1554.74 200001
-         TOTAL HR                                    2000.00    182.46    124.00     29.00    109.80      0.00    1554.74
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240113  PAY DATE 20240119  PAGE 3
-DEPT SALES
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E2650    NGUYEN, IVY                80.00   11.25    1517.06    169.30     94.06     22.00     75.85      0.00    1155.85 200002
-         TOTAL SALES                                 1517.06    169.30     94.06     22.00     75.85      0.00    1155.85
-         GRAND TOTAL                                12610.74   1405.09    781.86    182.86    595.11      0.00    9645.82
-EMPLOYEES 5  CHECKS 5

@@ -1,6 +1,0 @@
-STATEMENT 15826 Northside Hardware Supply Company Ltd
-DATE 03/31/2025
-
-22:00:01 REFUND T47568            -9.40 USD    -12500.00       0.00    -12500.00
-13:26:52 REFUND T63838            -7.00 USD     -9309.00       0.00    -21809.00
-TOTAL 2 ITEMS                                   -21809.00       0.00    -21809.00

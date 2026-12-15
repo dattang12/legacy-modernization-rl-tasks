@@ -1,5 +1,0 @@
-STATEMENT M7348 Pine Street Deli 91
-DATE 04/22/2025
-
-16:33:54 SALE   T92892             2.62 EUR         2.84       0.25         2.59
-TOTAL 1 ITEMS                                        2.84       0.25         2.59

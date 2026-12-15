@@ -1,5 +1,0 @@
-STATEMENT M4951 Sakura Imports 69
-DATE 06/24/2024
-
-14:20:14 SALE   T42193             2.01 USD         2.01       0.10         1.91
-TOTAL 1 ITEMS                                        2.01       0.10         1.91

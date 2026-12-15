@@ -1,5 +1,0 @@
-STATEMENT M5693 Sakura Imports 98
-DATE 01/28/2024
-
-08:16:52 SALE   T92354            61.93 USD      9292.00     162.66      9129.34
-TOTAL 1 ITEMS                                     9292.00     162.66      9129.34

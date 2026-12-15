@@ -1,5 +1,0 @@
-STATEMENT M5846 Harbor Lights Marina 72
-DATE 08/21/2024
-
-13:05:31 ADJ    T62629            -5.89 EUR        -5.89       0.00        -5.89
-TOTAL 1 ITEMS                                       -5.89       0.00        -5.89

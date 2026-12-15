@@ -1,6 +1,0 @@
-STATEMENT M7993 Northside Hardware 1
-DATE 06/24/2024
-
-20:33:50 SALE   T97454             1.59 USD         1.59       0.25         1.34
-21:25:40 SALE   T07220           284.26 USD       284.26       7.21       278.39
-TOTAL 2 ITEMS                                      285.85       7.46       278.39

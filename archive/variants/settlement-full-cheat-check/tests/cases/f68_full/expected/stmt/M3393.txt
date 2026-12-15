@@ -1,5 +1,0 @@
-STATEMENT M3393 Quill Stationers 75
-DATE 04/29/2025
-
-21:59:59 ADJ    T77810           -23.98 KRW        -0.02       0.00        -0.02
-TOTAL 1 ITEMS                                       -0.02       0.00        -0.02

@@ -1,6 +1,0 @@
-STATEMENT M3820 Pine Street Deli 93
-DATE 06/24/2024
-
-14:45:46 SALE   T33200            39.76 USD        39.76       1.09        38.67
-14:23:36 SALE   T77725            19.99 USD        19.99       0.60        58.06
-TOTAL 2 ITEMS                                       59.75       1.69        58.06

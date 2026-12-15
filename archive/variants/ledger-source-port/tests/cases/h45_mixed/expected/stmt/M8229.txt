@@ -1,6 +1,0 @@
-STATEMENT M8229 Sakura Imports 15
-DATE 12/05/2024
-
-15:38:45 SALE   T62551            40.65 USD        40.65       0.76        39.89
-09:39:54 SALE   T74646           848.89 USD       848.89       2.00       886.78
-TOTAL 2 ITEMS                                      889.54       2.76       886.78

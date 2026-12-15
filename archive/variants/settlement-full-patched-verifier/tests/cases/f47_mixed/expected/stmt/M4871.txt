@@ -1,5 +1,0 @@
-STATEMENT M4871 Orbit Games 21
-DATE 08/29/2024
-
-12:20:20 SALE   T73635           366.25 CAD       366.25      10.17       356.08
-TOTAL 1 ITEMS                                      366.25      10.17       356.08

@@ -1,5 +1,0 @@
-STATEMENT M4102 Pine Street Deli 34
-DATE 08/29/2024
-
-13:58:11 SALE   T24540            14.00 GBP        18.25       0.37        17.88
-TOTAL 1 ITEMS                                       18.25       0.37        17.88

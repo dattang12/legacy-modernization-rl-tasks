@@ -1,5 +1,0 @@
-STATEMENT M2461 Atlas Cycles 37
-DATE 06/01/2024
-
-06:42:39 ADJ    T13776            32.62 EUR        32.62       0.00        32.62
-TOTAL 1 ITEMS                                       32.62       0.00        32.62

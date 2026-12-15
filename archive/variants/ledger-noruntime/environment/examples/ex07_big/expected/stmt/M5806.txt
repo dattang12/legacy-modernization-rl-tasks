@@ -1,7 +1,0 @@
-STATEMENT M5806 Harbor Lights Marina 4
-DATE 09/10/2024
-
-15:33:27 ADJ    T95712            -9.52 USD        -9.52       0.00        -9.52
-21:10:22 SALE   T24437            30.92 USD        30.92       0.87        20.53
-15:33:23 REFUND T13576           -52.32 USD       -52.32       0.00       -31.79
-TOTAL 3 ITEMS                                      -30.92       0.87       -31.79

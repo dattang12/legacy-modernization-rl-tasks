@@ -1,5 +1,0 @@
-STATEMENT M5319 Pine Street Deli 54
-DATE 08/07/2024
-
-08:56:28 SALE   T23385            52.72 EUR        44.99       1.67        43.32
-TOTAL 1 ITEMS                                       44.99       1.67        43.32

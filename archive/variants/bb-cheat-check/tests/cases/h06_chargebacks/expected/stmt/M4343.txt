@@ -1,6 +1,0 @@
-STATEMENT M4343 Sakura Imports 17
-DATE 09/02/2025
-
-06:54:01 SALE   T67968            63.43 USD        63.43       1.16        62.27
-11:19:14 SALE   T55750           287.96 USD       287.96       5.09       345.14
-TOTAL 2 ITEMS                                      351.39       6.25       345.14

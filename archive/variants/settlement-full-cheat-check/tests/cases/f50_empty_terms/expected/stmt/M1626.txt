@@ -1,6 +1,0 @@
-STATEMENT M1626 Blue Harbor Coffee 13
-DATE 05/01/2024
-
-16:37:27 SALE   T45040             1.23 USD         1.23       0.10         1.13
-19:03:30 SALE   T60643            43.10 USD        43.10       0.80        43.43
-TOTAL 2 ITEMS                                       44.33       0.90        43.43

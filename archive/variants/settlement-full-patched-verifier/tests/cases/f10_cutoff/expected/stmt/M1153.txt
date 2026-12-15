@@ -1,5 +1,0 @@
-STATEMENT M1153 Northside Hardware 77
-DATE 03/01/2024
-
-15:46:32 SALE   T11298            58.78 USD        58.78       1.08        57.70
-TOTAL 1 ITEMS                                       58.78       1.08        57.70

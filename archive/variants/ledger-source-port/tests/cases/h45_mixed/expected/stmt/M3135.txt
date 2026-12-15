@@ -1,5 +1,0 @@
-STATEMENT M3135 Quill Stationers 79
-DATE 12/05/2024
-
-17:49:36 SALE   T94093             1.23 USD         1.23       0.25         0.98
-TOTAL 1 ITEMS                                        1.23       0.25         0.98

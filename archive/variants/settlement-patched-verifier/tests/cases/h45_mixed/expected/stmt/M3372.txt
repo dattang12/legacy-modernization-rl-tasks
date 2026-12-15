@@ -1,5 +1,0 @@
-STATEMENT M3372 Harbor Lights Marina 26
-DATE 08/21/2024
-
-08:11:14 SALE   T29786             1.76 USD         1.76       0.25         1.51
-TOTAL 1 ITEMS                                        1.76       0.25         1.51

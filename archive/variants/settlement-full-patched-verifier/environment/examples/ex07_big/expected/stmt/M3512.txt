@@ -1,6 +1,0 @@
-STATEMENT M3512 Quill Stationers 14
-DATE 09/10/2024
-
-14:45:02 SALE   T64092            57.84 USD        57.84       1.06        56.78
-19:21:32 SALE   T90394            45.90 USD        45.90       0.85       101.83
-TOTAL 2 ITEMS                                      103.74       1.91       101.83

@@ -1,6 +1,0 @@
-STATEMENT M4666 Lakeview Books 13
-DATE 06/01/2024
-
-15:29:57 SALE   T49070            44.09 EUR        44.09       1.20        42.89
-16:41:33 SALE   T56392             4.44 EUR         4.44       0.25        47.08
-TOTAL 2 ITEMS                                       48.53       1.45        47.08

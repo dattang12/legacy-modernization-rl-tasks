@@ -1,6 +1,0 @@
-STATEMENT M8004 Sakura Imports 84
-DATE 04/29/2025
-
-21:59:58 ADJ    T81033           -12.05 USD       -11.13       0.00       -11.13
-13:09:01 SALE   T49900            71.63 USD        66.15       1.21        53.81
-TOTAL 2 ITEMS                                       55.02       1.21        53.81

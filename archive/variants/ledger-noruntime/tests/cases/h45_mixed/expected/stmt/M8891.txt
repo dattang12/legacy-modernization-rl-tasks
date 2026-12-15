@@ -1,5 +1,0 @@
-STATEMENT M8891 Sakura Imports 1
-DATE 12/05/2024
-
-22:30:00 SALE   T22933         21705.19 USD     21705.19       2.00     21703.19
-TOTAL 1 ITEMS                                    21705.19       2.00     21703.19

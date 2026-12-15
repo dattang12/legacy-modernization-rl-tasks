@@ -1,6 +1,0 @@
-STATEMENT M6189 Lakeview Books 52
-DATE 11/13/2025
-
-15:35:56 SALE   T96264             2.48 USD         2.48       0.10         2.38
-09:12:01 SALE   T52839           868.27 GBP      1103.57      19.36      1086.59
-TOTAL 2 ITEMS                                     1106.05      19.46      1086.59

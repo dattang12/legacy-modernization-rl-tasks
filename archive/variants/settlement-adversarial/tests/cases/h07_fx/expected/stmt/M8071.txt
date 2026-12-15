@@ -1,5 +1,0 @@
-STATEMENT M8071 Red Oak Tavern 36
-DATE 10/20/2025
-
-09:30:11 REFUND T65563            -0.90 EUR        -0.90       0.00        -0.90
-TOTAL 1 ITEMS                                       -0.90       0.00        -0.90

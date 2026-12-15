@@ -1,21 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240210  PAY DATE 20240216  PAGE 1
-DEPT FIN
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E7080    BROWN, ANA                 76.75    0.00    4198.15    433.86    260.29     60.87    230.48      0.00    3212.65 100995
-E9788    KOWALSKI, FARID            78.25    0.50    4570.95    645.23    283.40     66.28    140.33      0.00    3435.71 100996
-E1776    KOWALSKI, KEMAL             0.00    0.00       1.79      0.20      0.11      0.03      0.10      0.00       1.35 100997
-E4607    SMITH, HIRO                75.00    0.00    1635.98    183.58    101.43     23.72     65.44      0.00    1261.81 100998
-E4304    SMITH, JONAS               69.50    0.00    3838.65    589.15    238.00     55.66    153.55      0.00    2802.29 100999
-         TOTAL FIN                                  14245.52   1852.02    883.23    206.56    589.90      0.00   10713.81
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240210  PAY DATE 20240216  PAGE 2
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E5854    BROWN, GRACE               76.00    9.00    5540.05    765.49    343.48     80.33    304.70      0.00    4046.05 101001
-         TOTAL OPS                                   5540.05    765.49    343.48     80.33    304.70      0.00    4046.05
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240210  PAY DATE 20240216  PAGE 3
-DEPT SALES
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E4930    ROSSI, DMITRI               0.00    0.00    5512.82    871.31    341.79     79.94    275.64      0.00    3944.14 101002
-         TOTAL SALES                                 5512.82    871.31    341.79     79.94    275.64      0.00    3944.14
-         GRAND TOTAL                                25298.39   3488.82   1568.50    366.83   1170.24      0.00   18704.00
-EMPLOYEES 7  CHECKS 7

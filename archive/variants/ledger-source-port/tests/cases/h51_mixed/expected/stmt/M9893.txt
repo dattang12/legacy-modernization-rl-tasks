@@ -1,5 +1,0 @@
-STATEMENT M9893 Northside Hardware 57
-DATE 03/31/2025
-
-08:34:49 SALE   T28244             9.00 USD         8.26       0.19         8.07
-TOTAL 1 ITEMS                                        8.26       0.19         8.07

@@ -1,6 +1,0 @@
-STATEMENT M3822 Søren & Døtre Bageri ApS Kbh
-DATE 01/31/2025
-
-13:41:20 SALE   T66544             2.45 JPY         0.02       0.25        -0.23
-21:57:17 CHBK   C897:99          -71.19 CAD       -51.92      15.00       -67.15
-TOTAL 2 ITEMS                                      -51.90      15.25       -67.15

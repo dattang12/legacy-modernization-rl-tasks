@@ -1,5 +1,0 @@
-STATEMENT M4501 Blue Harbor Coffee 18
-DATE 02/18/2025
-
-07:55:42 SALE   T19609            47.38 USD        47.38       1.28        46.10
-TOTAL 1 ITEMS                                       47.38       1.28        46.10

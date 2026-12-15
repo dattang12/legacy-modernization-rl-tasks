@@ -1,5 +1,0 @@
-STATEMENT M7091 Pine Street Deli 52
-DATE 12/05/2024
-
-11:56:43 SALE   T48384            56.24 EUR        56.24       1.65        54.59
-TOTAL 1 ITEMS                                       56.24       1.65        54.59

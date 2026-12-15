@@ -1,6 +1,0 @@
-STATEMENT M8667 Pine Street Deli 95
-DATE 12/05/2024
-
-17:56:24 SALE   T25938            48.27 EUR        48.27       0.89        47.38
-18:47:28 SALE   T18561             2.95 EUR         2.95       0.10        50.23
-TOTAL 2 ITEMS                                       51.22       0.99        50.23

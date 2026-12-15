@@ -1,5 +1,0 @@
-STATEMENT M3293 Quill Stationers 73
-DATE 09/05/2025
-
-16:25:07 SALE   T82311            33.43 USD        33.43       0.64        32.79
-TOTAL 1 ITEMS                                       33.43       0.64        32.79

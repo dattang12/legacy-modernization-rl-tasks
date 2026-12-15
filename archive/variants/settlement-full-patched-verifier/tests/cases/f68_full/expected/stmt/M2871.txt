@@ -1,6 +1,0 @@
-STATEMENT M2871 Sakura Imports 33
-DATE 04/29/2025
-
-08:37:48 SALE   T02282           859.78 EUR       859.78       2.00       857.78
-15:03:20 SALE   T70682             0.72 GBP         0.84       0.06       858.56
-TOTAL 2 ITEMS                                      860.62       2.06       858.56

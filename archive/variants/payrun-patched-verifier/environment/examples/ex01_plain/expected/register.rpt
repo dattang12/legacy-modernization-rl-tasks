@@ -1,27 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240302  PAY DATE 20240308  PAGE 1
-DEPT ENG
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E6223    GARCIA, LENA               77.75    4.75    2087.07    209.60    129.40     30.26     60.87    104.35    1552.59 100001
-E4523    NGUYEN, ANA                77.50    6.50    3745.65    437.54    232.23     54.31    200.15    100.00    2721.42 100002
-E7886    SMITH, ELENA                0.00    0.00    5512.82    819.12    341.79     79.94    269.91     60.00    3942.06 100003
-E8221    SMITH, GRACE               80.00    1.50    2934.68    325.59    181.95     42.55    130.74    293.47    1960.38 100004
-         TOTAL ENG                                  14280.22   1791.85    885.37    207.06    661.67    557.82   10176.45
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240302  PAY DATE 20240308  PAGE 2
-DEPT HR
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E2548    BROWN, ELENA               79.50    0.00    3423.27    562.79    212.24     49.64    105.09      0.00    2493.51 100005
-E8110    BROWN, ELENA                0.00    0.00    2000.00    222.15    124.00     29.00    100.00      0.00    1524.85 100006
-E8389    TANAKA, IVY                70.25    9.25    6157.25   1066.08    381.75     89.28    305.65    600.00    3714.49 100007
-         TOTAL HR                                   11580.52   1851.02    717.99    167.92    510.74    600.00    7732.85
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240302  PAY DATE 20240308  PAGE 3
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E3929    GARCIA, DMITRI             72.50    8.50    3354.42    547.61    207.97     48.64    184.49      0.00    2365.71 100008
-         TOTAL OPS                                   3354.42    547.61    207.97     48.64    184.49      0.00    2365.71
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240302  PAY DATE 20240308  PAGE 4
-DEPT SALES
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E1498    BROWN, BEN                 64.25    2.50    5167.89    642.20    320.41     74.93    134.86    775.18    3220.31 100009
-         TOTAL SALES                                 5167.89    642.20    320.41     74.93    134.86    775.18    3220.31
-         GRAND TOTAL                                34383.05   4832.68   2131.74    498.55   1491.76   1933.00   23495.32
-EMPLOYEES 9  CHECKS 9

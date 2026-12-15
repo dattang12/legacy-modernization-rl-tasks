@@ -1,7 +1,0 @@
-STATEMENT M62770 Northside Hardware 64
-DATE 02/07/2024
-
-09:27:55 SALE   T11369            22.98 USD        22.98       0.45        22.53
-13:43:35 SALE   T23560            10.43 USD        10.43       0.23        32.73
-16:25:39 SALE   T07133            57.31 USD        57.31       1.05        88.99
-TOTAL 3 ITEMS                                       90.72       1.73        88.99

@@ -1,6 +1,0 @@
-STATEMENT M7655 Northside Hardware 61
-DATE 09/10/2024
-
-12:35:58 REFUND T59073           -57.46 USD       -57.46       0.00       -57.46
-14:41:02 SALE   T44383         24630.03 USD     24630.03      50.00     24522.57
-TOTAL 2 ITEMS                                    24572.57      50.00     24522.57

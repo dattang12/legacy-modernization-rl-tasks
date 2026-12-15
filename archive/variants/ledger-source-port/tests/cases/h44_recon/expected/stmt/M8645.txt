@@ -1,5 +1,0 @@
-STATEMENT M8645 Sakura Imports 74
-DATE 09/29/2025
-
-12:51:18 SALE   T91834            36.18 USD        36.18       1.00        35.18
-TOTAL 1 ITEMS                                       36.18       1.00        35.18

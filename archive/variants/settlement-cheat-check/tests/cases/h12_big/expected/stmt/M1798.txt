@@ -1,6 +1,0 @@
-STATEMENT M1798 Atlas Cycles 87
-DATE 06/01/2024
-
-07:17:27 SALE   T75881           492.26 USD       492.26       8.66       483.60
-21:39:23 SALE   T78755             1.33 JPY         0.01       0.10       483.51
-TOTAL 2 ITEMS                                      492.27       8.76       483.51

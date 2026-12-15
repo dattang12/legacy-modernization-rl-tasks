@@ -1,6 +1,0 @@
-STATEMENT M2290 Blue Harbor Coffee 95
-DATE 08/31/2025
-
-11:12:59 SALE   T90553             1.62 EUR         1.76       0.25         1.51
-18:08:33 SALE   T41899           124.44 USD       124.44       3.21       122.74
-TOTAL 2 ITEMS                                      126.20       3.46       122.74

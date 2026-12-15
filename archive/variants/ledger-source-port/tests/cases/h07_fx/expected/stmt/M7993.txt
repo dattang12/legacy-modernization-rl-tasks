@@ -1,5 +1,0 @@
-STATEMENT M7993 Sakura Imports 72
-DATE 10/20/2025
-
-18:52:45 SALE   T97904             2.61 USD         3.55       0.25         3.30
-TOTAL 1 ITEMS                                        3.55       0.25         3.30

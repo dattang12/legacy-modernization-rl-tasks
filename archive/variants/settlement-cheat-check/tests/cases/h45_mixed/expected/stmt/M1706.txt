@@ -1,5 +1,0 @@
-STATEMENT M1706 Blue Harbor Coffee 77
-DATE 08/21/2024
-
-21:59:58 SALE   T33113             2.31 USD         2.31       0.10         2.21
-TOTAL 1 ITEMS                                        2.31       0.10         2.21

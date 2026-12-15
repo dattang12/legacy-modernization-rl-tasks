@@ -1,6 +1,0 @@
-STATEMENT M5661 Atlas Cycles 52
-DATE 12/05/2024
-
-13:09:17 ADJ    T63194           -11.14 USD       -11.14       0.05       -11.19
-19:59:07 SALE   T81722             1.54 USD         1.54       0.08        -9.73
-TOTAL 2 ITEMS                                       -9.60       0.13        -9.73

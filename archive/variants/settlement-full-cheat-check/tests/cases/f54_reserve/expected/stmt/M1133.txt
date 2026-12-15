@@ -1,6 +1,0 @@
-STATEMENT M1133 Blue Harbor Coffee 55
-DATE 07/26/2024
-
-08:31:19 ADJ    T07588           -22.45 USD       -22.45       0.00       -22.45
-21:25:37 SALE   T45705             1.52 USD         1.52       0.25       -21.18
-TOTAL 2 ITEMS                                      -20.93       0.25       -21.18

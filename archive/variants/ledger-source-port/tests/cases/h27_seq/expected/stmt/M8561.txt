@@ -1,6 +1,0 @@
-STATEMENT M8561 Pine Street Deli 65
-DATE 11/02/2024
-
-07:32:33 ADJ    T52923            21.65 USD        21.65       0.00        21.65
-12:46:03 SALE   T15493            15.22 USD        15.22       0.32        36.55
-TOTAL 2 ITEMS                                       36.87       0.32        36.55

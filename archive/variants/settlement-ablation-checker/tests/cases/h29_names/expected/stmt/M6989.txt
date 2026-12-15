@@ -1,6 +1,0 @@
-STATEMENT M6989 Northside Hardware Supply Company Ltd
-DATE 11/13/2025
-
-14:32:11 SALE   T23100           428.80 USD       428.80       7.55       421.25
-17:40:10 SALE   T03169             1.68 USD         1.68       0.10       422.83
-TOTAL 2 ITEMS                                      430.48       7.65       422.83

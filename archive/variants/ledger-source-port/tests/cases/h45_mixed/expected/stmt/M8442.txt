@@ -1,5 +1,0 @@
-STATEMENT M8442 Atlas Cycles 2
-DATE 12/05/2024
-
-19:59:24 REFUND T98533           -41.45 USD       -41.45      -1.04       -40.41
-TOTAL 1 ITEMS                                      -41.45      -1.04       -40.41

@@ -1,7 +1,0 @@
-STATEMENT M1247 Harbor Lights Marina 68
-DATE 12/05/2024
-
-15:11:58 SALE   T04384            37.28 USD        37.28       0.70        36.58
-09:12:06 ADJ    T54334            24.42 USD        24.42       0.05        60.95
-10:11:51 SALE   T81807             7.50 USD         7.50       0.18        68.27
-TOTAL 3 ITEMS                                       69.20       0.93        68.27

@@ -1,6 +1,0 @@
-STATEMENT M9168 Atlas Cycles 40
-DATE 08/07/2024
-
-18:46:51 SALE   T22920             0.50 USD         0.40       0.10         0.30
-20:15:34 SALE   T94304            45.64 USD        36.72       0.69        36.33
-TOTAL 2 ITEMS                                       37.12       0.79        36.33

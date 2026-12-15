@@ -1,5 +1,0 @@
-STATEMENT M7669 Pine Street Deli 42
-DATE 03/31/2025
-
-11:55:12 REFUND T50397            -0.50 KRW        -0.00      -0.00         0.00
-TOTAL 1 ITEMS                                        0.00       0.00         0.00

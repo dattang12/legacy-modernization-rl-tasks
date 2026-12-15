@@ -1,7 +1,0 @@
-STATEMENT M8264 Blue Harbor Coffee 77
-DATE 08/29/2024
-
-12:40:01 CHBR   C12102           159.11 CAD        89.58       0.00        89.58
-14:50:27 REFUND T68240            -0.30 EUR        -0.26      -0.00        89.32
-14:55:51 SALE   T40303             9.00 USD         6.90       0.17        96.05
-TOTAL 3 ITEMS                                       96.22       0.17        96.05

@@ -1,26 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250114  PAY DATE 20250117  PAGE 1
-DEPT ENG
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E7577    GARCIA, BEN                 0.00    0.00    9615.38   2153.45    596.15    139.42    384.62      0.00    6341.74 999999
-E6849    GARCIA, GRACE              78.00    2.00    1867.86    201.79    115.81     27.08     87.79    112.07    1323.32 1000001
-         TOTAL ENG                                  11483.24   2355.24    711.96    166.50    472.41    112.07    7665.06
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250114  PAY DATE 20250117  PAGE 2
-DEPT FIN
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E2102    BROWN, GRACE                0.00    0.00    1865.40    113.89    115.65     27.05     48.93    271.54    1288.34 1000002
-E6237    NGUYEN, CHLOE              71.25   10.50    3658.45    574.45    226.82     53.05    106.70    237.80    2459.63 1000003
-         TOTAL FIN                                   5523.85    688.34    342.47     80.10    155.63    509.34    3747.97
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250114  PAY DATE 20250117  PAGE 3
-DEPT HR
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E1120    BROWN, JONAS               80.00   11.25    4471.75    661.16    277.25     64.84    178.87     75.00    3214.63 1000004
-E2677    GARCIA, ELENA               0.00    0.00    1923.07    161.70    119.23     27.88     90.43    125.00    1398.83 1000005
-E9035    ROSSI, BEN                  0.00    0.00    2991.45    327.35    185.47     43.38    142.45    142.50    2150.30 1000006
-         TOTAL HR                                    9386.27   1150.21    581.95    136.10    411.75    342.50    6763.76
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20250114  PAY DATE 20250117  PAGE 4
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E1881    GARCIA, JONAS               0.00    0.00    4755.01    734.12    294.81     68.95    143.37    160.00    3353.76 1000007
-         TOTAL OPS                                   4755.01    734.12    294.81     68.95    143.37    160.00    3353.76
-         GRAND TOTAL                                31148.37   4927.91   1931.19    451.65   1183.16   1123.91   21530.55
-EMPLOYEES 8  CHECKS 8

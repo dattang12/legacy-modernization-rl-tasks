@@ -1,5 +1,0 @@
-STATEMENT M6224 Northside Hardware 24
-DATE 08/07/2024
-
-11:42:16 ADJ    T69808            35.48 JPY        35.00       0.00        35.00
-TOTAL 1 ITEMS                                       35.00       0.00        35.00

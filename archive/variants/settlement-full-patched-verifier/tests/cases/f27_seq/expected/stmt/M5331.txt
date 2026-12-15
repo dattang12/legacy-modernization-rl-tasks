@@ -1,6 +1,0 @@
-STATEMENT M5331 Lakeview Books 11
-DATE 11/02/2024
-
-07:09:20 ADJ    T96578           -24.90 GBP       -31.65       0.00       -31.65
-11:41:18 SALE   T95960             4.54 USD         4.54       0.25       -27.36
-TOTAL 2 ITEMS                                      -27.11       0.25       -27.36

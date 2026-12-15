@@ -1,6 +1,0 @@
-STATEMENT M1044 Sakura Imports 19
-DATE 08/14/2024
-
-10:56:36 REFUND T98998           -35.82 EUR       -35.82       0.00       -35.82
-13:54:41 SALE   T40907             2.44 EUR         2.44       0.25       -33.63
-TOTAL 2 ITEMS                                      -33.38       0.25       -33.63

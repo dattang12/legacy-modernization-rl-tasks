@@ -1,5 +1,0 @@
-STATEMENT M6491 Lakeview Books 90
-DATE 12/05/2024
-
-20:49:56 REFUND T66582           -54.94 USD       -54.94      -1.37       -53.57
-TOTAL 1 ITEMS                                      -54.94      -1.37       -53.57

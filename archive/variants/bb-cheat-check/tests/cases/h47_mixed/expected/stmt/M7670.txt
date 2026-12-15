@@ -1,5 +1,0 @@
-STATEMENT M7670 Quill Stationers 83
-DATE 08/29/2024
-
-07:34:27 SALE   T09172           694.51 GBP       905.37       2.00       903.37
-TOTAL 1 ITEMS                                      905.37       2.00       903.37

@@ -1,7 +1,0 @@
-STATEMENT M6347 Northside Hardware 94
-DATE 09/29/2025
-
-11:09:06 SALE   T05280             2.83 EUR         2.83       0.10         2.73
-12:56:09 SALE   T28435            78.15 EUR        78.15       1.42        79.46
-18:17:09 SALE   T03353            70.62 EUR        70.62       1.29       148.79
-TOTAL 3 ITEMS                                      151.60       2.81       148.79

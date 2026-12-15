@@ -1,5 +1,0 @@
-STATEMENT M4111 Quill Stationers 83
-DATE 06/24/2024
-
-16:39:25 ADJ    T11954           -30.41 USD       -30.41       0.00       -30.41
-TOTAL 1 ITEMS                                      -30.41       0.00       -30.41

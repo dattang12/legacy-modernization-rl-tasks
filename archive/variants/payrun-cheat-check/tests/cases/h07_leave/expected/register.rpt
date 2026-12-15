@@ -1,18 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241130  PAY DATE 20241206  PAGE 1
-DEPT ENG
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E2589    ROSSI, FARID                0.00    0.00    5161.70    931.59    320.03     74.84    255.50      0.00    3579.74 100001
-E2197    SMITH, ANA                 80.00   13.50    4919.27    628.87    304.99     71.33    243.50      0.00    3670.58 100002
-         TOTAL ENG                                  10080.97   1560.46    625.02    146.17    499.00      0.00    7250.32
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241130  PAY DATE 20241206  PAGE 2
-DEPT HR
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E7593    BROWN, DMITRI               0.00    0.00    1865.40    220.03    115.65     27.05    102.60      0.00    1400.07 100003
-         TOTAL HR                                    1865.40    220.03    115.65     27.05    102.60      0.00    1400.07
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20241130  PAY DATE 20241206  PAGE 3
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E1670    BROWN, DMITRI               0.00    0.00    2991.45    321.22    185.47     43.38    148.08      0.00    2293.30 100004
-         TOTAL OPS                                   2991.45    321.22    185.47     43.38    148.08      0.00    2293.30
-         GRAND TOTAL                                14937.82   2101.71    926.14    216.60    749.68      0.00   10943.69
-EMPLOYEES 4  CHECKS 4

@@ -1,6 +1,0 @@
-STATEMENT M9381 Northside Hardware 9
-DATE 03/01/2024
-
-13:54:27 SALE   T04139            68.17 USD        62.83       1.15        61.68
-21:59:58 SALE   T80654           557.41 EUR       557.41       9.80       609.29
-TOTAL 2 ITEMS                                      620.24      10.95       609.29

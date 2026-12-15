@@ -1,5 +1,0 @@
-STATEMENT M5694 Atlas Cycles 66
-DATE 06/24/2024
-
-13:29:42 SALE   T71885            15.08 EUR        15.08       0.48        14.60
-TOTAL 1 ITEMS                                       15.08       0.48        14.60

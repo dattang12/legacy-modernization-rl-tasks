@@ -1,5 +1,0 @@
-STATEMENT M4118 Lakeview Books 25
-DATE 09/10/2024
-
-10:45:51 SALE   T29240            78.89 EUR        78.89       2.07        76.82
-TOTAL 1 ITEMS                                       78.89       2.07        76.82

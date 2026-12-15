@@ -1,6 +1,0 @@
-STATEMENT M3339 Atlas Cycles 74
-DATE 10/05/2025
-
-15:14:50 SALE   T83134            51.53 USD        51.53       0.95        50.58
-16:39:58 SALE   T06804            65.06 USD        65.06       1.19       114.45
-TOTAL 2 ITEMS                                      116.59       2.14       114.45

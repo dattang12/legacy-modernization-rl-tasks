@@ -1,5 +1,0 @@
-STATEMENT M8935 Red Oak Tavern 95
-DATE 05/25/2025
-
-20:51:20 SALE   T11080             1.83 EUR         1.83       0.10         1.73
-TOTAL 1 ITEMS                                        1.83       0.10         1.73

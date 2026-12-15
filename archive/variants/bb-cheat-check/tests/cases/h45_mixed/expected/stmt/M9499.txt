@@ -1,6 +1,0 @@
-STATEMENT M9499 Harbor Lights Marina 86
-DATE 08/21/2024
-
-18:40:18 SALE   T35004            63.69 USD        63.69       2.33        61.36
-11:27:33 ADJ    T17334            19.17 USD        19.17       0.00        80.53
-TOTAL 2 ITEMS                                       82.86       2.33        80.53

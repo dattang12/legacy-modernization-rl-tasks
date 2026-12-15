@@ -1,5 +1,0 @@
-STATEMENT M5472 Lakeview Books 47
-DATE 09/10/2024
-
-18:36:12 SALE   T02750             0.53 USD         0.53       0.25         0.28
-TOTAL 1 ITEMS                                        0.53       0.25         0.28

@@ -1,5 +1,0 @@
-STATEMENT M9393 Red Oak Tavern 46
-DATE 09/10/2024
-
-07:03:02 SALE   T88577         12395.15 USD     12395.15     309.98     12085.17
-TOTAL 1 ITEMS                                    12395.15     309.98     12085.17

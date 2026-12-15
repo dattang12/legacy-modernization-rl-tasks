@@ -1,5 +1,0 @@
-STATEMENT M1424 Orbit Games 92
-DATE 12/05/2024
-
-13:59:58 SALE   T32571             0.69 EUR         0.69       0.06         0.63
-TOTAL 1 ITEMS                                        0.69       0.06         0.63

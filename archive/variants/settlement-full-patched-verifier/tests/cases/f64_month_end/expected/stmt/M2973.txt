@@ -1,5 +1,0 @@
-STATEMENT M2973 Northside Hardware 15
-DATE 12/31/2024
-
-08:05:46 SALE   T41748            65.05 USD        65.05       1.73        63.32
-TOTAL 1 ITEMS                                       65.05       1.73        63.32

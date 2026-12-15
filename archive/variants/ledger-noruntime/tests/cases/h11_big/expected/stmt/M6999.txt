@@ -1,6 +1,0 @@
-STATEMENT M6999 Harbor Lights Marina 16
-DATE 08/31/2025
-
-08:51:09 SALE   T51683            61.13 USD        61.13       1.63        59.50
-17:42:31 REFUND T17966           -74.15 USD       -74.15       0.00       -14.65
-TOTAL 2 ITEMS                                      -13.02       1.63       -14.65

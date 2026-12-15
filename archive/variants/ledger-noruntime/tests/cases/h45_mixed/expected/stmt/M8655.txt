@@ -1,5 +1,0 @@
-STATEMENT M8655 Quill Stationers 13
-DATE 12/05/2024
-
-08:59:03 SALE   T89211         15261.87 USD     15261.87     419.80     14842.07
-TOTAL 1 ITEMS                                    15261.87     419.80     14842.07

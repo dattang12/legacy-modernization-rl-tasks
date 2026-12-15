@@ -1,5 +1,0 @@
-STATEMENT M2389 Harbor Lights Marina 34
-DATE 06/24/2024
-
-10:31:23 SALE   T43042           837.72 EUR       837.72      14.71       823.01
-TOTAL 1 ITEMS                                      837.72      14.71       823.01

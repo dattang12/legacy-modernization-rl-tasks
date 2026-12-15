@@ -1,18 +1,0 @@
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240720  PAY DATE 20240726  PAGE 1
-DEPT FIN
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E5703    De La Cruz, Ana            76.00    7.50    1545.20    156.22     95.80     22.41     77.44    137.26    1056.07 109999
-         TOTAL FIN                                   1545.20    156.22     95.80     22.41     77.44    137.26    1056.07
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240720  PAY DATE 20240726  PAGE 2
-DEPT OPS
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E7817    BROWN, HIRO                 0.00    0.00    4615.38    424.18    286.15     66.92    207.69    461.54    3168.90 110001
-E3088    O'Brien, Siobhán            0.00    0.00    4615.38    605.96    286.15     66.92    130.23    373.27    3152.85 110002
-         TOTAL OPS                                   9230.76   1030.14    572.30    133.84    337.92    834.81    6321.75
-PAYRUN PAYROLL REGISTER  PERIOD ENDING 20240720  PAY DATE 20240726  PAGE 3
-DEPT SALES
-EMP      NAME                         REG      OT      GROSS       FED        SS       MED     STATE       DED        NET  CHECK
-E6748    Łukasiewicz, Zbigniew       0.00    0.00    2000.00    170.46    124.00     29.00     95.00    100.00    1481.54 110003
-         TOTAL SALES                                 2000.00    170.46    124.00     29.00     95.00    100.00    1481.54
-         GRAND TOTAL                                12775.96   1356.82    792.10    185.25    510.36   1072.07    8859.36
-EMPLOYEES 4  CHECKS 4

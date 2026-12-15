@@ -1,5 +1,0 @@
-STATEMENT M7337 Sakura Imports 4
-DATE 06/24/2024
-
-17:14:24 SALE   T92346             3.67 USD         3.67       0.25         3.42
-TOTAL 1 ITEMS                                        3.67       0.25         3.42

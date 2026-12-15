@@ -1,5 +1,0 @@
-STATEMENT M8148 Pine Street Deli 83
-DATE 08/07/2024
-
-17:18:22 REFUND T63687        -62001.21 JPY    -62001.00       0.00    -62001.00
-TOTAL 1 ITEMS                                   -62001.00       0.00    -62001.00

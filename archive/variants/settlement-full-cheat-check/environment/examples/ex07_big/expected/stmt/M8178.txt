@@ -1,6 +1,0 @@
-STATEMENT M8178 Harbor Lights Marina 28
-DATE 09/10/2024
-
-08:22:39 SALE   T77390            71.49 USD        71.49       1.30        70.19
-21:44:50 SALE   T87190            36.07 USD        36.07       0.68       105.58
-TOTAL 2 ITEMS                                      107.56       1.98       105.58

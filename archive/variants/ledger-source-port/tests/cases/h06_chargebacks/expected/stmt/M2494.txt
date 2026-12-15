@@ -1,6 +1,0 @@
-STATEMENT M2494 Quill Stationers 38
-DATE 09/02/2025
-
-06:39:51 SALE   T02975            10.69 EUR        10.69       0.24        10.45
-14:09:18 SALE   T06864            63.41 EUR        63.41       1.16        72.70
-TOTAL 2 ITEMS                                       74.10       1.40        72.70

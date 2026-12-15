@@ -1,9 +1,22 @@
 # Secrets
 .env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
 
-# Harbor run outputs
+# Experiment and trial artifacts
 jobs/
 **/jobs/
+archive/pilot-history/
+**/pilot-history/
+*.log
+*.csv
+
+# Harbor run outputs
 
 # OS / editor noise
 .DS_Store

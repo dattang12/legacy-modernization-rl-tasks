@@ -1,6 +1,0 @@
-STATEMENT M5937 Blue Harbor Coffee 29
-DATE 08/29/2024
-
-15:40:24 CHBK   C91799           -18.52 EUR       -15.80      12.50       -28.30
-19:24:44 SALE   T54500           106.70 JPY         0.56       0.06       -27.80
-TOTAL 2 ITEMS                                      -15.24      12.56       -27.80

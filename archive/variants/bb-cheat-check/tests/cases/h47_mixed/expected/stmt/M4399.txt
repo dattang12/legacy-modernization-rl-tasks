@@ -1,5 +1,0 @@
-STATEMENT M4399 Lakeview Books 95
-DATE 08/29/2024
-
-19:09:47 REFUND T61656           -12.50 KRW       -12.00      -0.30       -11.70
-TOTAL 1 ITEMS                                      -12.00      -0.30       -11.70

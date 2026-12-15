@@ -1,5 +1,0 @@
-STATEMENT M1372 Northside Hardware 70
-DATE 10/20/2025
-
-08:43:59 REFUND T43633          -726.22 JPY      -726.00       0.00      -726.00
-TOTAL 1 ITEMS                                     -726.00       0.00      -726.00

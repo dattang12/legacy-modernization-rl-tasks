@@ -1,6 +1,0 @@
-STATEMENT M3919 Sakura Imports 98
-DATE 12/05/2024
-
-21:59:59 SALE   T26969             7.00 EUR         7.00       0.17         6.83
-09:31:18 SALE   T07464            50.61 EUR        50.61       0.94        56.50
-TOTAL 2 ITEMS                                       57.61       1.11        56.50

@@ -1,5 +1,0 @@
-STATEMENT M7077 Harbor Lights Marina 55
-DATE 12/05/2024
-
-18:32:32 SALE   T17206            19.02 USD        19.02       0.77        18.25
-TOTAL 1 ITEMS                                       19.02       0.77        18.25

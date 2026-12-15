@@ -1,5 +1,0 @@
-STATEMENT M9108 Northside Hardware 59
-DATE 08/20/2025
-
-08:45:40 REFUND T09205            -8.60 GBP        -8.60       0.00        -8.60
-TOTAL 1 ITEMS                                       -8.60       0.00        -8.60

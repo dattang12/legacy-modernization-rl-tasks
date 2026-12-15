@@ -1,5 +1,0 @@
-STATEMENT M6207 Harbor Lights Marina 67
-DATE 08/29/2024
-
-14:12:00 ADJ    T63875           -21.93 USD     -3340.00       0.00     -3340.00
-TOTAL 1 ITEMS                                    -3340.00       0.00     -3340.00

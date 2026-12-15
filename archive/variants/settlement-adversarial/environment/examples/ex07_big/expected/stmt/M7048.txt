@@ -1,5 +1,0 @@
-STATEMENT M7048 Lakeview Books 63
-DATE 09/10/2024
-
-19:27:33 SALE   T78170             0.39 USD         0.39       0.10         0.29
-TOTAL 1 ITEMS                                        0.39       0.10         0.29

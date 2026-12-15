@@ -1,6 +1,0 @@
-STATEMENT M1379 Quill Stationers 57
-DATE 08/31/2025
-
-14:09:20 SALE   T11572            25.32 USD        25.32       0.73        24.59
-12:42:43 REFUND T58061           -28.45 EUR       -30.87       0.00        -6.28
-TOTAL 2 ITEMS                                       -5.55       0.73        -6.28

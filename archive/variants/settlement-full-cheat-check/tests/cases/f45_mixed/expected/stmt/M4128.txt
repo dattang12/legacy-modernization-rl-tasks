@@ -1,6 +1,0 @@
-STATEMENT M4128 Red Oak Tavern 4
-DATE 08/21/2024
-
-16:12:56 REFUND T94956            -2.60 EUR        -2.60      -0.05        -2.55
-19:19:14 SALE   T39116             1.47 EUR         1.47       0.10        -1.18
-TOTAL 2 ITEMS                                       -1.13       0.05        -1.18
